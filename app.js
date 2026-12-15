@@ -2,7 +2,7 @@ const seedRecords = [
   { title: "海因克尔·阿斯特雷亚｜动画官方角色图", status: "verified", note: "https://re-zero-anime.jp/tv/character/ TV动画官方角色页明确列出海因克尔与其家族身份；人物视觉图链接使用官方角色页资源。" },
   { title: "特蕾西亚·梵·阿斯特雷亚｜动画第64话官方场景图", status: "verified", note: "https://re-zero-anime.jp/tv/story/tv3.html 第64话官方剧情页与官方场景图；此图是动画场景画面，不标为独立角色立绘。" },
   { title: "卢安娜·阿斯特雷亚｜社区转载动画画面", status: "pending", note: "https://x.com/LoremIpsumVerb/status/1909908845390098641 社区账号转载的动画画面，非官方角色立绘；仅作视觉参考，图片署名与来源链接保留。" },
-  { title: "X 原帖嵌入｜特蕾西亚第64话官方动态", status: "verified", note: "https://x.com/Rezero_official/status/2105308078908596678 Re:ゼロ 官方账号相关动态，页面通过 X 官方嵌入组件显示原帖。" }
+  { title: "X 原帖嵌入｜特蕾西亚第64话官方动态", status: "verified", note: "https://x.com/Rezero_official/status/2105308078908596678 Re:ゼロ 官方账号相关动态，页面通过 X 官方嵌入组件显示原帖。" },
   { title: "原作官方角色介绍", status: "verified", note: "https://www.re-zero.com/character/ 角色简介、人物描述与标志性台词。" },
   { title: "作者动态｜芙蕾德莉卡生日寄语（2026-12-06）", status: "verified", note: "https://x.com/nezumiironyanko/status/2129492221649117675 长月达平公开谈及芙蕾德莉卡的角色定位与后续戏份；作者社交媒体补充，不等同原作正文。" },
   { title: "官方动态｜TV动画第四季视觉图公告（2025-11-16）", status: "verified", note: "https://x.com/Rezero_official/status/1989997119592124767 官方账号发布第四季主视觉图与播出情报，属于动画官方公告。" },
