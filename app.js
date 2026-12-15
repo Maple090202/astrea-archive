@@ -4,11 +4,15 @@ const seedRecords = [
   { title: "长月达平老师官方问答（2026-05-02）", status: "verified", note: "https://www.re-zero.com/news/2632/ 第44题：历代剑圣与“ヴァン”称号的关系、威尔海姆的特殊情况。含最新卷剧透。" },
   { title: "阿斯特雷亚家“ヴァン”称号考据", status: "verified", note: "区分家族称号、剑圣加护与个人功绩。依据原作官方站2026-05-02作者问答。" },
   { title: "WEB 版中文目录", status: "verified", note: "社区汉化目录，用于章节定位，不能与文库版自动视为同一文本。" },
-  { title: "阿斯特雷亚家族详细谱系", status: "pending", note: "需要逐项回到原作、动画官方角色页核对。" },
+  { title: "阿斯特雷亚家族详细谱系", status: "pending", note: "已确认卢安娜·阿斯特雷亚（ルアンナ / Louanna）为海因克尔之妻、莱茵哈鲁特之母；继续补齐旁系与代际关系。" },
+  { title: "卢安娜·阿斯特雷亚人物档案", status: "verified", note: "日文：ルアンナ・アストレア；英文：Louanna Astrea。莱茵哈鲁特的母亲、海因克尔的妻子，长期处于「睡美人」沉睡状态。病因与角色推测需分层记录。" },
   { title: "加护名称与效果清单", status: "pending", note: "逐条补充首次出现章节、效果、限制与版本差异。" },
   { title: "动画／游戏／外传出场索引", status: "pending", note: "建立独立媒介索引，区分正篇、改编与衍生作品。" },
   { title: "《最優紀行》（EX4）相关内容", status: "pending", note: "官方问答确认莱茵哈鲁特与塞西尔斯在该外传中有交集；需补正式书目信息、原文场景与中文译名校勘。" },
-  { title: "莱茵哈鲁特 ARC 05／09／10 出场校勘", status: "pending", note: "社区角色索引可作为定位线索，须回查 WEB 原文、文库出版卷次与动画改编，不把索引直接当最终出场表。" }
+  { title: "莱茵哈鲁特 ARC 05／09／10 出场校勘", status: "pending", note: "社区角色索引可作为定位线索，须回查 WEB 原文、文库出版卷次与动画改编，不把索引直接当最终出场表。" },
+  { title: "WEB 第一章：剑圣初登场", status: "verified", note: "第15节《被称为〈剑圣〉的男人》与第21节《剑圣的威力》。用户提供的 re0-web-teedoc 中文目录定位；属于 WEB 汉化版章节索引。" },
+  { title: "WEB 第三章：威尔海姆家族往事", status: "verified", note: "第60节《威尔海姆·梵·阿斯特雷亚》。用于追踪威尔海姆、特蕾西亚与剑圣历史。" },
+  { title: "WEB 第五章：剑鬼与先代剑圣", status: "verified", note: "第71至73节《剑鬼VS先代剑圣》《剑圣VS前代剑圣》《特蕾西亚·范·阿斯特雷亚》。" }
 ];
 
 const storageKey = "astreaArchiveRecordsV2";
