@@ -14,7 +14,7 @@ const seedRecords = [
   { title: "莱茵哈鲁特｜WEB第五章第73节家族背景", status: "verified", note: "https://ncode.syosetu.com/n2267be/390/ 特蕾西亚与威尔海姆及三代阿斯特雷亚家族背景，作为莱茵哈鲁特祖辈资料。" }
 ];
 
-const storageKey = "astreaArchiveRecordsV2";
+const storageKey = "astreaArchiveRecordsReinhardV3";
 const list = document.getElementById("recordList");
 const search = document.getElementById("searchInput");
 const filter = document.getElementById("statusFilter");
