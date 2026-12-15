@@ -1,10 +1,14 @@
 const seedRecords = [
   { title: "原作官方角色介绍", status: "verified", note: "https://www.re-zero.com/character/ 角色简介、人物描述与标志性台词。" },
   { title: "TV 动画官方角色页", status: "verified", note: "https://re-zero-anime.jp/tv/character/ 莱茵哈鲁特身份、剑圣称号与菲鲁特骑士身份。" },
+  { title: "长月达平老师官方问答（2026-05-02）", status: "verified", note: "https://www.re-zero.com/news/2632/ 第44题：历代剑圣与“ヴァン”称号的关系、威尔海姆的特殊情况。含最新卷剧透。" },
+  { title: "阿斯特雷亚家“ヴァン”称号考据", status: "verified", note: "区分家族称号、剑圣加护与个人功绩。依据原作官方站2026-05-02作者问答。" },
   { title: "WEB 版中文目录", status: "verified", note: "社区汉化目录，用于章节定位，不能与文库版自动视为同一文本。" },
   { title: "阿斯特雷亚家族详细谱系", status: "pending", note: "需要逐项回到原作、动画官方角色页核对。" },
   { title: "加护名称与效果清单", status: "pending", note: "逐条补充首次出现章节、效果、限制与版本差异。" },
-  { title: "动画／游戏／外传出场索引", status: "pending", note: "建立独立媒介索引，区分正篇、改编与衍生作品。" }
+  { title: "动画／游戏／外传出场索引", status: "pending", note: "建立独立媒介索引，区分正篇、改编与衍生作品。" },
+  { title: "《最優紀行》（EX4）相关内容", status: "pending", note: "官方问答确认莱茵哈鲁特与塞西尔斯在该外传中有交集；需补正式书目信息、原文场景与中文译名校勘。" },
+  { title: "莱茵哈鲁特 ARC 05／09／10 出场校勘", status: "pending", note: "社区角色索引可作为定位线索，须回查 WEB 原文、文库出版卷次与动画改编，不把索引直接当最终出场表。" }
 ];
 
 const storageKey = "astreaArchiveRecordsV2";
