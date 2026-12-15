@@ -12,7 +12,10 @@ const seedRecords = [
   { title: "莱茵哈鲁特 ARC 05／09／10 出场校勘", status: "pending", note: "社区角色索引可作为定位线索，须回查 WEB 原文、文库出版卷次与动画改编，不把索引直接当最终出场表。" },
   { title: "WEB 第一章：剑圣初登场", status: "verified", note: "第15节《被称为〈剑圣〉的男人》与第21节《剑圣的威力》。用户提供的 re0-web-teedoc 中文目录定位；属于 WEB 汉化版章节索引。" },
   { title: "WEB 第三章：威尔海姆家族往事", status: "verified", note: "第60节《威尔海姆·梵·阿斯特雷亚》。用于追踪威尔海姆、特蕾西亚与剑圣历史。" },
-  { title: "WEB 第五章：剑鬼与先代剑圣", status: "verified", note: "第71至73节《剑鬼VS先代剑圣》《剑圣VS前代剑圣》《特蕾西亚·范·阿斯特雷亚》。" }
+  { title: "WEB 第五章：剑鬼与先代剑圣", status: "verified", note: "第71至73节《剑鬼VS先代剑圣》《剑圣VS前代剑圣》《特蕾西亚·范·阿斯特雷亚》。" ,
+  { title: "WEB 第一章：莱茵哈鲁特与菜月昴", status: "verified", note: "第15节记载莱茵哈鲁特制止混混围堵昴并以骑士身份介入；第21节记载他赶到赃物库战场、向昴致歉并安排撤离。WEB 汉化文本，文库版待校勘。" },
+  { title: "WEB 第一章：莱茵哈鲁特与菲鲁特", status: "verified", note: "第21节记载菲鲁特因昴留下断后而折返回去求援，莱茵哈鲁特回应求助并迎战艾尔莎；后续骑士关系另以动画官方角色页交叉确认。" },
+  { title: "WEB 第三章：威尔海姆挥剑的理由", status: "verified", note: "第60节追溯威尔海姆为守护家族而寻求剑术，并写到他与特蕾西亚相识后逐渐转向保护同伴。" },
 ];
 
 const storageKey = "astreaArchiveRecordsV2";
@@ -27,13 +30,16 @@ function loadRecords() {
   try {
     const saved = JSON.parse(localStorage.getItem(storageKey));
     if (!Array.isArray(saved)) return [...seedRecords];
-    return saved
+    const merged = new Map(seedRecords.map(item => [item.title, { ...item }]));
+    saved
       .filter(item => item && typeof item === "object")
       .map(item => ({
         title: String(item.title || "未命名记录"),
         note: String(item.note || ""),
         status: item.status === "verified" ? "verified" : "pending"
-      }));
+      }))
+      .forEach(item => merged.set(item.title, item));
+    return [...merged.values()];
   } catch (error) {
     console.warn("无法读取本地档案记录，将使用默认资料。", error);
     return [...seedRecords];
