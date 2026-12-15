@@ -137,3 +137,29 @@ document.querySelectorAll("#mainNav a").forEach(link => {
 });
 
 render();
+
+ 
+// Homepage archive dashboard: counts are derived from the same local source register.
+const archiveQuoteItems = [
+  { text: "「――そこまでだ」", source: "原作官方角色介绍 · 莱茵哈鲁特", url: "https://www.re-zero.com/character/" },
+  { text: "「騎士の中の騎士」", source: "TV动画官方角色介绍 · 骑士中的骑士", url: "https://re-zero-anime.jp/tv/character/" },
+  { text: "「フェルト様の騎士」", source: "TV动画官方角色介绍 · 菲鲁特的骑士", url: "https://re-zero-anime.jp/tv/character/" }
+];
+const quoteText = document.getElementById("archiveQuote");
+const quoteSource = document.getElementById("archiveQuoteSource");
+const quoteButton = document.getElementById("nextArchiveQuote");
+let quoteIndex = 0;
+function showArchiveQuote() {
+  if (!quoteText || !quoteSource) return;
+  quoteText.textContent = archiveQuoteItems[quoteIndex].text;
+  quoteSource.textContent = archiveQuoteItems[quoteIndex].source;
+}
+if (quoteButton) quoteButton.addEventListener("click", () => {
+  quoteIndex = (quoteIndex + 1) % archiveQuoteItems.length;
+  showArchiveQuote();
+});
+showArchiveQuote();
+const recordCountNode = document.getElementById("archiveRecordCount");
+const verifiedCountNode = document.getElementById("archiveVerifiedCount");
+if (recordCountNode) recordCountNode.textContent = String(records.length);
+if (verifiedCountNode) verifiedCountNode.textContent = String(records.filter(item => item.status === "verified").length);
