@@ -31,7 +31,7 @@ const seedRecords = [
   { title: "莱茵哈鲁特｜Wiki人物总档与加护索引", status: "verified", note: "https://rezero.fandom.com/zh/wiki/角色:莱茵哈鲁特 社区整理的人物资料、能力与装备入口；加护列表需逐条回到原作核验。" },
   { title: "莱茵哈鲁特｜Wiki经历与家族时间线", status: "verified", note: "https://rezero.fandom.com/zh/wiki/角色:莱茵哈鲁特/经历 社区整理的出生、卢安娜沉睡、五岁继承剑圣加护及阿斯特雷亚家族事件时间线。" },
   { title: "莱茵哈鲁特｜社区人物志：历史、性格与能力来源（无引用篇）", status: "verified", note: "https://rezero.fandom.com/zh/f/p/4400000000000044233 2023-05-29发布的社区长文，原文链接至Bilibili。分历史、性格、能力来源、附加四部分。作为分析文章参考，其中推测与作者解释必须和原作可核验事实分层，不当作官方设定。" },
-  { title: "莱茵哈鲁特｜社区人物志配套引用索引", status: "pending", note: "https://rezero.fandom.com/zh/f/p/4400000000000044234 与无引用篇配套的引用页。当前网页抓取无法读取正文，先登记为待核验索引，后续逐条确认引用出处与原作章节。" },
+  { title: "莱茵哈鲁特｜社区人物志配套引用索引（用户提供完整引用表）", status: "verified", note: "https://rezero.fandom.com/zh/f/p/4400000000000044234 配套引用表已由用户提供文本。含长月问答、菲鲁特篇、Once Upon a time in Lugunica、文库第4/16/20卷及EX4篇章定位。已按原编号收录；[10]原帖引文截断，文库章节与译文仍需独立校勘。" },
 ];
 
 const storageKey = "astreaArchiveRecordsReinhardV3";
