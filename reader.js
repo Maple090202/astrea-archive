@@ -19,7 +19,7 @@ function filtered(){let q=$("chapterSearch").value.trim().toLowerCase(),arc=$("a
 function render(){let rows=filtered(),nav=rows.map(c=>'<a href="#'+c.id+'" data-nav="'+c.id+'">'+c.date+' · '+esc(c.title)+'</a>').join("");$("chapterNav").innerHTML=nav;if(!rows.length){$("chapterContent").innerHTML='<div class="chapter-empty">没有找到匹配条目。试试「剑圣」「家族」「卢安娜」「花田」等相关词。</div>';return}let html="",last=null;rows.forEach(c=>{if(c.arc!==last){html+='<div class="arc-heading">ARC '+String(c.arc).padStart(2,"0")+' / '+c.date+'</div>';last=c.arc}html+='<article class="chapter-card" id="'+c.id+'" data-chapter="'+c.id+'"><div class="chapter-meta"><span>'+c.date+' · WEB 第'+c.arc+'章第'+c.section+'节</span><span>'+(c.people.includes("莱茵哈鲁特")?"本人登场或明确提及":"家族背景")+'</span></div><h2>'+esc(c.title)+'</h2><p class="chapter-subtitle">'+esc(c.subtitle)+'</p><p>'+esc(c.summary)+'</p><p class="evidence-note">'+esc(c.note)+'</p><div class="chapter-meta">'+c.people.map(p=>'<span>'+esc(p)+'</span>').join("")+'</div><div class="related-links">'+c.related.map(id=>{let r=chapters.find(x=>x.id===id);return r?'<a href="#'+r.id+'" data-related="'+r.id+'">关联：'+esc(r.title)+'</a>':""}).join("")+'</div><div class="chapter-actions"><a href="'+c.url+'" target="_blank" rel="noopener">打开作者公开 WEB 原文 ↗</a><button type="button" data-save="'+c.id+'">'+(bookmarks.includes(c.id)?"★ 已收藏":"☆ 收藏篇章")+'</button><button type="button" data-quote="'+c.id+'">摘录梗概</button></div></article>'});$("chapterContent").innerHTML=html;document.querySelectorAll("[data-nav],[data-related]").forEach(a=>a.addEventListener("click",()=>setTimeout(()=>highlight(a.dataset.nav||a.dataset.related),60)));document.querySelectorAll("[data-save]").forEach(b=>b.addEventListener("click",()=>toggle(b.dataset.save)));document.querySelectorAll("[data-quote]").forEach(b=>b.addEventListener("click",()=>excerpt(b.dataset.quote)));updateNav()}
 function highlight(id){document.querySelectorAll(".chapter-card.highlighted").forEach(x=>x.classList.remove("highlighted"));let el=$(id);if(el){el.classList.add("highlighted");el.scrollIntoView({behavior:"smooth",block:"start"});activeChapter=id;updateNav()}}
 function toggle(id){bookmarks=bookmarks.includes(id)?bookmarks.filter(x=>x!==id):bookmarks.concat(id);saveBookmarks();render()}
-function excerpt(id){let c=chapters.find(x=>x.id===id);if(!c)return;let a=JSON.parse(localStorage.getItem("astreaArchiveQuoteCardsV1")||"[]");a.unshift({title:c.title,chapter:c.date+" WEB 第"+c.arc+"章第"+c.section+"节",summary:c.summary,source:c.url,savedAt:new Date().toISOString()});localStorage.setItem("astreaArchiveQuoteCardsV1",JSON.stringify(a));alert("已将本条原创梗概保存到本机摘录库。")}
+function excerpt(id){let c=chapters.find(x=>x.id===id);if(!c)return;activeChapter=id;$("quoteText").value=c.summary;$("quoteModal").hidden=false;document.body.classList.add("quote-modal-open");drawQuoteCard()}
 function updateNav(){document.querySelectorAll("[data-nav]").forEach(a=>a.classList.toggle("active",a.dataset.nav===activeChapter))}
 function exportData(){let d={type:"astrea-archive-bookmarks",version:1,bookmarks:bookmarks,excerpts:JSON.parse(localStorage.getItem("astreaArchiveQuoteCardsV1")||"[]")};let blob=new Blob([JSON.stringify(d,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="astrea-archive-bookmarks.json";a.click();URL.revokeObjectURL(url)}
 function importData(file){let r=new FileReader();r.onload=()=>{try{let d=JSON.parse(r.result);if(d.type!=="astrea-archive-bookmarks"||!Array.isArray(d.bookmarks))throw Error();bookmarks=[...new Set(bookmarks.concat(d.bookmarks.filter(id=>chapters.some(c=>c.id===id))))];saveBookmarks();if(Array.isArray(d.excerpts))localStorage.setItem("astreaArchiveQuoteCardsV1",JSON.stringify(d.excerpts));render();alert("书签导入完成。")}catch(e){alert("文件格式不正确，未导入。")}};r.readAsText(file)}
@@ -31,3 +31,47 @@ $("bookmarkCurrent").addEventListener("click",()=>{if(!activeChapter){alert("请
 $("exportBookmarks").addEventListener("click",exportData);$("importBookmarks").addEventListener("click",()=>$("bookmarkFile").click());$("bookmarkFile").addEventListener("change",e=>{if(e.target.files[0])importData(e.target.files[0]);e.target.value=""});
 window.addEventListener("scroll",()=>{let max=document.documentElement.scrollHeight-innerHeight,p=max>0?Math.min(100,Math.round(scrollY/max*100)):0;$("progressBar").style.width=p+"%";$("progressLabel").textContent=(language==="zh"?"阅读进度 ":"Progress ")+p+"%"},{passive:true});
 render();
+
+/* Excerpt card studio: all rendering stays in the visitor's browser. */
+let quoteImageData = "";
+const quotePalettes = {
+ midnight:{bg:"#101a2b",panel:"#1a2b43",ink:"#f2eadb",accent:"#d6bc81",muted:"#aebbd0"},
+ ivory:{bg:"#eee5d2",panel:"#f8f1e4",ink:"#2c3140",accent:"#9a7540",muted:"#6e6a61"},
+ rose:{bg:"#382333",panel:"#563448",ink:"#f8e8e9",accent:"#e7a6b6",muted:"#d0b4c1"},
+ forest:{bg:"#142a28",panel:"#1d3a35",ink:"#edf0df",accent:"#b8c78b",muted:"#b2c2b4"}
+};
+function drawQuoteCard(){
+ const canvas=$("quoteCanvas"),ctx=canvas.getContext("2d"),ratio=$("quoteRatio").value.split(":").map(Number),w=900,h=Math.round(900*ratio[1]/ratio[0]);
+ canvas.width=w;canvas.height=h;
+ const p=quotePalettes[$("quotePalette").value]||quotePalettes.midnight;
+ ctx.fillStyle=p.bg;ctx.fillRect(0,0,w,h);
+ if(quoteImageData){const img=new Image();img.onload=()=>{ctx.save();ctx.globalAlpha=.22;let scale=Math.max(w/img.width,h/img.height),iw=img.width*scale,ih=img.height*scale;ctx.drawImage(img,(w-iw)/2,(h-ih)/2,iw,ih);ctx.restore();drawQuoteOverlay(ctx,w,h,p)};img.src=quoteImageData;return}
+ drawQuoteOverlay(ctx,w,h,p);
+}
+function drawQuoteOverlay(ctx,w,h,p){
+ ctx.fillStyle=p.panel;ctx.globalAlpha=.94;ctx.fillRect(54,54,w-108,h-108);ctx.globalAlpha=1;
+ ctx.strokeStyle=p.accent;ctx.lineWidth=2;ctx.strokeRect(76,76,w-152,h-152);
+ ctx.fillStyle=p.accent;ctx.font="500 24px Georgia, serif";ctx.textAlign="center";ctx.fillText("ASTREA  ARCHIVE",w/2,145);
+ ctx.fillRect(w/2-48,177,96,2);
+ const raw=$("quoteText").value.trim()||"在这里写下值得珍藏的句子。";
+ const maxWidth=w-210,lineHeight=54;ctx.font="34px 'Noto Serif SC', serif";ctx.fillStyle=p.ink;ctx.textAlign="left";
+ const lines=[];let line="";
+ for(const ch of raw){if(ch==="\n"){lines.push(line);line="";continue}if(ctx.measureText(line+ch).width>maxWidth&&line){lines.push(line);line=ch}else line+=ch}
+ if(line)lines.push(line);
+ const maxLines=Math.max(3,Math.floor((h-420)/lineHeight)),shown=lines.slice(0,maxLines),total=shown.length*lineHeight,y=Math.max(250,(h-total)/2);
+ shown.forEach((t,i)=>ctx.fillText(t,w/2- maxWidth/2,y+i*lineHeight));
+ if(lines.length>maxLines){ctx.fillStyle=p.accent;ctx.font="22px serif";ctx.fillText("……",w/2- maxWidth/2,y+maxLines*lineHeight)}
+ const chapter=activeChapter?chapters.find(c=>c.id===activeChapter):null;
+ ctx.textAlign="center";ctx.fillStyle=p.muted;ctx.font="20px Georgia, serif";
+ ctx.fillText(chapter?chapter.date+" · WEB "+chapter.arc+" / "+chapter.section:"PERSONAL EXCERPT",w/2,h-190);
+ ctx.fillStyle=p.accent;ctx.font="18px Georgia, serif";ctx.fillText("A PERSONAL READING ARCHIVE",w/2,h-145);
+}
+$("quickExcerpt").addEventListener("click",()=>{if(!activeChapter){const first=filtered()[0];if(first)activeChapter=first.id}excerpt(activeChapter)});
+$("closeQuoteModal").addEventListener("click",()=>{$("quoteModal").hidden=true;document.body.classList.remove("quote-modal-open")});
+$("quoteModal").addEventListener("click",e=>{if(e.target===$("quoteModal")){$("quoteModal").hidden=true;document.body.classList.remove("quote-modal-open")}});
+$("quoteText").addEventListener("input",drawQuoteCard);
+$("quoteRatio").addEventListener("change",drawQuoteCard);
+$("quotePalette").addEventListener("change",drawQuoteCard);
+$("renderQuote").addEventListener("click",drawQuoteCard);
+$("quoteImage").addEventListener("change",e=>{const file=e.target.files[0];if(!file){quoteImageData="";drawQuoteCard();return}const reader=new FileReader();reader.onload=()=>{quoteImageData=reader.result;drawQuoteCard()};reader.readAsDataURL(file)});
+$("saveQuote").addEventListener("click",()=>{drawQuoteCard();const canvas=$("quoteCanvas"),a=document.createElement("a"),stamp=new Date().toISOString().slice(0,10);a.download="astrea-excerpt-"+stamp+".png";a.href=canvas.toDataURL("image/png");a.click();let saved=JSON.parse(localStorage.getItem("astreaArchiveQuoteCardsV1")||"[]");saved.unshift({text:$("quoteText").value,chapter:activeChapter,savedAt:new Date().toISOString(),ratio:$("quoteRatio").value,palette:$("quotePalette").value});localStorage.setItem("astreaArchiveQuoteCardsV1",JSON.stringify(saved.slice(0,100)))});
