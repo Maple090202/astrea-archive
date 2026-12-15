@@ -1,5 +1,8 @@
 const seedRecords = [
   { title: "原作官方角色介绍", status: "verified", note: "https://www.re-zero.com/character/ 角色简介、人物描述与标志性台词。" },
+  { title: "作者动态｜芙蕾德莉卡生日寄语（2026-12-06）", status: "verified", note: "https://x.com/nezumiironyanko/status/2129492221649117675 长月达平公开谈及芙蕾德莉卡的角色定位与后续戏份；作者社交媒体补充，不等同原作正文。" },
+  { title: "官方动态｜TV动画第四季视觉图公告（2025-11-16）", status: "verified", note: "https://x.com/Rezero_official/status/1989997119592124767 官方账号发布第四季主视觉图与播出情报，属于动画官方公告。" },
+  { title: "官方角色立绘总索引", status: "verified", note: "https://www.re-zero.com/character/ 原作官方角色介绍页现列角色立绘，网站已建立人物视觉索引并逐张链接官方原图。" },
   { title: "TV 动画官方角色页", status: "verified", note: "https://re-zero-anime.jp/tv/character/ 莱茵哈鲁特身份、剑圣称号与菲鲁特骑士身份。" },
   { title: "长月达平老师官方问答（2026-05-02）", status: "verified", note: "https://www.re-zero.com/news/2632/ 第44题：历代剑圣与“ヴァン”称号的关系、威尔海姆的特殊情况。含最新卷剧透。" },
   { title: "阿斯特雷亚家“ヴァン”称号考据", status: "verified", note: "区分家族称号、剑圣加护与个人功绩。依据原作官方站2026-05-02作者问答。" },
