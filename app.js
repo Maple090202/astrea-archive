@@ -5,21 +5,20 @@ const seedRecords = [
   { title: "阿斯特雷亚家“ヴァン”称号考据", status: "verified", note: "区分家族称号、剑圣加护与个人功绩。依据原作官方站2026-05-02作者问答。" },
   { title: "WEB 版中文目录", status: "verified", note: "社区汉化目录，用于章节定位，不能与文库版自动视为同一文本。" },
   { title: "阿斯特雷亚家族详细谱系", status: "pending", note: "已确认卢安娜·阿斯特雷亚（ルアンナ / Louanna）为海因克尔之妻、莱茵哈鲁特之母；继续补齐旁系与代际关系。" },
-  { title: "卢安娜·阿斯特雷亚人物档案", status: "verified", note: "日文：ルアンナ・アストレア；英文：Louanna Astrea。莱茵哈鲁特的母亲、海因克尔的妻子，长期处于「睡美人」沉睡状态。病因与角色推测需分层记录。" },
+  { title: "卢安娜·阿斯特雷亚人物档案", status: "verified", note: "日文：ルアンナ・アストレア；英文：Louanna Astrea。莱茵哈鲁特的母亲、海因克尔的妻子。WEB 第九章36、44节揭示沉睡与莱茵哈鲁特有关，非暴食造成；具体机制仍待正文说明。" },
   { title: "加护名称与效果清单", status: "pending", note: "逐条补充首次出现章节、效果、限制与版本差异。" },
   { title: "动画／游戏／外传出场索引", status: "pending", note: "建立独立媒介索引，区分正篇、改编与衍生作品。" },
   { title: "《最優紀行》（EX4）相关内容", status: "pending", note: "官方问答确认莱茵哈鲁特与塞西尔斯在该外传中有交集；需补正式书目信息、原文场景与中文译名校勘。" },
   { title: "莱茵哈鲁特 ARC 05／09／10 出场校勘", status: "pending", note: "社区角色索引可作为定位线索，须回查 WEB 原文、文库出版卷次与动画改编，不把索引直接当最终出场表。" },
   { title: "WEB 第一章：剑圣初登场", status: "verified", note: "第15节《被称为〈剑圣〉的男人》与第21节《剑圣的威力》。用户提供的 re0-web-teedoc 中文目录定位；属于 WEB 汉化版章节索引。" },
   { title: "WEB 第三章：威尔海姆家族往事", status: "verified", note: "第60节《威尔海姆·梵·阿斯特雷亚》。用于追踪威尔海姆、特蕾西亚与剑圣历史。" },
-  { title: "WEB 第五章：剑鬼与先代剑圣", status: "verified", note: "第71至73节《剑鬼VS先代剑圣》《剑圣VS前代剑圣》《特蕾西亚·范·阿斯特雷亚》。" ,
+  { title: "WEB 第五章：剑鬼与先代剑圣", status: "verified", note: "第71至73节《剑鬼VS先代剑圣》《剑圣VS前代剑圣》《特蕾西亚·范·阿斯特雷亚》。" },
   { title: "WEB 第一章：莱茵哈鲁特与菜月昴", status: "verified", note: "第15节记载莱茵哈鲁特制止混混围堵昴并以骑士身份介入；第21节记载他赶到赃物库战场、向昴致歉并安排撤离。WEB 汉化文本，文库版待校勘。" },
   { title: "WEB 第一章：莱茵哈鲁特与菲鲁特", status: "verified", note: "第21节记载菲鲁特因昴留下断后而折返回去求援，莱茵哈鲁特回应求助并迎战艾尔莎；后续骑士关系另以动画官方角色页交叉确认。" },
   { title: "WEB 第三章：威尔海姆挥剑的理由", status: "verified", note: "第60节追溯威尔海姆为守护家族而寻求剑术，并写到他与特蕾西亚相识后逐渐转向保护同伴。" },
-  { title: "WEB 第五章：特蕾西亚回望阿斯特雷亚三代", status: "verified", note: "第73节以特蕾西亚的回忆视角写海因克尔、卢安娜与莱茵哈鲁特的家庭悲剧；“谁也没有错”不是没有人受伤，也不是替任何行为开脱。" },
-  { title: "WEB 第九章：卢安娜睡美人的推理", status: "verified", note: "第36节菲鲁特根据卢安娜与其他睡美人不同的记忆状态，推断沉睡原因可能与莱茵哈鲁特有关；明确标记为角色推断。" },
-  { title: "WEB 第十章：海因克尔讲述卢安娜", status: "verified", note: "第46节海因克尔回忆卢安娜沉睡已久、自己尝试求医并试图用龙之血救她，以及龙之血误入自己身体后的连锁悲剧。" },
-  { title: "原文短引与中文细读", status: "verified", note: "关系档案增加日文短引、中文释义与独立分析；链接作者公开 WEB 原文，不混同社区汉化和文库版。" },
+  { title: "WEB 第九章36节：卢安娜沉睡之谜", status: "verified", note: "日文原文 https://ncode.syosetu.com/n2267be/732/ 。菲鲁特指出卢安娜并非暴食受害者，并将原因指向莱茵哈鲁特；这是重要推理节点。" },
+  { title: "WEB 第九章44节：沉睡原因的叙述确认", status: "verified", note: "日文原文 https://ncode.syosetu.com/n2267be/740/ 。叙述层面指出卢安娜的沉睡与儿子莱茵哈鲁特有关。" },
+  { title: "WEB 第十章46节：阿斯特雷亚家的悲剧", status: "verified", note: "日文原文 https://ncode.syosetu.com/n2267be/806/ 。海因克尔承认十五年前为取得龙之血而造成王城警备漏洞并盗血；章节补充卢安娜沉睡、特蕾西亚之死与加护转移的时间链。" }
 ];
 
 const storageKey = "astreaArchiveRecordsV2";
