@@ -3,7 +3,7 @@
   const $ = id => document.getElementById(id);
   const DB="astrea-private-novel-library", STORE="novel";
   const fullNames=["莱因哈鲁特·梵·阿斯特雷亚","莱茵哈鲁特·梵·阿斯特雷亚"];
-  const names=["莱因哈鲁特","莱茵哈鲁特"];
+  const names=["莱因哈鲁特","莱茵哈鲁特"];\n  const contextTerms=["剑圣","阿斯特雷亚","剑圣家族","阿斯特雷亚家"];
   let candidates=[], selected=new Set();
   const sectionHead=/^(?:序章.*|终章.*|第[一二三四五六七八九十百零0-9]+章.*|幕间.*|后记|文前|版权信息)$/;
   const volHead=/^(\d{2})从零开始的异世界生活$/;
@@ -33,7 +33,7 @@
   function render(){
     const root=$("reinhardCandidateList"),q=$("reinhardCandidateSearch").value.trim().toLowerCase(),mode=$("reinhardCandidateMode").value;
     root.replaceChildren();
-    const shown=candidates.filter(x=>(mode==="all"||(mode==="full"&&x.kind==="全名提及")||(mode==="short"&&x.kind==="姓名提及"))&&(!q||(x.text+" "+x.chapter+" "+x.volume).toLowerCase().includes(q)));
+    const shown=candidates.filter(x=>(mode==="all"||(mode==="full"&&x.kind==="全名提及")||(mode==="short"&&x.kind==="姓名提及")||(mode==="context"&&x.kind==="身份／家族线索"))&&(!q||(x.text+" "+x.chapter+" "+x.volume).toLowerCase().includes(q)));
     shown.forEach(x=>{
       const card=document.createElement("div");card.className="curation-item";
       const label=document.createElement("label"),check=document.createElement("input");check.type="checkbox";check.checked=selected.has(x.id);
