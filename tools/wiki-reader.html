@@ -19,7 +19,7 @@ a{color:var(--accent)}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12
 footer{color:var(--muted);font-size:12px;margin-top:30px}
 @media(max-width:560px){.controls{grid-template-columns:1fr}.controls button{width:100%}}
 </style>
-</head>
+<link rel="stylesheet" href="../redesign.css"></head>
 <body><main>
 <div class="eyebrow">ASTREA ARCHIVE / RESEARCH TOOLS</div>
 <h1>Wiki Reader</h1>
@@ -146,4 +146,4 @@ footer{color:var(--muted);font-size:12px;margin-top:30px}
     const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="astrea-wiki-"+lastData.pageid+".json";a.click();URL.revokeObjectURL(url);
   });
 })();
-</script></body></html>
+</script><script src="../motion.js"></script></body></html>
