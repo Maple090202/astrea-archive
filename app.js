@@ -26,6 +26,10 @@ const seedRecords = [
   { title: "莱茵哈鲁特｜KADOKAWA 第三季亚克力立牌", status: "verified", note: "https://store.kadokawa.co.jp/shop/g/g302410000130/ KADOKAWA官方商店的第三季莱茵哈鲁特单人亚克力立牌，使用第三季角色等身插画，预计2025年3月发售，现为已结束销售的历史商品记录。" },
   { title: "莱茵哈鲁特｜作者小説家になろう官方作者主页", status: "verified", note: "https://mypage.syosetu.com/235132/ 长月达平以「鼠色猫／長月達平」名义的作者主页，说明Re:ゼロ WEB连载与书籍化信息，并链接作者个人X及作品官方账号。作为作者身份与原始WEB作品来源入口。" },
   { title: "莱茵哈鲁特｜官方动画 YouTube 频道", status: "verified", note: "https://www.youtube.com/@Rezero_official Re:ゼロ动画官方YouTube频道。可检索角色出场片段、官方PV、先行影像及动画相关特别节目；只登记能明确定位莱茵哈鲁特的单条视频，不用全作品宣传视频凑数。" },
+  { title: "莱茵哈鲁特｜Wiki生日问答：童年与剑术", status: "verified", note: "https://rezero.fandom.com/zh/wiki/存档:莱茵哈鲁特/问答 2018-01-01作者生日问答中文译文存档；约五岁第一次拿剑等细节。社区翻译，非官方中文原文。" },
+  { title: "莱茵哈鲁特｜Wiki生日问答：日常与饮食", status: "verified", note: "https://rezero.fandom.com/zh/wiki/存档:莱茵哈鲁特/问答 2018-01-01作者生日问答中文译文存档；助人为乐、喜欢与人一起吃饭、私服变化等。" },
+  { title: "莱茵哈鲁特｜Wiki人物总档与加护索引", status: "verified", note: "https://rezero.fandom.com/zh/wiki/角色:莱茵哈鲁特 社区整理的人物资料、能力与装备入口；加护列表需逐条回到原作核验。" },
+  { title: "莱茵哈鲁特｜Wiki经历与家族时间线", status: "verified", note: "https://rezero.fandom.com/zh/wiki/角色:莱茵哈鲁特/经历 社区整理的出生、卢安娜沉睡、五岁继承剑圣加护及阿斯特雷亚家族事件时间线。" },
 ];
 
 const storageKey = "astreaArchiveRecordsReinhardV3";
