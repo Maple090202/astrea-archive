@@ -11,7 +11,7 @@ const seedRecords = [
   { title: "莱茵哈鲁特｜Rezero_info情报线索", status: "pending", note: "https://x.com/Rezero_info 非官方粉丝情报汇总账号；仅作线索，必须回链官方来源后才能作为事实依据。" },
   { title: "莱茵哈鲁特｜Re:ゼロス官方手游历史档案", status: "verified", note: "https://x.com/re_zero_rezelos 官方 Lost in Memories 手游账号，游戏于2023-05-12结束服务；仅用于追溯莱茵哈鲁特相关旧活动与卡面。" },
   { title: "莱茵哈鲁特｜WEB第三章第60节家族背景", status: "verified", note: "https://ncode.syosetu.com/n2267be/137/ 威尔海姆经历与阿斯特雷亚家族背景，仅作为莱茵哈鲁特祖父与家族史资料。" },
-  { title: "莱茵哈鲁特｜WEB第五章第73节家族背景", status: "verified", note: "https://ncode.syosetu.com/n2267be/390/ 特蕾西亚与威尔海姆及三代阿斯特雷亚家族背景，作为莱茵哈鲁特祖辈资料。" }
+  { title: "莱茵哈鲁特｜WEB第五章第73节家族背景", status: "verified", note: "https://ncode.syosetu.com/n2267be/390/ 特蕾西亚与威尔海姆及三代阿斯特雷亚家族背景，作为莱茵哈鲁特祖辈资料。" },
   { title: "莱茵哈鲁特｜作者长月达平 2026年8月官方问答：花坛、料理与生活变化", status: "verified", note: "https://www.re-zero.com/news/2666/ 原作官网于2026-08-21公开的45卷纪念谈话会问答。作者谈到莱茵哈鲁特成为菲鲁特骑士后的变化：照料特蕾西亚留下的花坛、学习制作甜点、在厨房哼歌。原始作者答复，直接关联角色日常与人物变化。" },
   { title: "莱茵哈鲁特｜作者长月达平 2026年5月官方问答：不死鸟加护与战斗", status: "verified", note: "https://www.re-zero.com/news/2632/ 原作官网于2026-05-02公开的第十章与动画第四季纪念问答。作者回答第3题，解释莱茵哈鲁特的不死鸟加护及其复活机制；同场问答亦涉及其幼年力量与阿斯特雷亚家族背景。最新剧情问答，含剧透。" },
   { title: "莱茵哈鲁特｜作者谈创作时反复核对角色设定", status: "verified", note: "https://www.re-zero.com/news/2666/ 2026-08-21作者问答第24题。长月达平表示写作时会回看相关角色篇章，尤其莱茵哈鲁特相关设定常需要回顾已写与未写内容。这是作者关于角色设定连续性管理的直接说明。" },
