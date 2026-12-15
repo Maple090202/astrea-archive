@@ -135,3 +135,33 @@
 .wiki-credit{margin-top:22px;padding:20px 22px;background:#e9e3d7;border-left:3px solid #b99b61}
 .wiki-credit p{font-size:11px;line-height:2;color:#666}
 @media(max-width:760px){.wiki-dossier-grid{grid-template-columns:1fr}.wiki-dossier{min-height:0}}
+
+/* Archive-inspired homepage dashboard */
+.archive-dashboard{max-width:1100px;margin:0 auto;padding:62px 7vw 54px;background:#f2eee5;color:#29374d}
+.dashboard-heading{max-width:660px;margin:0 auto 28px;text-align:center}
+.dashboard-heading>span,.dashboard-card>span,.dashboard-feature>span,.quote-of-archive>div>span,.archive-count>span{font:10px "Cormorant Garamond",serif;letter-spacing:2px;color:#a1844e}
+.dashboard-heading h2{font-size:clamp(23px,3vw,34px);font-weight:500;margin:12px 0}
+.dashboard-heading p{font-size:12px;line-height:1.9;color:#777}
+.dashboard-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:13px}
+.dashboard-feature,.dashboard-card{display:flex;flex-direction:column;align-items:flex-start;min-height:170px;padding:21px;background:#fff;border:1px solid #ddd4c4;text-decoration:none;color:#29374d;transition:transform .2s,box-shadow .2s}
+.dashboard-feature{grid-row:span 2;justify-content:flex-end;min-height:353px;background:linear-gradient(160deg,#243954,#101a2b);color:#f5efe3;border-color:#b99b61}
+.dashboard-feature>span{color:#d2b77e}
+.dashboard-feature strong,.dashboard-card strong{font-size:21px;font-weight:500;margin:12px 0 7px}
+.dashboard-feature p,.dashboard-card p{font-size:11px;line-height:1.9;color:#85858a;margin:0 0 18px}
+.dashboard-feature p{color:#c4ccd6}
+.dashboard-feature b,.dashboard-card b{margin-top:auto;font-size:10px;font-weight:500;color:#a1844e}
+.dashboard-feature b{color:#e0c78f}
+.dashboard-card:hover,.dashboard-feature:hover{transform:translateY(-3px);box-shadow:0 10px 25px #17263b18}
+.dashboard-lower{display:grid;grid-template-columns:1.4fr 1fr;gap:13px;margin-top:13px}
+.quote-of-archive,.archive-count{padding:20px 22px;background:#fff;border:1px solid #ddd4c4}
+.quote-of-archive>div{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.quote-of-archive button{border:1px solid #d8c9a9;background:#f8f5ed;padding:6px 10px;color:#806b43;font-size:10px;cursor:pointer}
+.quote-of-archive blockquote{margin:17px 0 8px;color:#26364e;font-family:"Noto Serif SC",serif;font-size:20px;line-height:1.8}
+.quote-of-archive p,.quote-of-archive a{font-size:10px;color:#89857d}
+.quote-of-archive a{display:inline-block;margin-top:9px;color:#8a7041}
+.archive-count>div{display:flex;align-items:baseline;gap:10px;margin-top:12px}
+.archive-count strong{font:30px "Cormorant Garamond",serif;color:#29374d}
+.archive-count small{font-size:10px;color:#777}
+.archive-count p{font-size:9px;line-height:1.7;color:#999;margin:9px 0 0}
+@media(max-width:700px){.archive-dashboard{padding:42px 18px}.dashboard-grid{grid-template-columns:1fr 1fr}.dashboard-feature{grid-column:1/-1;grid-row:auto;min-height:205px}.dashboard-lower{grid-template-columns:1fr}.dashboard-card{min-height:150px}.dashboard-heading{text-align:left}}
+@media(max-width:390px){.dashboard-grid{grid-template-columns:1fr}.dashboard-feature{grid-column:auto}.dashboard-card{min-height:125px}}
