@@ -63,7 +63,7 @@ footer{color:var(--muted);font-size:12px;margin-top:30px}
     let value = input.trim();
     try { if (/^https?:\/\//i.test(value)) { const u = new URL(value); value = decodeURIComponent(u.pathname.split("/").filter(Boolean).pop() || ""); } } catch {}
     value = value.replaceAll("_", " ");
-    return value.replace(/^角色:/, "");
+    return value;
   };
   async function api(params) {
     const url = new URL(API);
@@ -138,7 +138,7 @@ footer{color:var(--muted);font-size:12px;margin-top:30px}
   }
   $("read").addEventListener("click",()=>{const t=cleanTitle($("page").value);if(t)readPage(t);});
   $("page").addEventListener("keydown",e=>{if(e.key==="Enter")$("read").click();});
-  $("sample").addEventListener("click",()=>{ $("page").value="莱因哈鲁特·梵·阿斯特雷亚/关系"; readPage(cleanTitle($("page").value)); });
+  $("sample").addEventListener("click",()=>{ $("page").value="角色:莱因哈鲁特·梵·阿斯特雷亚/关系"; readPage(cleanTitle($("page").value)); });
   $("clear").addEventListener("click",()=>{$("result").style.display="none";lastData=null;setStatus("结果已清空。");});
   $("export").addEventListener("click",()=>{
     if(!lastData)return;
