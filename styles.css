@@ -48,3 +48,25 @@
 .visual-source-note p{font-size:11px;line-height:1.9;color:#737783;margin:7px 0}
 .visual-source-note a{font-size:11px}
 @media(max-width:760px){.official-portrait{max-width:100%;width:min(100%,300px);margin:0 auto 18px}}
+
+/* Louanna family dossier and WEB chapter navigation */
+.family-parents{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:620px;margin:8px auto}
+.family-parents .family-node{min-width:0;width:100%;margin:0}
+.luanna-dossier{max-width:760px;margin:34px auto 0;padding:26px 28px;background:#1a2a41;border:1px solid #c9ad7644;border-left:2px solid #c9ad76;text-align:left}
+.luanna-dossier .dossier-meta{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.luanna-dossier h3{font-size:21px;font-weight:500;color:#f5efe3;margin:17px 0}
+.luanna-facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0;padding:16px;background:#ffffff08}
+.luanna-facts div{display:grid;gap:5px}
+.luanna-facts small{font-size:10px;color:#c9ad76}
+.luanna-facts b{font-size:12px;color:#e4e8ee;font-weight:500}
+.luanna-dossier p{font-size:12px;line-height:2;color:#c4ccd6}
+.luanna-dossier .dossier-reading{color:#e0d3b6}
+.luanna-dossier>small{font-size:10px;line-height:1.8;color:#aab5c4}
+.web-chapter-index{margin-top:45px;padding-top:30px;border-top:1px solid #c9ad7655}
+.chapter-group{margin:18px 0;padding:20px 22px;background:#f7f4ed;border:1px solid #d9d1c2}
+.chapter-group h3{font-size:15px;font-weight:500;color:#28374c;margin:0 0 12px}
+.chapter-group a{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-top:1px solid #ded8cc;text-decoration:none;color:#34435a}
+.chapter-group a b{font-size:12px;font-weight:500}
+.chapter-group a span{font-size:10px;color:#88847b;text-align:right}
+.chapter-group a:hover b{color:#9a7940}
+@media(max-width:760px){.family-parents{grid-template-columns:1fr;max-width:360px}.luanna-dossier{padding:20px 17px}.luanna-facts{grid-template-columns:1fr 1fr}.chapter-group{padding:17px}.chapter-group a{flex-direction:column;gap:4px}.chapter-group a span{text-align:left}}
