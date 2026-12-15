@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111729">
+  <meta name="description" content="莱茵哈鲁特·梵·阿斯特雷亚资料档案。角色资料、造型、表情、制作资料与来源索引。">
+  <title>ASTREA ARCHIVE | 莱茵哈鲁特档案</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Astrea Archive 首页">
+      <span class="brand-mark">A</span><span><b>ASTREA</b><small>CHARACTER ARCHIVE</small></span>
+    </a>
+    <nav>
+      <a href="#profile">人物档案</a><a href="#visual">视觉资料</a><a href="#production">制作资料</a><a href="#sources">资料来源</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="打开导航">☰</button>
+    <button class="top-action" id="openAdd">＋ 添加记录</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-lines"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> THE SWORD SAINT / OFFICIAL REFERENCE INDEX</p>
+        <h1>莱茵哈鲁特<br><em>梵·阿斯特雷亚</em></h1>
+        <p class="hero-en">REINHARD VAN ASTREA</p>
+        <p class="hero-desc">剑圣之名，承载着家族的历史，也映照着一个人的选择。<br>这里收录可追溯来源的角色资料与视觉档案。</p>
+        <div class="hero-tags"><span>剣聖</span><span>近卫骑士团</span><span>阿斯特雷亚家</span></div>
+        <a class="scroll-link" href="#profile">向下阅览 <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="抽象剑圣主题视觉">
+        <div class="halo"></div><div class="crest"><span>✦</span><b>A</b><i>ASTREA</i></div>
+        <div class="sword"></div><div class="hero-caption">THE SWORD SAINT<br><small>「――そこまでだ」</small></div>
+      </div>
+      <div class="hero-index">NO. 001 <span>／</span> LUGUNICA KINGDOM</div>
+    </section>
+
+    <section class="quickfacts wrap" id="profile">
+      <div class="section-kicker">01 / CHARACTER FILE</div>
+      <div class="section-heading"><div><p class="eyebrow">IDENTITY & RECORD</p><h2>人物档案</h2></div><span class="verified">● 官方资料核验</span></div>
+      <div class="fact-grid">
+        <article class="fact-card main-fact"><span class="fact-label">FULL NAME</span><strong>莱茵哈鲁特·梵·阿斯特雷亚</strong><small>ラインハルト・ヴァン・アストレア</small></article>
+        <article class="fact-card"><span class="fact-label">称号</span><strong>剑圣</strong><small>剣聖 / Sword Saint</small></article>
+        <article class="fact-card"><span class="fact-label">所属</span><strong>近卫骑士团</strong><small>ルグニカ王国</small></article>
+        <article class="fact-card"><span class="fact-label">声优</span><strong>中村悠一</strong><small>Yuuichi Nakamura</small></article>
+      </div>
+      <div class="profile-layout">
+        <div class="profile-note">
+          <div class="note-symbol">❝</div>
+          <p>燃えるような赤毛に、空を映したような澄んだ青い瞳。洗練された仕草と言動の一つ一つに、他者への思いやりが満ちている。</p>
+          <small>原作官方角色介绍 · 摘要转述</small>
+        </div>
+        <div class="profile-text">
+          <h3>角色概述</h3>
+          <p>莱茵哈鲁特出身于世代辈出「剑圣」的名门阿斯特雷亚家，是被称为历代最强的剑圣。年纪轻轻便以「骑士中的骑士」闻名，拥有近乎无可挑剔的品格与实力。</p>
+          <p>他保护了菲鲁特，并作为她的骑士一同参与王选。官方介绍也特别强调了他在日常言行中体现出的体贴与对他人的关怀。</p>
+          <div class="source-inline">资料依据：<a href="https://re-zero-anime.jp/tv/character/" target="_blank" rel="noreferrer">TV动画官方角色页 ↗</a> · <a href="https://www.re-zero.com/character/" target="_blank" rel="noreferrer">原作官方角色页 ↗</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="visual-section" id="visual">
+      <div class="wrap">
+        <div class="section-kicker">02 / VISUAL LIBRARY</div>
+        <div class="section-heading"><div><p class="eyebrow">DESIGN · COSTUME · EXPRESSION</p><h2>视觉资料库</h2></div><p class="section-intro">按动画季别与资料类型筛选。官方设定图、三视图、表情差分与服装资料可逐条归档。</p></div>
+        <div class="toolbar">
+          <label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="搜索标题、关键词或来源…"></label>
+          <select id="seasonFilter" aria-label="按季别筛选"><option value="all">全部季别</option><option value="season1">第一季</option><option value="season2">第二季</option><option value="season3">第三季</option><option value="other">其他 / 未标注</option></select>
+          <select id="typeFilter" aria-label="按类型筛选"><option value="all">全部类型</option><option value="design">角色设计</option><option value="costume">服装造型</option><option value="expression">表情差分</option><option value="official">官方插画</option><option value="production">制作资料</option><option value="fan">待核验资料</option></select>
+          <button class="filter-reset" id="resetFilters">重置</button>
+        </div>
+        <div class="filter-chips"><button class="chip active" data-chip="all">全部记录</button><button class="chip" data-chip="verified">已核验</button><button class="chip" data-chip="unverified">待核验</button><button class="chip" data-chip="favorites">我的收藏</button></div>
+        <div class="record-grid" id="recordGrid"></div>
+        <div class="empty-state" id="emptyState" hidden>没有找到匹配的记录。试试其他关键词，或添加一条新资料。</div>
+        <div class="library-foot"><span id="recordCount">0 条记录</span><span>资料图片由使用者添加；请保留原始出处与版权信息。</span></div>
+      </div>
+    </section>
+
+    <section class="production wrap" id="production">
+      <div class="section-kicker">03 / PRODUCTION NOTES</div>
+      <div class="section-heading"><div><p class="eyebrow">ANIMATION REFERENCE</p><h2>制作资料索引</h2></div></div>
+      <div class="production-grid">
+        <article><span>01</span><h3>角色设定</h3><p>收录角色设计稿、正侧背三视图、比例与细节设定。上传时建议记录集数、页码及扫描来源。</p></article>
+        <article><span>02</span><h3>服装与道具</h3><p>区分常服、骑士服、礼装及特殊场合造型，记录配色、饰品与造型差异。</p></article>
+        <article><span>03</span><h3>表情与作画</h3><p>整理表情差分、关键帧、作画监督修正稿。非官方转载请标为「待核验」。</p></article>
+      </div>
+      <div class="notice"><b>档案标注原则</b><span>「官方已核验」仅用于能回溯至官方站点、出版物版权页或明确制作人员发布的材料。来源不明的网盘图、截图与二次转载统一标记为「待核验」，不将其包装成官方设定。</span></div>
+    </section>
+
+    <section class="sources-section" id="sources">
+      <div class="wrap">
+        <div class="section-kicker">04 / REFERENCES</div>
+        <div class="section-heading"><div><p class="eyebrow">SOURCE & VERIFICATION</p><h2>资料来源</h2></div></div>
+        <div class="source-list">
+          <a href="https://re-zero-anime.jp/tv/character/" target="_blank" rel="noreferrer"><span class="source-no">01</span><span><b>TV动画《Re:ゼロから始める異世界生活》官方角色介绍</b><small>角色身份、所属、称号、声优与人物简介</small></span><i>↗</i></a>
+          <a href="https://www.re-zero.com/character/" target="_blank" rel="noreferrer"><span class="source-no">02</span><span><b>《Re:ゼロから始める異世界生活》原作官方角色介绍</b><small>角色外观与人物介绍文本</small></span><i>↗</i></a>
+          <a href="https://kadokawa-animation.jp/lineup/re-zero-anime" target="_blank" rel="noreferrer"><span class="source-no">03</span><span><b>KADOKAWA Animation · 作品资料</b><small>动画制作与演职员信息</small></span><i>↗</i></a>
+        </div>
+        <p class="source-disclaimer">本网站为个人整理用资料索引，非官方运营网站，与原作版权方无隶属关系。角色名称、作品名称及相关素材的权利归各自权利人所有。请勿上传未经授权公开传播的扫描件。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand">ASTREA <span>ARCHIVE</span></div><p>AN UNOFFICIAL REFERENCE PROJECT · RE:ZERO</p><a href="#top">BACK TO TOP ↑</a></footer>
+
+  <dialog id="addDialog" class="modal">
+    <form method="dialog" id="addForm">
+      <button class="modal-close" value="cancel" aria-label="关闭">×</button>
+      <p class="eyebrow">ADD TO THE ARCHIVE</p><h2>添加资料记录</h2>
+      <label>资料标题<input name="title" required placeholder="例如：第三季骑士服设定"></label>
+      <div class="form-row"><label>季别<select name="season"><option value="other">其他 / 未标注</option><option value="season1">第一季</option><option value="season2">第二季</option><option value="season3">第三季</option></select></label>
+      <label>资料类型<select name="type"><option value="design">角色设计</option><option value="costume">服装造型</option><option value="expression">表情差分</option><option value="official">官方插画</option><option value="production">制作资料</option><option value="fan">待核验资料</option></select></label></div>
+      <label>图片地址（可留空）<input name="image" type="url" placeholder="https://…"></label>
+      <label>来源链接<input name="source" type="url" placeholder="https://…"></label>
+      <label>备注<textarea name="notes" rows="3" placeholder="出处、页码、集数、版权信息等"></textarea></label>
+      <label class="checkline"><input name="verified" type="checkbox"> 我已确认此资料的官方来源</label>
+      <button class="submit-btn" type="submit">保存记录</button>
+      <p class="modal-hint">记录保存在当前浏览器。清除浏览器数据或更换设备后不会自动同步。</p>
+    </form>
+  </dialog>
+
+  <dialog id="detailDialog" class="modal detail-modal"><button class="modal-close" id="detailClose" aria-label="关闭">×</button><div id="detailContent"></div></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
