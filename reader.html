@@ -41,7 +41,7 @@
 <section class="reinhard-curation" id="reinhardCuration">
   <div class="novel-library-head"><div><span class="eyebrow">REINHARD REFERENCE FINDER</span><h2>莱茵哈鲁特关联摘录筛选台</h2></div><span id="curationLocalBadge">仅本机处理</span></div>
   <p>从已导入的 TXT 中自动寻找姓名提及段落，并保留卷数、章节与原文件行号。筛选结果仅用于人工核对；涉及身份、家族、剑圣称号或上下文指代的间接关联，需要逐条确认后再收录。此处不会自动公开或上传任何原文。</p>
-  <div class="curation-tools"><input id="reinhardCandidateSearch" type="search" placeholder="筛选段落、章节或关键词"><select id="reinhardCandidateMode"><option value="all">全部姓名提及</option><option value="full">全名提及</option><option value="short">简称提及</option></select><button id="scanReinhardMentions" type="button">扫描本机正文</button><button id="exportReinhardCandidates" type="button" disabled>导出核对清单</button></div>
+  <div class="curation-tools"><input id="reinhardCandidateSearch" type="search" placeholder="筛选段落、章节或关键词"><select id="reinhardCandidateMode"><option value="all">全部姓名提及</option><option value="full">全名提及</option><option value="short">简称提及</option><option value="context">身份／家族线索</option></select><button id="scanReinhardMentions" type="button">扫描本机正文</button><button id="exportReinhardCandidates" type="button" disabled>导出核对清单</button></div>
   <div id="reinhardCandidateStatus" class="curation-status" role="status">导入小说 TXT 后，可扫描莱因／莱茵哈鲁特相关段落。</div>
   <div id="reinhardCandidateList" class="curation-list"></div>
 </section>
