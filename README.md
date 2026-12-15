@@ -30,11 +30,29 @@
 
 ```text
 astrea-archive/
-├── index.html    # 网站页面结构与档案内容
-├── styles.css    # 视觉样式、布局与移动端适配
-├── app.js        # 搜索、筛选、本地记录与移动导航
-└── README.md     # 项目说明
+├── .github/workflows/
+│   └── quality-check.yml  # 自动化质量检查
+├── scripts/
+│   └── check-site.mjs     # 页面结构与本地链接检查
+├── index.html             # 网站页面结构与档案内容
+├── styles.css             # 视觉样式、布局与移动端适配
+├── app.js                 # 搜索、筛选、本地记录与移动导航
+└── README.md              # 项目说明
 ```
+
+## 自动化检查
+
+GitHub Actions 会在向 `main` 分支推送提交、或向仓库发起 Pull Request 时自动运行检查：
+
+1. 检查 `index.html`、`styles.css`、`app.js` 等关键文件是否存在。
+2. 使用 Node.js 检查 `app.js` 的 JavaScript 语法。
+3. 检查 HTML 是否存在重复的 `id`。
+4. 检查页面内部锚点是否指向实际存在的元素。
+5. 检查页面引用的本地 CSS、JavaScript 等文件是否存在。
+
+检查结果可在仓库的 **Actions → ASTREA ARCHIVE quality checks** 中查看。检查失败时，日志会指出未通过的项目。
+
+这套工作流只做质量检查，不负责发布网站，也不会改变 GitHub Pages 的部署配置。当前检查不抓取外部网站，因此不会因为 Wiki 或官方站点临时不可用而误报。
 
 ## 本地运行
 
@@ -46,7 +64,7 @@ astrea-archive/
 
 ## GitHub Pages 部署
 
-本仓库采用 **从 `main` 分支的根目录（/ root）发布** 的方式。
+本仓库采用 **从 `main` 分支的根目录（/root）发布** 的方式。
 
 1. 打开仓库的 **Settings → Pages**。
 2. 在 **Build and deployment** 中将 **Source** 设为 **Deploy from a branch**。
@@ -76,13 +94,19 @@ astrea-archive/
 ## 资料来源
 
 ### 官方资料
+
 - [Re:Zero 原作官方角色介绍](https://www.re-zero.com/character/)
 - [TV 动画官方角色页面](https://re-zero-anime.jp/tv/character/)
 
 ### 社区辅助资料
-- [Re:Zero WEB 版中文目录（社区汉化）](https://teedoc.github.io/re0-web-teedoc/gitbook/book/markdown/ch/index.html)
-- [Re:Zero 中文 Wiki](https://rezero.fandom.com/zh/wiki/Re:从零开始的异世界生活_Wiki)
-- [Reinhard van Astrea / Relationships](https://rezero.fandom.com/wiki/Reinhard_van_Astrea/Relationships)
+
+- [Re:Zero 中文 Wiki](https://rezero.fandom.com/zh/wiki/Re:从零开始的异世界生活_Wiki)：综合检索入口，涵盖文库正传、WEB 版、短篇集、外传、特典等目录。适合查找人物、事件与文本线索；页面内容由社区维护，需核对其引用和版本。
+- [Re:Zero WEB 版中文目录（社区汉化）](https://teedoc.github.io/re0-web-teedoc/gitbook/book/markdown/ch/index.html)：用于定位 WEB 版章节，不等同于文库版。
+- [莱茵哈鲁特关系索引](https://rezero.fandom.com/wiki/Reinhard_van_Astrea/Relationships)：社区整理的关系线索，需回到原作确认语境。
+
+### 资料使用说明
+
+Wiki 与社区汉化目录是检索工具，不是官方出版物，也不能自动代表作者最终定稿。涉及角色关系、能力机制、台词或剧情结论时，优先回查对应的日文原作、文库版、官方动画资料或官方发布内容；如果只能找到社区转述，则在档案中标注“社区资料线索／待核验”。
 
 ## 维护状态
 
