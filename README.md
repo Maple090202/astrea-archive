@@ -19,7 +19,7 @@
 | 阿斯特雷亚家族 | 家族关系简图与亲属资料；明确收录卢安娜·阿斯特雷亚（ルアンナ／Louanna） |
 | 人物侧写 | 外貌气质、公共身份、骑士理想与叙事位置 |
 | 剑圣与能力 | 剑圣称号、加护体系、武器及战斗考据入口；区分“ヴァン”称号与剑圣加护 |
-| 人物关系档案 | 与菲鲁特、威尔海姆、海因克尔、特蕾西亚、卢安娜等人物的关系 |
+| 人物关系档案 | 与菜月昴、菲鲁特、威尔海姆、海因克尔、特蕾西亚、卢安娜等人物的关系；补充初遇、救援与家族责任的文本细读 |
 | 剧情时间线 | 按篇章整理出场、事件与关系变化；附 WEB 版重点章节导航 |
 | 作品出场索引 | 轻小说、动画、WEB 版、游戏与外传索引 |
 | 语录与视觉资料库 | 语录入口、资料搜索与个人记录 |
@@ -104,7 +104,7 @@ GitHub Actions 会在向 `main` 分支推送提交、或向仓库发起 Pull Req
 ### 资料索引、转录与社区整理
 
 - [Re:Zero 中文 Wiki](https://rezero.fandom.com/zh/wiki/Re:从零开始的异世界生活_Wiki)：大型资料索引与汇编平台，目录涉及文库正传、WEB 版、短篇集、外传、掌篇、店铺特典、动画 BD 特典、漫画特典、月刊短篇、作者问答与活动记录等。具体条目可能是官方内容的转录、翻译、目录或社区编辑者的整理与解释，必须逐条辨别内容性质并追溯原始出处。
-- [Re:Zero WEB 版中文目录（社区汉化）](https://teedoc.github.io/re0-web-teedoc/gitbook/book/markdown/ch/index.html)：用于定位 WEB 版章节，不等同于文库版。档案已建立第一章第15、21节，第三章第60节，第五章第71至73节的阅读入口。
+- [Re:Zero WEB 版中文目录（社区汉化）](https://teedoc.github.io/re0-web-teedoc/gitbook/book/markdown/ch/index.html)：用于定位 WEB 版章节，不等同于文库版。档案已建立第一章第15、21节，第三章第60节，第五章第71至73节的阅读入口。\n- [WEB 第一章第15节《被称为〈剑圣〉的男人》](https://teedoc.github.io/re0-web-teedoc/gitbook/book/markdown/ch/chapter010/15.html)：莱茵哈鲁特在巷口制止混混围堵昴。\n- [WEB 第一章第21节《剑圣的威力》](https://teedoc.github.io/re0-web-teedoc/gitbook/book/markdown/ch/chapter010/21.html)：菲鲁特求援、莱茵哈鲁特赶到并迎战艾尔莎。\n- [WEB 第三章第60节《威尔海姆·梵·阿斯特雷亚》](https://teedoc.github.io/re0-web-teedoc/gitbook/book/markdown/ch/chapter030/60.html)：威尔海姆挥剑的起点、家族责任与守护同伴的变化。
 - [卢安娜·阿斯特雷亚人物条目](https://rezero.fandom.com/zh/wiki/角色:卢安娜·阿斯特雷亚)：用于核对中文译名、日文名「ルアンナ・アストレア」、英文名 Louanna Astrea 与亲属身份；具体剧情细节仍需回查原作和短篇。
 - [莱茵哈鲁特关系索引](https://rezero.fandom.com/wiki/Reinhard_van_Astrea/Relationships)：社区整理的关系线索，需回到原作确认语境。
 
