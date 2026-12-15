@@ -112,3 +112,6 @@
 .scene-card>a{background:#101a2b}
 .scene-card img{object-fit:cover}
 @media(max-width:760px){.x-embed-grid{grid-template-columns:1fr}.x-featured{padding:17px}}
+
+/* Embedded original X posts */
+.twitter-embed-list{margin:34px 0;padding:24px;background:#17263b;border:1px solid #c9ad7644}.twitter-embed-list .dossier-heading p{color:#aeb8c6}.twitter-embed-list blockquote{margin:18px auto!important;max-width:560px}
