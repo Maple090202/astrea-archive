@@ -11,3 +11,5 @@
 .excerpt-related{display:flex;gap:12px;flex-wrap:wrap}
 .excerpt-related a{color:#e4c98d;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:640px){.public-excerpt-library{padding:16px}.public-excerpt{padding:14px}.excerpt-body{font-size:.94rem}}
+
+.excerpt-original-link{display:inline-flex;color:#e3ca91;text-decoration:none;border-bottom:1px solid #9f895e;padding-bottom:2px;font-size:.78rem}.excerpt-original-link:hover{color:#fff0c4}.excerpt-source-pending{color:#8795a9;font-size:.74rem}
