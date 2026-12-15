@@ -1,34 +1,89 @@
 # ASTREA ARCHIVE
 
-莱茵哈鲁特·梵·阿斯特雷亚个人资料档案网站。非官方粉丝研究项目。
+**莱茵哈鲁特·梵·阿斯特雷亚个人资料档案**
 
-## 部署到 GitHub Pages
+一个以《Re:从零开始的异世界生活》角色莱茵哈鲁特为中心的非官方粉丝研究与资料整理网站。
 
-本项目是纯静态网站，不需要 Node.js、构建工具或安装依赖。
+- **在线网站：** https://maple090202.github.io/astrea-archive/
+- **GitHub 仓库：** https://github.com/Maple090202/astrea-archive
+- **项目类型：** 纯静态网站（HTML、CSS、原生 JavaScript）
+- **当前语言：** 简体中文
 
-1. 将 `index.html`、`styles.css`、`app.js`、`README.md` 上传到仓库根目录。
-2. 若 GitHub 询问是否覆盖同名文件，选择覆盖。
-3. 打开仓库 Settings → Pages。
-4. Build and deployment 选择 Deploy from a branch。
-5. Branch 选择 `main`，目录选择 `/ (root)`，保存。
-6. 等待 GitHub Pages 完成部署，访问 `https://maple090202.github.io/astrea-archive/`。
+> 本项目与《Re:从零开始的异世界生活》官方及其版权方无隶属或授权关系。角色、作品名称及相关设定的权利归原权利人所有。
 
-## 内容原则
+## 网站内容
 
-- 官方资料、原作文本、动画改编与社区整理分层标记。
-- WEB 版与文库版分开记录，不默认内容完全一致。
-- 未逐项核验的内容标记为“待核验”。
-- 剧情索引应标注剧透等级。
-- 不转载长篇小说正文、未授权设定集扫描件或整页官方图像。
+| 模块 | 内容 |
+| --- | --- |
+| 人物基本资料 | 姓名、身份、角色简介与官方资料入口 |
+| 阿斯特雷亚家族 | 家族关系简图与亲属资料 |
+| 剑圣与能力 | 剑圣称号、加护体系、武器及战斗考据入口 |
+| 人物关系档案 | 与菲鲁特、威尔海姆、海因克尔、特蕾西亚等人物的关系 |
+| 剧情时间线 | 按篇章整理出场、事件与关系变化 |
+| 作品出场索引 | 轻小说、动画、WEB 版、游戏与外传索引 |
+| 语录与视觉资料库 | 语录入口、资料搜索与个人记录 |
+| 资料来源 | 官方资料、原作定位与社区辅助资料分级 |
 
-## 本地记录说明
+## 技术结构
 
-页面中的资料记录搜索与添加功能使用浏览器 localStorage，仅保存在当前设备和浏览器，不会自动同步或写回 GitHub。
+本项目不依赖框架、包管理器或构建工具。
+
+```text
+astrea-archive/
+├── index.html    # 网站页面结构与档案内容
+├── styles.css    # 视觉样式、布局与移动端适配
+├── app.js        # 搜索、筛选、本地记录与移动导航
+└── README.md     # 项目说明
+```
+
+## 本地运行
+
+1. 下载或克隆本仓库。
+2. 使用浏览器打开根目录中的 `index.html`。
+3. 网站无需安装依赖，也不需要启动后端服务。
+
+也可以使用任意静态文件服务器预览。由于项目没有构建步骤，修改 HTML、CSS 或 JavaScript 后刷新页面即可查看。
+
+## GitHub Pages 部署
+
+本仓库采用 **从 `main` 分支的根目录（/ root）发布** 的方式。
+
+1. 打开仓库的 **Settings → Pages**。
+2. 在 **Build and deployment** 中将 **Source** 设为 **Deploy from a branch**。
+3. 将 Branch 设为 **main**，目录设为 **/(root)**，然后保存。
+4. 等待 GitHub Pages 自动完成构建与部署。
+5. 打开 https://maple090202.github.io/astrea-archive/ 检查网站。
+
+网站入口文件 `index.html`、样式文件 `styles.css` 与脚本文件 `app.js` 必须保持在发布目录根部，且文件名大小写必须一致。更新后若网页暂未变化，可稍等片刻并刷新；也可在仓库 **Actions** 中查看最新的 Pages 部署记录。
+
+## 本地记录与隐私说明
+
+- 页面中的搜索、筛选和“添加个人资料记录”功能由浏览器原生 JavaScript 实现。
+- 新增记录保存在当前设备、当前浏览器的 `localStorage` 中。
+- 本地记录不会自动上传 GitHub，也不会自动同步到其他设备或浏览器。
+- 清理浏览器网站数据可能导致本地记录丢失，请自行备份重要内容。
+- 网站没有账号系统、服务器数据库或后台管理接口。
+
+## 资料考据原则
+
+1. **官方资料优先。** 官方角色页用于确认官方公开的人物简介、身份与作品信息。
+2. **原作版本分开。** WEB 版、文库版、动画、游戏、外传分别标注，不默认内容和章节编号完全一致。
+3. **社区资料仅作线索。** Wiki、粉丝整理与汉化目录用于检索和定位，不单独作为官方定论。
+4. **结论标注依据。** 尽可能记录卷数、章节、动画集数或官方页面条目。
+5. **不以推测补空白。** 尚未核验的资料明确标记为“待核验”。
+6. **尊重版权。** 不转载长篇小说正文、未授权设定集扫描件或整页官方图像；引用时控制在必要范围并注明出处。
 
 ## 资料来源
 
-- 原作官方角色介绍：https://www.re-zero.com/character/
-- TV 动画官方角色页：https://re-zero-anime.jp/tv/character/
-- WEB 版中文目录（社区汉化）：https://teedoc.github.io/re0-web-teedoc/gitbook/book/markdown/ch/index.html
-- 中文 Wiki（社区整理）：https://rezero.fandom.com/zh/wiki/Re:从零开始的异世界生活_Wiki
-- 关系索引（社区整理）：https://rezero.fandom.com/wiki/Reinhard_van_Astrea/Relationships
+### 官方资料
+- [Re:Zero 原作官方角色介绍](https://www.re-zero.com/character/)
+- [TV 动画官方角色页面](https://re-zero-anime.jp/tv/character/)
+
+### 社区辅助资料
+- [Re:Zero WEB 版中文目录（社区汉化）](https://teedoc.github.io/re0-web-teedoc/gitbook/book/markdown/ch/index.html)
+- [Re:Zero 中文 Wiki](https://rezero.fandom.com/zh/wiki/Re:从零开始的异世界生活_Wiki)
+- [Reinhard van Astrea / Relationships](https://rezero.fandom.com/wiki/Reinhard_van_Astrea/Relationships)
+
+## 维护状态
+
+本项目仍在持续整理中。人物关系、家族谱系、加护细节、剧情时间线与跨媒介出场索引会随着原作核对逐步补充。页面中的“已有来源”仅表示目前存在可查证的来源，不代表所有版本和全部剧情细节均已完成校勘。
