@@ -15,10 +15,11 @@ const seedRecords = [
   { title: "WEB 第五章：剑鬼与先代剑圣", status: "verified", note: "第71至73节《剑鬼VS先代剑圣》《剑圣VS前代剑圣》《特蕾西亚·范·阿斯特雷亚》。" },
   { title: "WEB 第一章：莱茵哈鲁特与菜月昴", status: "verified", note: "第15节记载莱茵哈鲁特制止混混围堵昴并以骑士身份介入；第21节记载他赶到赃物库战场、向昴致歉并安排撤离。WEB 汉化文本，文库版待校勘。" },
   { title: "WEB 第一章：莱茵哈鲁特与菲鲁特", status: "verified", note: "第21节记载菲鲁特因昴留下断后而折返回去求援，莱茵哈鲁特回应求助并迎战艾尔莎；后续骑士关系另以动画官方角色页交叉确认。" },
-  { title: "WEB 第三章：威尔海姆挥剑的理由", status: "verified", note: "第60节追溯威尔海姆为守护家族而寻求剑术，并写到他与特蕾西亚相识后逐渐转向保护同伴。" },
+  { title: "WEB 第三章：威尔海姆挥剑的理由", status: "verified", note: "第60节写威尔海姆最初想为兄长们找到守护家族的方式，随后沉迷剑術成为剑鬼；与特蕾西亚相识后，他逐渐转向保护同伴。不可简化成单一的守家动机。" },
   { title: "WEB 第九章36节：卢安娜沉睡之谜", status: "verified", note: "日文原文 https://ncode.syosetu.com/n2267be/732/ 。菲鲁特指出卢安娜并非暴食受害者，并将原因指向莱茵哈鲁特；这是重要推理节点。" },
   { title: "WEB 第九章44节：沉睡原因的叙述确认", status: "verified", note: "日文原文 https://ncode.syosetu.com/n2267be/740/ 。叙述层面指出卢安娜的沉睡与儿子莱茵哈鲁特有关。" },
-  { title: "WEB 第十章46节：阿斯特雷亚家的悲剧", status: "verified", note: "日文原文 https://ncode.syosetu.com/n2267be/806/ 。海因克尔承认十五年前为取得龙之血而造成王城警备漏洞并盗血；章节补充卢安娜沉睡、特蕾西亚之死与加护转移的时间链。" }
+  { title: "WEB 第十章46节：阿斯特雷亚家的悲剧", status: "verified", note: "日文原文 https://ncode.syosetu.com/n2267be/806/ 。海因克尔承认十五年前为取得龙之血而造成王城警备漏洞并盗血；章节补充卢安娜沉睡、特蕾西亚之死与加护转移的时间链。" },
+  { title: "原文短引与中文细读", status: "verified", note: "关系档案采用日文原文短引、中文释义与独立分析，分别链接作者公开 WEB 原文第一章15/21、第三章60、第五章73、第九章36/44与第十章46；不混同社区汉化及文库版。" }
 ];
 
 const storageKey = "astreaArchiveRecordsV2";
