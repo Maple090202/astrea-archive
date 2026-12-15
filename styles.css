@@ -15,3 +15,23 @@
 .dossier-card small,.dossier-footnote{display:block;font-size:11px;line-height:1.9;color:#929eaf}
 .dossier-footnote{padding:16px 20px;border:1px dashed #c9ad7655;color:#aeb7c3}
 @media(max-width:600px){.dossier-card{padding:20px 17px}.dossier-meta{align-items:flex-start;flex-direction:column;gap:8px}.dossier-card h3{font-size:18px}}
+
+/* Character study, titles and expanded indexes */
+.character-reading{margin-top:38px;padding:28px;background:#e9e3d7;border-top:2px solid #b99b61}
+.reading-title>span,.mini-label{font:600 10px "Cormorant Garamond",serif;letter-spacing:3px;color:#a18a5d}
+.reading-title h3{font-size:20px;font-weight:500;letter-spacing:2px;margin:10px 0 22px}
+.reading-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 24px}
+.reading-grid article{padding:15px 0;border-top:1px solid #cfc5b3}
+.reading-grid b{font-size:13px;font-weight:600;color:#29374d}
+.reading-grid p{font-size:12px;line-height:2;color:#686b72;margin:8px 0 0}
+.name-and-title{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.name-and-title article{padding:24px;background:#f8f6f0;border:1px solid #d8d0c1}
+.name-and-title h3{font-size:18px;font-weight:500;margin:12px 0}
+.name-and-title p{font-size:12px;line-height:2;color:#696d75}
+.name-and-title .dossier-reading{color:#806e4d}
+.name-and-title small{font-size:10px;color:#9a8b70;line-height:1.8}
+.appearance-notes{margin-top:26px;padding:22px 25px;background:#1b2a40;border:1px solid #c9ad7644}
+.appearance-notes h3{font-size:15px;font-weight:500;color:#e3cc99;margin:0 0 12px}
+.appearance-notes ul{padding-left:19px;margin:0;color:#c2cad4;font-size:12px;line-height:2.1}
+.appearance-notes b{color:#e5d7b6;font-weight:500}
+@media(max-width:760px){.reading-grid,.name-and-title{grid-template-columns:1fr}.character-reading{padding:20px 17px}.reading-grid article{padding:13px 0}}
