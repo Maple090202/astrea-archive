@@ -98,3 +98,17 @@
 .visual-card figcaption span{font-size:9px;color:#9a8050;letter-spacing:.4px}
 @media(max-width:900px){.visual-gallery{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:600px){.visual-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.visual-card figcaption{padding:9px}.visual-card figcaption b{font-size:11px}}
+
+/* Embedded X posts and image provenance */
+.x-featured{margin:28px 0 10px;padding:24px;background:#111e30;border:1px solid #c9ad7644}
+.x-featured-head span{font:10px "Cormorant Garamond",serif;letter-spacing:2px;color:#c9ad76}
+.x-featured-head h3{margin:8px 0;color:#f2eadc;font-size:19px;font-weight:500}
+.x-featured-head p{margin:0 0 18px;color:#aeb8c6;font-size:11px;line-height:1.8}
+.x-embed-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.x-embed-card{min-width:0;padding:13px;background:#fff;border-radius:3px}
+.x-embed-card>b{display:block;color:#34435a;font-size:11px;margin-bottom:8px}
+.x-embed-card .twitter-tweet{margin:0!important;min-width:0!important}
+.visual-card figcaption a{font-size:9px;color:#927747;text-decoration:underline;text-underline-offset:2px;line-height:1.5}
+.scene-card>a{background:#101a2b}
+.scene-card img{object-fit:cover}
+@media(max-width:760px){.x-embed-grid{grid-template-columns:1fr}.x-featured{padding:17px}}
