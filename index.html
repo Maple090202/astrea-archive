@@ -1,132 +1,147 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111729">
-  <meta name="description" content="莱茵哈鲁特·梵·阿斯特雷亚资料档案。角色资料、造型、表情、制作资料与来源索引。">
+  <meta name="theme-color" content="#101a2b">
+  <meta name="description" content="莱茵哈鲁特·梵·阿斯特雷亚个人资料档案。人物、家族、能力、关系、剧情索引与资料考据。">
   <title>ASTREA ARCHIVE | 莱茵哈鲁特档案</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="grain"></div>
   <header class="topbar">
-    <a class="brand" href="#top" aria-label="Astrea Archive 首页">
-      <span class="brand-mark">A</span><span><b>ASTREA</b><small>CHARACTER ARCHIVE</small></span>
-    </a>
-    <nav>
-      <a href="#profile">人物档案</a><a href="#visual">视觉资料</a><a href="#production">制作资料</a><a href="#sources">资料来源</a>
-    </nav>
+    <a class="brand" href="#top"><span class="crest">✦</span><span>ASTREA <i>ARCHIVE</i></span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="打开导航">☰</button>
-    <button class="top-action" id="openAdd">＋ 添加记录</button>
+    <nav id="mainNav">
+      <a href="#profile">人物</a><a href="#family">家族</a><a href="#abilities">剑圣</a>
+      <a href="#relations">关系</a><a href="#timeline">时间线</a><a href="#sources">资料库</a>
+    </nav>
   </header>
 
   <main id="top">
     <section class="hero">
-      <div class="hero-lines"></div>
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
       <div class="hero-copy">
-        <p class="eyebrow"><span></span> THE SWORD SAINT / OFFICIAL REFERENCE INDEX</p>
-        <h1>莱茵哈鲁特<br><em>梵·阿斯特雷亚</em></h1>
-        <p class="hero-en">REINHARD VAN ASTREA</p>
-        <p class="hero-desc">剑圣之名，承载着家族的历史，也映照着一个人的选择。<br>这里收录可追溯来源的角色资料与视觉档案。</p>
-        <div class="hero-tags"><span>剣聖</span><span>近卫骑士团</span><span>阿斯特雷亚家</span></div>
-        <a class="scroll-link" href="#profile">向下阅览 <span>↓</span></a>
+        <p class="eyebrow">THE SWORD SAINT · ASTREA</p>
+        <h1>莱茵哈鲁特</h1>
+        <p class="roman">REINHARD VAN ASTREA</p>
+        <div class="gold-line"></div>
+        <p class="hero-quote">「――そこまでだ」</p>
+        <p class="hero-desc">剑圣。骑士中的骑士。<br>阿斯特雷亚家族所承载的荣耀与重量。</p>
+        <a class="outline-button" href="#profile">进入人物档案 <span>↘</span></a>
       </div>
-      <div class="hero-art" aria-label="抽象剑圣主题视觉">
-        <div class="halo"></div><div class="crest"><span>✦</span><b>A</b><i>ASTREA</i></div>
-        <div class="sword"></div><div class="hero-caption">THE SWORD SAINT<br><small>「――そこまでだ」</small></div>
+      <div class="hero-seal" aria-label="Astrea archive emblem">
+        <div class="seal-ring"><span class="seal-star">✧</span><span class="seal-word">ASTREA</span><span class="seal-small">THE SWORD SAINT</span></div>
       </div>
-      <div class="hero-index">NO. 001 <span>／</span> LUGUNICA KINGDOM</div>
+      <div class="hero-foot"><span>PERSONAL RESEARCH ARCHIVE</span><span>RE:ZERO − STARTING LIFE IN ANOTHER WORLD</span></div>
     </section>
 
-    <section class="quickfacts wrap" id="profile">
-      <div class="section-kicker">01 / CHARACTER FILE</div>
-      <div class="section-heading"><div><p class="eyebrow">IDENTITY & RECORD</p><h2>人物档案</h2></div><span class="verified">● 官方资料核验</span></div>
-      <div class="fact-grid">
-        <article class="fact-card main-fact"><span class="fact-label">FULL NAME</span><strong>莱茵哈鲁特·梵·阿斯特雷亚</strong><small>ラインハルト・ヴァン・アストレア</small></article>
-        <article class="fact-card"><span class="fact-label">称号</span><strong>剑圣</strong><small>剣聖 / Sword Saint</small></article>
-        <article class="fact-card"><span class="fact-label">所属</span><strong>近卫骑士团</strong><small>ルグニカ王国</small></article>
-        <article class="fact-card"><span class="fact-label">声优</span><strong>中村悠一</strong><small>Yuuichi Nakamura</small></article>
-      </div>
-      <div class="profile-layout">
-        <div class="profile-note">
-          <div class="note-symbol">❝</div>
-          <p>燃えるような赤毛に、空を映したような澄んだ青い瞳。洗練された仕草と言動の一つ一つに、他者への思いやりが満ちている。</p>
-          <small>原作官方角色介绍 · 摘要转述</small>
-        </div>
-        <div class="profile-text">
-          <h3>角色概述</h3>
-          <p>莱茵哈鲁特出身于世代辈出「剑圣」的名门阿斯特雷亚家，是被称为历代最强的剑圣。年纪轻轻便以「骑士中的骑士」闻名，拥有近乎无可挑剔的品格与实力。</p>
-          <p>他保护了菲鲁特，并作为她的骑士一同参与王选。官方介绍也特别强调了他在日常言行中体现出的体贴与对他人的关怀。</p>
-          <div class="source-inline">资料依据：<a href="https://re-zero-anime.jp/tv/character/" target="_blank" rel="noreferrer">TV动画官方角色页 ↗</a> · <a href="https://www.re-zero.com/character/" target="_blank" rel="noreferrer">原作官方角色页 ↗</a></div>
+    <div class="notice"><strong>档案说明</strong>　这是非官方个人资料整理项目。官方介绍、原作定位与社区整理会分别标注；尚未逐项核实的内容不会冒充官方设定。剧情索引可能涉及原作剧透。</div>
+
+    <section class="section" id="profile">
+      <div class="section-head"><span>01 / CHARACTER FILE</span><h2>人物基本资料</h2><p>在被称为“最强”的称号之外，先确认这个人本身。</p></div>
+      <div class="profile-grid">
+        <div class="profile-monogram"><span>剣</span><small>THE SWORD SAINT</small></div>
+        <div class="profile-data">
+          <div class="data-row"><label>姓名</label><b>莱茵哈鲁特·梵·阿斯特雷亚</b></div>
+          <div class="data-row"><label>日文</label><b>ラインハルト・ヴァン・アストレア</b></div>
+          <div class="data-row"><label>身份</label><b>剑圣／王国近卫骑士团所属</b></div>
+          <div class="data-row"><label>家族</label><b>阿斯特雷亚家族</b></div>
+          <div class="data-row"><label>声优</label><b>中村悠一</b></div>
+          <div class="data-row"><label>角色定位</label><b>骑士中的骑士；菲鲁特的骑士</b></div>
+          <p class="source-note">依据：原作官方角色介绍、TV动画官方角色页。具体措辞以日文官方页面为准。</p>
         </div>
       </div>
     </section>
 
-    <section class="visual-section" id="visual">
-      <div class="wrap">
-        <div class="section-kicker">02 / VISUAL LIBRARY</div>
-        <div class="section-heading"><div><p class="eyebrow">DESIGN · COSTUME · EXPRESSION</p><h2>视觉资料库</h2></div><p class="section-intro">按动画季别与资料类型筛选。官方设定图、三视图、表情差分与服装资料可逐条归档。</p></div>
-        <div class="toolbar">
-          <label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="搜索标题、关键词或来源…"></label>
-          <select id="seasonFilter" aria-label="按季别筛选"><option value="all">全部季别</option><option value="season1">第一季</option><option value="season2">第二季</option><option value="season3">第三季</option><option value="other">其他 / 未标注</option></select>
-          <select id="typeFilter" aria-label="按类型筛选"><option value="all">全部类型</option><option value="design">角色设计</option><option value="costume">服装造型</option><option value="expression">表情差分</option><option value="official">官方插画</option><option value="production">制作资料</option><option value="fan">待核验资料</option></select>
-          <button class="filter-reset" id="resetFilters">重置</button>
-        </div>
-        <div class="filter-chips"><button class="chip active" data-chip="all">全部记录</button><button class="chip" data-chip="verified">已核验</button><button class="chip" data-chip="unverified">待核验</button><button class="chip" data-chip="favorites">我的收藏</button></div>
-        <div class="record-grid" id="recordGrid"></div>
-        <div class="empty-state" id="emptyState" hidden>没有找到匹配的记录。试试其他关键词，或添加一条新资料。</div>
-        <div class="library-foot"><span id="recordCount">0 条记录</span><span>资料图片由使用者添加；请保留原始出处与版权信息。</span></div>
+    <section class="section dark-section" id="family">
+      <div class="section-head"><span>02 / HOUSE OF ASTREA</span><h2>阿斯特雷亚家族</h2><p>剑圣之名并非孤立存在。它属于一条漫长而复杂的家族脉络。</p></div>
+      <div class="family-tree">
+        <div class="family-node"><small>祖父</small><b>威尔海姆·梵·阿斯特雷亚</b><em>曾被称为「剑鬼」</em></div>
+        <div class="family-node"><small>祖母</small><b>特蕾西亚·梵·阿斯特雷亚</b><em>先代剑圣</em></div>
+        <div class="tree-connector">│　　│<br>└──┬──┘</div>
+        <div class="family-node middle"><small>父亲</small><b>海因克尔·梵·阿斯特雷亚</b><em>近卫骑士团相关职务；家族现任家主信息需结合原作核对</em></div>
+        <div class="tree-connector">│</div>
+        <div class="family-node current"><small>当前世代</small><b>莱茵哈鲁特·梵·阿斯特雷亚</b><em>现任剑圣</em></div>
+        <p class="source-note">家族关系简图为阅读导航，不代表完整家谱。母亲露安娜及相关家族细节暂列待核验，避免把零散资料拼成确定结论。</p>
       </div>
     </section>
 
-    <section class="production wrap" id="production">
-      <div class="section-kicker">03 / PRODUCTION NOTES</div>
-      <div class="section-heading"><div><p class="eyebrow">ANIMATION REFERENCE</p><h2>制作资料索引</h2></div></div>
-      <div class="production-grid">
-        <article><span>01</span><h3>角色设定</h3><p>收录角色设计稿、正侧背三视图、比例与细节设定。上传时建议记录集数、页码及扫描来源。</p></article>
-        <article><span>02</span><h3>服装与道具</h3><p>区分常服、骑士服、礼装及特殊场合造型，记录配色、饰品与造型差异。</p></article>
-        <article><span>03</span><h3>表情与作画</h3><p>整理表情差分、关键帧、作画监督修正稿。非官方转载请标为「待核验」。</p></article>
+    <section class="section" id="abilities">
+      <div class="section-head"><span>03 / BLESSINGS & COMBAT</span><h2>剑圣之名与能力</h2><p>把称号、加护、武器与战斗表现拆开记录，避免混为一谈。</p></div>
+      <div class="three-cards">
+        <article class="info-card"><span class="card-index">A</span><h3>剑圣</h3><p>阿斯特雷亚家族世代与剑圣之名相连。官方角色介绍称莱茵哈鲁特为历代最强的剑圣。</p><small>官方角色资料 · 已有来源</small></article>
+        <article class="info-card"><span class="card-index">B</span><h3>加护体系</h3><p>加护名称、取得条件、效果与限制应逐条对应原作出处。此处暂不罗列未经逐项核对的清单。</p><small>原作逐条考据 · 待补</small></article>
+        <article class="info-card"><span class="card-index">C</span><h3>武器与战斗</h3><p>记录武器使用、拔剑条件、战斗场景与对手，不将夸张描述或粉丝概括直接当作设定。</p><small>章节定位 · 待补</small></article>
       </div>
-      <div class="notice"><b>档案标注原则</b><span>「官方已核验」仅用于能回溯至官方站点、出版物版权页或明确制作人员发布的材料。来源不明的网盘图、截图与二次转载统一标记为「待核验」，不将其包装成官方设定。</span></div>
     </section>
 
-    <section class="sources-section" id="sources">
-      <div class="wrap">
-        <div class="section-kicker">04 / REFERENCES</div>
-        <div class="section-heading"><div><p class="eyebrow">SOURCE & VERIFICATION</p><h2>资料来源</h2></div></div>
-        <div class="source-list">
-          <a href="https://re-zero-anime.jp/tv/character/" target="_blank" rel="noreferrer"><span class="source-no">01</span><span><b>TV动画《Re:ゼロから始める異世界生活》官方角色介绍</b><small>角色身份、所属、称号、声优与人物简介</small></span><i>↗</i></a>
-          <a href="https://www.re-zero.com/character/" target="_blank" rel="noreferrer"><span class="source-no">02</span><span><b>《Re:ゼロから始める異世界生活》原作官方角色介绍</b><small>角色外观与人物介绍文本</small></span><i>↗</i></a>
-          <a href="https://kadokawa-animation.jp/lineup/re-zero-anime" target="_blank" rel="noreferrer"><span class="source-no">03</span><span><b>KADOKAWA Animation · 作品资料</b><small>动画制作与演职员信息</small></span><i>↗</i></a>
-        </div>
-        <p class="source-disclaimer">本网站为个人整理用资料索引，非官方运营网站，与原作版权方无隶属关系。角色名称、作品名称及相关素材的权利归各自权利人所有。请勿上传未经授权公开传播的扫描件。</p>
+    <section class="section dark-section" id="relations">
+      <div class="section-head"><span>04 / RELATIONSHIP INDEX</span><h2>人物关系档案</h2><p>关系不只记录“认识谁”，也记录关系的变化、冲突与文本依据。</p></div>
+      <div class="relation-list">
+        <article><div class="relation-symbol">父</div><div><h3>海因克尔·梵·阿斯特雷亚</h3><p>父子关系。家庭内部的隔阂与责任，是理解莱茵哈鲁特的重要切口。</p><small>原作关系线索 · 需按篇章补齐</small></div></article>
+        <article><div class="relation-symbol">祖</div><div><h3>威尔海姆·梵·阿斯特雷亚</h3><p>祖孙关系。两代剑士对剑、家族与失去的态度值得并置阅读。</p><small>官方角色页／原作 · 待逐章标注</small></div></article>
+        <article><div class="relation-symbol">骑</div><div><h3>菲鲁特</h3><p>莱茵哈鲁特保护并成为其骑士。两人的关系同时牵涉王选、身份与骑士誓约。</p><small>TV动画官方角色页 · 已有来源</small></div></article>
+        <article><div class="relation-symbol">同</div><div><h3>尤里乌斯·尤克历乌斯</h3><p>同为骑士体系中的重要人物。具体互动与评价应按原作场景分别记录。</p><small>社区索引线索 · 待原作核验</small></div></article>
+        <article><div class="relation-symbol">昴</div><div><h3>菜月昴</h3><p>从王都篇的相遇开始，记录双方立场、误解、合作与后续变化。</p><small>原作章节索引 · 待补</small></div></article>
+        <article><div class="relation-symbol">王</div><div><h3>王选阵营与其他人物</h3><p>按事件建立关联，不因同场出现就推断为亲密关系。</p><small>关系网络 · 持续整理</small></div></article>
       </div>
+    </section>
+
+    <section class="section" id="timeline">
+      <div class="section-head"><span>05 / STORY CHRONICLE</span><h2>剧情经历与时间线</h2><p>以下是档案结构示例。后续会按 WEB 版、文库版、动画与外传分别建立索引。</p></div>
+      <div class="timeline">
+        <div class="time-item"><span class="time-tag">ARC 01</span><div><h3>王都篇・初次登场</h3><p>在王都事件中与菲鲁特、菜月昴等人产生交集。官方角色介绍确认其保护菲鲁特并成为其骑士。</p><small>剧透等级：低 · 官方简介可确认</small></div></div>
+        <div class="time-item"><span class="time-tag">ARC 03+</span><div><h3>后续篇章</h3><p>按事件记录出场、行动、战斗与关系变化。具体章节号暂不在未经核对时填写。</p><small>剧透等级：中 · 待逐章定位</small></div></div>
+        <div class="time-item"><span class="time-tag">ARC 05+</span><div><h3>重要事件与群像关系</h3><p>将莱茵哈鲁特个人行动放回事件全貌中，区分直接参与、被提及与他人回忆。</p><small>剧透等级：高 · 待逐章定位</small></div></div>
+        <div class="time-item"><span class="time-tag">LATER</span><div><h3>后期剧情</h3><p>后续篇章按版本持续更新，并明确标注资料更新时间与文本版本。</p><small>剧透等级：严重 · 待补</small></div></div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="appearances">
+      <div class="section-head"><span>06 / APPEARANCE GUIDE</span><h2>作品出场索引</h2><p>不同媒介的剧情顺序与文本细节并不完全相同。</p></div>
+      <div class="appearance-grid">
+        <div><b>轻小说</b><span>第 1 卷初登场线索</span><small>卷数与后续出场待逐卷核验</small></div>
+        <div><b>TV 动画</b><span>第 1 季第 2 集相关登场</span><small>分集索引待逐集核验</small></div>
+        <div><b>WEB 版</b><span>第一章相关章节</span><small>中文目录含「被称为《剑圣》的男人」等章节</small></div>
+        <div><b>游戏／外传</b><span>待建立独立索引</span><small>避免与主线正篇混排</small></div>
+      </div>
+    </section>
+
+    <section class="section" id="archive">
+      <div class="section-head"><span>07 / QUOTE & VISUAL ARCHIVE</span><h2>语录与视觉资料库</h2><p>先建立可检索的档案入口。图片记录仅保存于当前浏览器。</p></div>
+      <div class="quote-panel"><span>OFFICIAL CHARACTER PROFILE</span><blockquote>「――そこまでだ」</blockquote><small>原作官方角色介绍页面收录的标志性台词。</small></div>
+      <div class="archive-tools">
+        <input id="searchInput" type="search" placeholder="搜索档案关键词…" aria-label="搜索档案">
+        <select id="statusFilter" aria-label="筛选资料状态"><option value="all">全部状态</option><option value="verified">已有来源</option><option value="pending">待核验</option></select>
+      </div>
+      <div id="recordList" class="record-list"></div>
+      <form id="recordForm" class="record-form">
+        <h3>添加个人资料记录</h3>
+        <div class="form-grid"><input id="recordTitle" required placeholder="资料标题"><select id="recordStatus"><option value="pending">待核验</option><option value="verified">已有来源</option></select></div>
+        <textarea id="recordNote" placeholder="出处、备注或待确认问题"></textarea>
+        <button class="solid-button" type="submit">加入本地档案</button>
+        <p class="source-note">记录保存在此设备的浏览器 localStorage 中，不会自动同步到其他设备或上传到网站。</p>
+      </form>
+    </section>
+
+    <section class="section dark-section" id="sources">
+      <div class="section-head"><span>08 / SOURCE REGISTER</span><h2>资料来源与考据原则</h2><p>来源等级清楚，结论才站得稳。</p></div>
+      <div class="source-stack">
+        <a href="https://www.re-zero.com/character/" target="_blank" rel="noopener"><b>原作官方角色介绍</b><span>角色外貌、身份、人物简介与台词</span><em>OFFICIAL</em></a>
+        <a href="https://re-zero-anime.jp/tv/character/" target="_blank" rel="noopener"><b>TV 动画官方角色页</b><span>动画角色介绍、声优与动画设定口径</span><em>OFFICIAL</em></a>
+        <a href="https://teedoc.github.io/re0-web-teedoc/gitbook/book/markdown/ch/index.html" target="_blank" rel="noopener"><b>Re:Zero WEB 版中文目录</b><span>社区汉化目录，用于定位章节，不等同文库版</span><em>COMMUNITY</em></a>
+        <a href="https://rezero.fandom.com/zh/wiki/Re:从零开始的异世界生活_Wiki" target="_blank" rel="noopener"><b>Re:Zero 中文 Wiki</b><span>辅助检索与交叉核对，不单独作为官方定论</span><em>COMMUNITY</em></a>
+        <a href="https://rezero.fandom.com/wiki/Reinhard_van_Astrea/Relationships" target="_blank" rel="noopener"><b>莱茵哈鲁特关系索引</b><span>社区整理的关系线索，需回到原作确认语境</span><em>COMMUNITY</em></a>
+      </div>
+      <div class="method-note"><h3>档案整理规则</h3><ul><li>官方资料、原作文本、动画改编、社区整理分层标记。</li><li>WEB 版与文库版分开记录，不默认章节和措辞完全一致。</li><li>涉及重大剧情的条目标注剧透等级。</li><li>不转载长篇小说正文、未授权设定集扫描件或整页官方图像。</li><li>未核验内容明确标为待核验，不以推测填补空白。</li></ul></div>
     </section>
   </main>
-
-  <footer><div class="footer-brand">ASTREA <span>ARCHIVE</span></div><p>AN UNOFFICIAL REFERENCE PROJECT · RE:ZERO</p><a href="#top">BACK TO TOP ↑</a></footer>
-
-  <dialog id="addDialog" class="modal">
-    <form method="dialog" id="addForm">
-      <button class="modal-close" value="cancel" aria-label="关闭">×</button>
-      <p class="eyebrow">ADD TO THE ARCHIVE</p><h2>添加资料记录</h2>
-      <label>资料标题<input name="title" required placeholder="例如：第三季骑士服设定"></label>
-      <div class="form-row"><label>季别<select name="season"><option value="other">其他 / 未标注</option><option value="season1">第一季</option><option value="season2">第二季</option><option value="season3">第三季</option></select></label>
-      <label>资料类型<select name="type"><option value="design">角色设计</option><option value="costume">服装造型</option><option value="expression">表情差分</option><option value="official">官方插画</option><option value="production">制作资料</option><option value="fan">待核验资料</option></select></label></div>
-      <label>图片地址（可留空）<input name="image" type="url" placeholder="https://…"></label>
-      <label>来源链接<input name="source" type="url" placeholder="https://…"></label>
-      <label>备注<textarea name="notes" rows="3" placeholder="出处、页码、集数、版权信息等"></textarea></label>
-      <label class="checkline"><input name="verified" type="checkbox"> 我已确认此资料的官方来源</label>
-      <button class="submit-btn" type="submit">保存记录</button>
-      <p class="modal-hint">记录保存在当前浏览器。清除浏览器数据或更换设备后不会自动同步。</p>
-    </form>
-  </dialog>
-
-  <dialog id="detailDialog" class="modal detail-modal"><button class="modal-close" id="detailClose" aria-label="关闭">×</button><div id="detailContent"></div></dialog>
+  <footer><span class="brand"><span class="crest">✦</span> ASTREA ARCHIVE</span><p>AN UNOFFICIAL FAN-MADE RESEARCH PROJECT</p><small>Re:Zero − Starting Life in Another World</small></footer>
   <script src="app.js"></script>
 </body>
 </html>

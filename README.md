@@ -1,42 +1,34 @@
-# ASTREA ARCHIVE · 莱茵哈鲁特资料档案
+# ASTREA ARCHIVE
 
-一个纯静态、可部署的《Re:Zero》莱茵哈鲁特资料档案网站。无需数据库、构建工具或安装依赖，下载后即可预览和部署。
+莱茵哈鲁特·梵·阿斯特雷亚个人资料档案网站。非官方粉丝研究项目。
 
-## 当前功能
+## 部署到 GitHub Pages
 
-- Re:Zero 深蓝、金色与骑士纹章风格的响应式页面
-- 人物档案、视觉资料库、制作资料索引、来源与核验说明
-- 关键词搜索、动画季别筛选、资料类型筛选
-- 已核验 / 待核验筛选、收藏
-- 添加、查看、删除资料记录
-- 支持填写图片 URL 与来源链接
-- 本地浏览器保存记录（localStorage）
+本项目是纯静态网站，不需要 Node.js、构建工具或安装依赖。
 
-## 本地预览
+1. 将 `index.html`、`styles.css`、`app.js`、`README.md` 上传到仓库根目录。
+2. 若 GitHub 询问是否覆盖同名文件，选择覆盖。
+3. 打开仓库 Settings → Pages。
+4. Build and deployment 选择 Deploy from a branch。
+5. Branch 选择 `main`，目录选择 `/ (root)`，保存。
+6. 等待 GitHub Pages 完成部署，访问 `https://maple090202.github.io/astrea-archive/`。
 
-直接用浏览器打开 `index.html` 即可。若浏览器限制本地文件的部分功能，可使用任意静态文件服务器。
+## 内容原则
 
-## 部署到 GitHub Pages（手机也可以操作）
+- 官方资料、原作文本、动画改编与社区整理分层标记。
+- WEB 版与文库版分开记录，不默认内容完全一致。
+- 未逐项核验的内容标记为“待核验”。
+- 剧情索引应标注剧透等级。
+- 不转载长篇小说正文、未授权设定集扫描件或整页官方图像。
 
-1. 在 GitHub 创建一个新仓库，例如 `astrea-archive`。
-2. 将本项目所有文件上传到仓库根目录，确保 `index.html` 位于根目录。
-3. 打开仓库 **Settings → Pages**。
-4. 在 **Build and deployment** 中选择 **Deploy from a branch**。
-5. Branch 选择 `main`，目录选择 `/ (root)`，点击 Save。
-6. 等待 GitHub Pages 发布，页面地址会显示在 Pages 设置区域。
+## 本地记录说明
 
-本项目也附带 `.github/workflows/pages.yml`，可改用 GitHub Actions 发布：Settings → Pages → Source 选择 **GitHub Actions**。
+页面中的资料记录搜索与添加功能使用浏览器 localStorage，仅保存在当前设备和浏览器，不会自动同步或写回 GitHub。
 
-## 重要说明
+## 资料来源
 
-- 本项目是个人非官方资料整理工具，不代表官方立场，也不隶属于版权方。
-- 初始档案只包含官方网页文字资料与待补档占位卡，不擅自搬运动画截图、设定集扫描件或官方插画。
-- 上传图片时请确保拥有使用权限，并记录原始来源。来源不明的材料应保持「待核验」。
-- 记录和收藏保存在当前浏览器的 `localStorage`，不会自动跨设备同步，也不会写回 GitHub 仓库。
-- 若希望多人共享、跨设备同步、上传图片文件或后台审核，需要另接数据库与对象存储；本版本不要求任何账号密码。
-
-## 官方参考来源
-
-- TV动画官方角色介绍：https://re-zero-anime.jp/tv/character/
 - 原作官方角色介绍：https://www.re-zero.com/character/
-- KADOKAWA Animation 作品资料：https://kadokawa-animation.jp/lineup/re-zero-anime
+- TV 动画官方角色页：https://re-zero-anime.jp/tv/character/
+- WEB 版中文目录（社区汉化）：https://teedoc.github.io/re0-web-teedoc/gitbook/book/markdown/ch/index.html
+- 中文 Wiki（社区整理）：https://rezero.fandom.com/zh/wiki/Re:从零开始的异世界生活_Wiki
+- 关系索引（社区整理）：https://rezero.fandom.com/wiki/Reinhard_van_Astrea/Relationships
