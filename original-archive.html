@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101a2b">
+<meta name="description" content="ASTREA ARCHIVE 原作档案阅览室。按版本、篇章与人物线索定位莱茵哈鲁特相关原文。">
+<title>原作档案阅览室 | ASTREA ARCHIVE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="archive.css">
+</head>
+<body class="archive-room"><div class="grain"></div>
+<header class="topbar"><a class="brand" href="index.html#top"><span class="crest">✦</span><span>ASTREA <i>ARCHIVE</i></span></a><nav class="archive-topnav"><a href="reader.html">剧情考据</a><a href="index.html">档案首页</a></nav></header>
+<main class="archive-main">
+<section class="archive-hero">
+<div class="archive-hero-copy"><p class="eyebrow">THE ORIGINAL TEXT READING ROOM</p><p class="archive-overline">ASTREA ARCHIVE / LIBRARY 01</p><h1>原作档案<span>阅览室</span></h1><p class="archive-lead">从原文出发，沿着人物、事件与伏笔，重新阅读莱茵哈鲁特留下的每一道痕迹。</p><div class="archive-hero-tags"><span>版本分立</span><span>原文定位</span><span>线索回指</span><span>考据并读</span></div></div>
+<div class="archive-hero-seal"><div class="archive-seal-inner"><span>✦</span><b>ASTREA</b><small>ORIGINAL TEXT<br>READING ROOM</small></div></div>
+<div class="archive-hero-foot"><span>RE:ZERO − STARTING LIFE IN ANOTHER WORLD</span><span>EST. MMXXVI</span></div>
+</section>
+<section class="archive-intro-grid">
+<article class="archive-intro-card"><span>01 / EDITIONS</span><h2>版本独立</h2><p>WEB、文库、动画及其他官方文本分别建档。版本差异单独记录，不把不同文本拼成一份“通用原文”。</p></article>
+<article class="archive-intro-card"><span>02 / EVIDENCE</span><h2>原文为证</h2><p>每条考据都尽可能回到具体章节、段落与说话者。角色推断、叙述确认和档案解读分层呈现。</p></article>
+<article class="archive-intro-card"><span>03 / CONNECTIONS</span><h2>线索回指</h2><p>从当前章节跳回早期线索，再沿着关联阅读后续呼应。让跨篇章的变化有迹可循。</p></article>
+</section>
+<section class="edition-section" id="editions">
+<div class="archive-section-head"><div><span class="eyebrow">COLLECTION / EDITION INDEX</span><h2>版本与馆藏</h2><p>选择文本版本，进入对应的原文定位与阅读入口。</p></div><span class="archive-count-label">ARCHIVE CATALOGUE</span></div>
+<div class="edition-grid">
+<button class="edition-card selected" data-edition="web" type="button"><span class="edition-number">A / 01</span><span class="edition-status">PUBLIC ORIGINAL</span><strong>WEB 版</strong><small>作者公开连载原文</small><i>进入章节索引 ↗</i></button>
+<button class="edition-card" data-edition="bunko" type="button"><span class="edition-number">B / 02</span><span class="edition-status">PRINT EDITION</span><strong>文库版</strong><small>单行本卷数与章节定位</small><i>查看已建档条目 ↗</i></button>
+<button class="edition-card" data-edition="anime" type="button"><span class="edition-number">C / 03</span><span class="edition-status">SCREEN ADAPTATION</span><strong>动画版</strong><small>话数、场景与对应原作</small><i>查看关联索引 ↗</i></button>
+<button class="edition-card" data-edition="other" type="button"><span class="edition-number">D / 04</span><span class="edition-status">OFFICIAL MATERIALS</span><strong>其他官方文本</strong><small>角色故事、问答与活动文本</small><i>查看专题入口 ↗</i></button>
+</div>
+</section>
+<section class="text-index-section" id="text-index">
+<div class="archive-section-head"><div><span class="eyebrow">REINHARD TEXT INDEX / WEB</span><h2 id="indexTitle">莱茵哈鲁特相关原文索引</h2><p id="indexDescription">已建立明确章节定位的 WEB 版原文入口。点击条目可查看档案梗概、关联章节，并打开作者公开原文。</p></div><span class="archive-count-label" id="indexCount">07 RECORDS</span></div>
+<div class="archive-searchbar"><label><span>⌕</span><input id="archiveSearch" type="search" placeholder="搜索章节、人物、事件、关键词……"></label><select id="archiveSort" aria-label="排序"><option value="asc">按原作顺序</option><option value="desc">由近及远</option></select></div>
+<div class="archive-reader-layout">
+<aside class="archive-chapter-list"><div class="list-caption">CHAPTER LOCATOR <span id="visibleCount">07</span></div><div id="archiveChapterList"></div></aside>
+<article class="archive-reading-panel" id="archiveReadingPanel"><div class="reading-placeholder"><span>✦</span><p class="eyebrow">SELECT A RECORD</p><h3>选择一条原文档案</h3><p>这里将显示章节定位、人物关联、考据提示与原文入口。</p></div></article>
+<aside class="archive-side-notes"><div class="side-note-box"><span>READING GUIDE</span><h3>如何使用本区</h3><ol><li>先选择文本版本。</li><li>通过关键词定位相关章节。</li><li>打开原文核对上下文。</li><li>从关联线索跳转其他章节。</li></ol></div><div class="side-note-box"><span>ARCHIVE RULE</span><h3>证据层级</h3><p><b>原文事实</b>：正文明确写出的内容。</p><p><b>角色判断</b>：人物在场景中的推测或评价。</p><p><b>档案解读</b>：基于文本的整理与分析。</p></div><a class="side-note-link" href="reader.html">进入剧情考据工作台 ↗</a></aside>
+</div>
+</section>
+<section class="local-reading-section">
+<div class="local-reading-copy"><span class="eyebrow">PERSONAL READING DESK</span><h2>本机文本阅览</h2><p>如果你持有 TXT 文本，可以在本机阅览器中导入阅读。文本解析、阅读进度与书签保存在当前设备，不会自动上传到网站。</p><div class="local-reading-actions"><a href="reader/index.html">打开本机 TXT 阅览器 ↗</a><a href="reader.html">打开剧情考据工作台 ↗</a></div></div>
+<div class="local-reading-mark"><span>LOCAL</span><b>READING<br>DESK</b><small>YOUR DEVICE · YOUR PROGRESS</small></div>
+</section>
+<footer class="archive-footer"><a href="index.html">返回 ASTREA ARCHIVE 首页</a><span>ASTREA ARCHIVE · ORIGINAL TEXT READING ROOM</span></footer>
+</main><script src="archive.js"></script></body></html>
