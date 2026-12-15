@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101a2b">
+<meta name="description" content="ASTREA ARCHIVE 莱茵哈鲁特剧情目录、章节定位、关系回指与阅读工具。">
+<title>剧情索引 | ASTREA ARCHIVE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="reader.css"></head>
+<body class="reader-page"><div class="grain"></div>
+<header class="topbar"><a class="brand" href="index.html#top"><span class="crest">✦</span><span>ASTREA <i>ARCHIVE</i></span></a><a class="reader-home" href="index.html">返回档案首页 ↗</a></header>
+<main class="reader-main">
+<section class="reader-hero"><p class="eyebrow">STORY INDEX · REINHARD VAN ASTREA</p><h1>剧情档案</h1><p>只收录莱茵哈鲁特本人登场、被明确提及，或直接构成其身世与关系背景的篇章。</p><div class="reader-rule"><span>WEB TEXT INDEX</span><span>原文定位 · 关系回指 · 私人书签</span></div></section>
+<section class="reader-notice"><strong>文本与版权说明</strong><p>本页提供原创剧情梗概、章节定位、人物关系索引和阅读工具。完整小说正文请通过作者公开 WEB 原文阅读；私人资料库中的文库文本仅用于核对版本、定位与考据，不会整章转载到公开网站。中文 WEB 版作为章节定位入口，不等同于官方中文定本。</p></section>
+<section class="reader-toolbar" id="readerToolbar"><div class="toolbar-top"><div class="progress-wrap"><span id="progressLabel">阅读进度 0%</span><div class="progress-track"><i id="progressBar"></i></div></div><button class="toolbar-collapse" id="collapseToolbar" type="button" aria-expanded="true">收起工具</button></div>
+<div class="toolbar-tools" id="toolbarTools"><div class="tool-group"><span>字号</span><button data-font="small" type="button">A−</button><button data-font="normal" class="active" type="button">A</button><button data-font="large" type="button">A＋</button></div><div class="tool-group"><span>语言</span><button id="languageToggle" type="button">中 / EN</button></div><div class="tool-group"><button id="bookmarkCurrent" type="button">☆ 收藏当前篇章</button><button id="exportBookmarks" type="button">导出书签</button><button id="importBookmarks" type="button">导入书签</button><input id="bookmarkFile" type="file" accept="application/json,.json" hidden></div></div></section>
+<section class="reader-controls"><label class="reader-search"><span>⌕</span><input id="chapterSearch" type="search" placeholder="搜索人物、章节、事件或相关词……"></label><div class="reader-filters"><select id="arcFilter" aria-label="按篇章筛选"><option value="all">全部篇章</option><option value="1">第一章</option><option value="3">第三章</option><option value="5">第五章</option><option value="9">第九章</option><option value="10">第十章</option></select><select id="sortOrder" aria-label="排序"><option value="chronological">按剧情顺序</option><option value="reverse">由近及远</option></select></div></section>
+<section class="reader-layout"><aside class="chapter-rail"><div class="rail-title">CHAPTERS / 目录</div><nav id="chapterNav"></nav><div class="rail-note">目录只显示已建立来源定位的条目。未核实的提及不会被自动当作正式出场。</div></aside><div class="chapter-content" id="chapterContent" aria-live="polite"></div></section>
+<footer class="reader-footer"><a href="index.html#sources">查看资料来源与核验规则</a><span>ASTREA ARCHIVE · PERSONAL RESEARCH PROJECT</span></footer>
+</main><script src="reader.js"></script></body></html>
