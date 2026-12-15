@@ -178,3 +178,14 @@
 .citation-list li a{display:inline-block;margin:5px 12px 0 0;color:#8a7041;font-size:11px;text-decoration:none;border-bottom:1px solid #c5ad7c;padding-bottom:2px}
 .citation-dossier>.source-note:last-child{margin-top:16px;padding-top:12px;border-top:1px solid #ded5c5}
 @media(max-width:760px){.citation-list{grid-template-columns:1fr}.citation-list li{padding:16px 15px 16px 43px}}
+
+
+/* Reinhard birthday card */
+.birthday-count{padding:20px 22px;background:#f8f5ed;border:1px solid #d8c9a9}
+.birthday-count>span{font-size:9px;letter-spacing:1.2px;color:#8a7041}
+.birthday-count>div{display:flex;align-items:baseline;gap:10px;margin-top:12px;flex-wrap:wrap}
+.birthday-count strong{font:27px "Cormorant Garamond",serif;color:#29374d}
+.birthday-count small{font-size:10px;color:#777}
+.birthday-count p{font-size:10px;line-height:1.7;color:#777;margin:9px 0 3px}
+.birthday-count .birthday-date-note{font-size:9px;color:#a09787}
+@media(max-width:700px){.dashboard-lower{grid-template-columns:1fr}}
