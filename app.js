@@ -22,6 +22,10 @@ const seedRecords = [
   { title: "莱茵哈鲁特｜KADOKAWA 和装版亚克力立牌", status: "verified", note: "https://store.kadokawa.co.jp/shop/g/g302607000251/ KADOKAWA官方商店的莱茵哈鲁特和装版亚克力立牌商品页，标注新绘插画、2027年1月预计发售。作为官方商品视觉与服装造型归档，商品页时间及销售状态可能更新。" },
   { title: "莱茵哈鲁特｜原作官网角色介绍", status: "verified", note: "https://www.re-zero.com/character/ 原作官方网站角色介绍，包含角色台词、外貌与基础身份描述；用于原作侧人物资料，与动画版介绍分开归档。" },
   { title: "莱茵哈鲁特｜动画官方十周年展资料报告", status: "verified", note: "https://10th-exhibition.re-zero-anime.jp/s/ex/news/detail/10020 官方展览报道说明展览包含角色设定、原画、美术设定、服装设定与表情集等制作资料。此项是查找展览现场资料的入口，不将未明确标注莱茵哈鲁特的页面误称为他的个人设定稿。" },
+  { title: "莱茵哈鲁特｜KADOKAWA 角色单人配件大型亚克力立牌", status: "verified", note: "https://store.kadokawa.co.jp/shop/g/gca4582711915690/ KADOKAWA官方商店单独列出莱茵哈鲁特配件款大型亚克力立牌，页面标注2027年3月中旬预计发售。单人商品页面，作为官方商品造型记录。" },
+  { title: "莱茵哈鲁特｜KADOKAWA 第三季亚克力立牌", status: "verified", note: "https://store.kadokawa.co.jp/shop/g/g302410000130/ KADOKAWA官方商店的第三季莱茵哈鲁特单人亚克力立牌，使用第三季角色等身插画，预计2025年3月发售，现为已结束销售的历史商品记录。" },
+  { title: "莱茵哈鲁特｜作者小説家になろう官方作者主页", status: "verified", note: "https://mypage.syosetu.com/235132/ 长月达平以「鼠色猫／長月達平」名义的作者主页，说明Re:ゼロ WEB连载与书籍化信息，并链接作者个人X及作品官方账号。作为作者身份与原始WEB作品来源入口。" },
+  { title: "莱茵哈鲁特｜官方动画 YouTube 频道", status: "verified", note: "https://www.youtube.com/@Rezero_official Re:ゼロ动画官方YouTube频道。可检索角色出场片段、官方PV、先行影像及动画相关特别节目；只登记能明确定位莱茵哈鲁特的单条视频，不用全作品宣传视频凑数。" },
 ];
 
 const storageKey = "astreaArchiveRecordsReinhardV3";
