@@ -169,3 +169,30 @@ const recordCountNode = document.getElementById("archiveRecordCount");
 const verifiedCountNode = document.getElementById("archiveVerifiedCount");
 if (recordCountNode) recordCountNode.textContent = String(records.length);
 if (verifiedCountNode) verifiedCountNode.textContent = String(records.filter(item => item.status === "verified").length);
+
+
+// Reinhard's birthday: January 1. Calculate against the visitor's local calendar.
+(function initBirthdayCountdown() {
+  const number = document.getElementById("birthdayCountdown");
+  const label = document.getElementById("birthdayCountdownLabel");
+  const message = document.getElementById("birthdayMessage");
+  if (!number || !label || !message) return;
+
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const birthdayThisYear = new Date(now.getFullYear(), 0, 1);
+  if (today.getTime() === birthdayThisYear.getTime()) {
+    number.textContent = "HAPPY BIRTHDAY";
+    label.textContent = "今天是莱茵哈鲁特的生日";
+    message.textContent = "新年的第一天，也是剑圣诞生的日子。";
+    return;
+  }
+
+  const nextBirthday = today < birthdayThisYear
+    ? birthdayThisYear
+    : new Date(now.getFullYear() + 1, 0, 1);
+  const days = Math.round((nextBirthday.getTime() - today.getTime()) / 86400000);
+  number.textContent = String(days);
+  label.textContent = "天后迎来莱茵哈鲁特的生日";
+  message.textContent = "莱茵哈鲁特·梵·阿斯特雷亚 · 1月1日";
+})();
