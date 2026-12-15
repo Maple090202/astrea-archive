@@ -115,3 +115,11 @@
 
 /* Embedded original X posts */
 .twitter-embed-list{margin:34px 0;padding:24px;background:#17263b;border:1px solid #c9ad7644}.twitter-embed-list .dossier-heading p{color:#aeb8c6}.twitter-embed-list blockquote{margin:18px auto!important;max-width:560px}
+
+/* Family tree and relationship portraits */
+.family-node{align-items:center;text-align:center}
+.family-portrait{display:block;width:96px;height:108px;object-fit:contain;object-position:center bottom;margin:0 auto 4px;background:#fff;border:1px solid #c9ad7644}
+.family-node.middle .family-portrait{width:86px;height:96px}
+.relation-list article{align-items:center}
+.relation-portrait{flex:0 0 68px;width:68px;height:76px;object-fit:contain;object-position:center;background:#fff;border:1px solid #c9ad7655}
+@media(max-width:600px){.relation-portrait{flex-basis:56px;width:56px;height:64px}.family-portrait{width:84px;height:94px}}
