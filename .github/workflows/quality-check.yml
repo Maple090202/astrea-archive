@@ -25,6 +25,6 @@ jobs:
         with:
           node-version: 22
       - name: Check JavaScript syntax
-        run: node --check app.js
+        run: node --check app.js && node --check reader.js
       - name: Check HTML structure and local references
         run: node scripts/check-site.mjs
