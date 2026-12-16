@@ -97,3 +97,7 @@ body:has(>main .controls) .article{background:#eee9de;color:#272c36;border-radiu
   .archive-categories{grid-template-columns:1fr}
   .archive-categories .dashboard-card{min-height:0}
 }
+
+.category-subnav{display:flex;flex-wrap:wrap;gap:7px;margin:3px 0 12px}
+.category-subnav a{font-size:11px;color:#d9c18d;text-decoration:none;border-bottom:1px solid #bda36b66;padding:3px 0}
+.category-subnav a:hover{color:#fff0c7;border-color:#fff0c7}
