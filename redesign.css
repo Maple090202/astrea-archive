@@ -78,3 +78,22 @@ body:has(>main .controls) .article{background:#eee9de;color:#272c36;border-radiu
 
 .archive-tools-row{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:18px 0 12px}.archive-tools-row button,.archive-utility-panel button{background:#14243a;color:#e9e4da;border:1px solid #bda36b66;padding:9px 13px;border-radius:2px;cursor:pointer}.archive-tools-row button:hover,.archive-utility-panel button:hover{background:#d8bd80;color:#101a2b}.archive-tools-hint,.archive-utility-note{color:#91a0b4;font-size:12px}.archive-utility-panel{background:#101d30;border:1px solid #bda36b55;padding:18px;margin:12px 0 20px;box-shadow:0 14px 36px #02081266}.archive-utility-panel[hidden]{display:none}.archive-utility-head{display:flex;justify-content:space-between;align-items:center;color:#dfc991;letter-spacing:.1em;margin-bottom:12px}.bookmark-row{display:flex;align-items:center;gap:8px;padding:10px 0;border-top:1px solid #ffffff18}.bookmark-row>div{flex:1;min-width:0}.bookmark-row b,.bookmark-row small{display:block}.bookmark-row small{color:#91a0b4;font-size:11px;margin-top:4px}.timeline-group{display:grid;grid-template-columns:90px 1fr;gap:10px;padding:12px 0;border-top:1px solid #ffffff18}.timeline-group>b{color:#dfc991}.timeline-group button{display:block;text-align:left;margin:0 0 6px;width:100%}.timeline-group button span,.timeline-group button small{display:block}.timeline-group button small{color:#91a0b4;font-size:11px;margin-top:4px}.archive-utility-panel textarea{width:100%;box-sizing:border-box;background:#0a1525;color:#eee;border:1px solid #526078;padding:12px;resize:vertical;font:15px/1.8 'Noto Serif SC',serif}.excerpt-options{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0}.excerpt-options label{display:flex;gap:8px;align-items:center;color:#b9c4d1;font-size:13px}.excerpt-options select{background:#0a1525;color:#eee;border:1px solid #526078;padding:7px}.excerpt-preview{margin-top:15px;display:flex;justify-content:center}.excerpt-preview img{display:block;width:min(100%,420px);height:auto;border:1px solid #bda36b66;box-shadow:0 12px 34px #0007}@media(max-width:600px){.bookmark-row{flex-wrap:wrap}.bookmark-row>div{flex-basis:100%}.timeline-group{grid-template-columns:1fr;gap:6px}}
 .archive-import-label{display:inline-flex;align-items:center;gap:8px;border:1px solid #bda36b66;padding:8px 12px;color:#e9e4da;font-size:13px;cursor:pointer}.archive-import-label input{max-width:190px;color:#b9c4d1;font-size:11px}.archive-import-label:hover{background:#d8bd80;color:#101a2b}
+
+/* Information architecture: fewer primary choices, clearer category directory. */
+#mainNav{gap:clamp(12px,2vw,25px)}
+#mainNav a{white-space:nowrap;font-size:12px;letter-spacing:.04em}
+.archive-categories{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.archive-categories .dashboard-card{min-height:178px;display:flex;flex-direction:column;align-items:flex-start}
+.archive-categories .dashboard-card p{flex:1}
+.archive-categories .dashboard-card strong{margin-top:10px}
+@media(max-width:900px){
+  #mainNav{gap:12px}
+  #mainNav a{font-size:11px}
+  .archive-categories{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  #mainNav{gap:0}
+  #mainNav a{font-size:13px}
+  .archive-categories{grid-template-columns:1fr}
+  .archive-categories .dashboard-card{min-height:0}
+}
