@@ -22,7 +22,7 @@
    const heading=el.querySelector("h2,h3,h4,b,strong,label");
    const title=(heading?.innerText||heading?.textContent||sectionNames[sid]||"档案条目").trim();
    const [source,sourceLabel]=inferSource(el,text);
-   const anchor=el.id?("#"+el.id):("#"+sid);
+   if(!el.id){el.id="archive-hit-"+entries.length;}\n   const anchor="#"+el.id;
    entries.push({section:sid,category:sectionNames[sid]||sid,title,text,source,sourceLabel,anchor});
   });
  });
