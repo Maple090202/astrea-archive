@@ -189,3 +189,16 @@
 .birthday-count p{font-size:10px;line-height:1.7;color:#777;margin:9px 0 3px}
 .birthday-count .birthday-date-note{font-size:9px;color:#a09787}
 @media(max-width:700px){.dashboard-lower{grid-template-columns:1fr}}
+
+
+/* Source-linked appearance records */
+.appearance-entry{grid-column:span 2;border:1px solid #ffffff2b;padding:20px 22px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.appearance-entry-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.appearance-entry-head b{font-size:13px;color:#dfc78f}
+.appearance-tag{font-size:10px;letter-spacing:.08em;color:#d8dce3;border:1px solid #ffffff35;padding:4px 8px}
+.appearance-entry h3{font-size:17px;font-weight:500;margin:2px 0;color:#f0eee8}
+.appearance-entry p{font-size:12px;line-height:1.9;color:#c4ccd6;margin:0}
+.appearance-entry small{font-size:10px;line-height:1.7;color:#9faaba}
+.appearance-entry a{font-size:11px;color:#dfc78f;text-decoration:none;margin-right:14px}
+.appearance-entry a:hover{text-decoration:underline}
+@media(max-width:760px){.appearance-entry{grid-column:1/-1}}
