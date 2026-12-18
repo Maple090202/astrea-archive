@@ -18,6 +18,7 @@
     <button class="menu-toggle" id="menuToggle" aria-label="打开导航">☰</button>
     <nav id="mainNav" aria-label="主导航">
       <a href="#profile">角色总览</a><a href="#abilities">身份与能力</a><a href="#relations">人物关系</a><a href="#timeline">剧情经历</a><a href="#visual-index">视觉资料</a><a href="#archive">资料中心</a><a href="reader.html">章节考据室</a><a href="original-archive.html">原文阅览</a>
+      <a href="#global-search">全站搜索</a>
     </nav>
   </header>
 
@@ -58,6 +59,18 @@
     </section>
 
     <div class="notice"><strong>档案说明</strong>　这是非官方个人资料整理项目。官方介绍、原作定位与社区整理会分别标注；尚未逐项核实的内容不会冒充官方设定。剧情索引可能涉及原作剧透。</div>
+
+<section class="global-search-section" id="global-search" aria-label="全站档案搜索">
+  <div class="global-search-heading"><span>ARCHIVE FINDER / 全站检索</span><h2>快速找到莱茵哈鲁特相关资料</h2><p>搜索人物、事件、章节与设定关键词；可按资料类别和来源类型缩小范围。</p></div>
+  <div class="global-search-controls">
+    <label class="global-search-input"><span aria-hidden="true">⌕</span><input id="globalArchiveSearch" type="search" placeholder="试试：不死鸟、菲鲁特、花坛、剑圣加护……" autocomplete="off"><kbd>/</kbd></label>
+    <select id="globalSearchCategory" aria-label="资料分类"><option value="all">全部分类</option><option value="profile">角色总览</option><option value="abilities">身份与能力</option><option value="relations">人物关系</option><option value="timeline">剧情经历</option><option value="visual-index">视觉资料</option><option value="archive">资料中心</option><option value="wiki-dossiers">Wiki 与问答</option></select>
+    <select id="globalSearchSource" aria-label="资料来源"><option value="all">全部来源</option><option value="official">官方资料</option><option value="original">原作正文</option><option value="qa">作者问答</option><option value="wiki">Wiki／社区整理</option><option value="analysis">文本观察／档案解读</option></select>
+  </div>
+  <div class="global-search-meta"><span id="globalSearchCount">输入关键词开始检索</span><button type="button" id="globalSearchClear">清空条件</button></div>
+  <div id="globalSearchResults" class="global-search-results" aria-live="polite"><p class="global-search-empty">输入关键词，即可跨分类查找档案内容。</p></div>
+</section>
+
 
     
 
@@ -210,13 +223,13 @@
 <section class="section dark-section" id="relations">
       <div class="section-head"><span>03 / RELATIONSHIP INDEX</span><h2>人物关系</h2><p>关系不只记录“认识谁”，也记录关系的变化、冲突与文本依据。</p></div>
       <div class="relation-list">
-        <article><img class="relation-portrait" src="https://re-zero-anime.jp/tv/assets/character/n/39.webp" alt="海因克尔官方角色图" loading="lazy"><div class="relation-symbol">父</div><div><h3>海因克尔·梵·阿斯特雷亚</h3><p>父子关系。家庭内部的隔阂与责任，是理解莱茵哈鲁特的重要切口。</p><small>原作关系线索 · 需按篇章补齐</small></div></article>
-        <article><img class="relation-portrait" src="https://www.re-zero.com/wp-content/uploads/2014/07/f61eac7e6bfa9f1bf611f0c3637e87c41.png" alt="威尔海姆官方角色立绘" loading="lazy"><div class="relation-symbol">祖</div><div><h3>威尔海姆·梵·阿斯特雷亚</h3><p>祖孙关系。两代剑士对剑、家族与失去的态度值得并置阅读。</p><small>官方角色页／原作 · 待逐章标注</small></div></article>
-        <article><img class="relation-portrait" src="https://re-zero-anime.jp/tv/assets/episode/64/1.webp" alt="特蕾西亚动画官方场景图" loading="lazy"><div class="relation-symbol">祖</div><div><h3>特蕾西亚·梵·阿斯特雷亚</h3><p>祖母，先代剑圣。她与威尔海姆的相遇、花与剑的意象，以及家族下一代的命运，共同构成莱茵哈鲁特身世的重要背景。</p><small>TV动画官方第64话场景资料／WEB 第五章第71至73节 · 家族背景</small></div></article>
-        <article><img class="relation-portrait" src="https://www.re-zero.com/wp-content/uploads/2013/11/c031.jpg" alt="菲鲁特官方角色立绘" loading="lazy"><div class="relation-symbol">骑</div><div><h3>菲鲁特</h3><p>莱茵哈鲁特保护并成为其骑士。两人的关系同时牵涉王选、身份与骑士誓约。</p><small>TV动画官方角色页 · 已有来源</small></div></article>
+        <article><img class="relation-portrait" src="https://re-zero-anime.jp/tv/assets/character/n/39.webp" alt="海因克尔官方角色图" loading="lazy"><div class="relation-symbol">父</div><div><h3>海因克尔·梵·阿斯特雷亚</h3><a class="relation-story-link" href="#story-arc-10">查看剧情关联 ↗</a><p>父子关系。家庭内部的隔阂与责任，是理解莱茵哈鲁特的重要切口。</p><small>原作关系线索 · 需按篇章补齐</small></div></article>
+        <article><img class="relation-portrait" src="https://www.re-zero.com/wp-content/uploads/2014/07/f61eac7e6bfa9f1bf611f0c3637e87c41.png" alt="威尔海姆官方角色立绘" loading="lazy"><div class="relation-symbol">祖</div><div><h3>威尔海姆·梵·阿斯特雷亚</h3><a class="relation-story-link" href="#story-arc-03">查看剧情关联 ↗</a><p>祖孙关系。两代剑士对剑、家族与失去的态度值得并置阅读。</p><small>官方角色页／原作 · 待逐章标注</small></div></article>
+        <article><img class="relation-portrait" src="https://re-zero-anime.jp/tv/assets/episode/64/1.webp" alt="特蕾西亚动画官方场景图" loading="lazy"><div class="relation-symbol">祖</div><div><h3>特蕾西亚·梵·阿斯特雷亚</h3><a class="relation-story-link" href="#story-arc-05">查看剧情关联 ↗</a><p>祖母，先代剑圣。她与威尔海姆的相遇、花与剑的意象，以及家族下一代的命运，共同构成莱茵哈鲁特身世的重要背景。</p><small>TV动画官方第64话场景资料／WEB 第五章第71至73节 · 家族背景</small></div></article>
+        <article><img class="relation-portrait" src="https://www.re-zero.com/wp-content/uploads/2013/11/c031.jpg" alt="菲鲁特官方角色立绘" loading="lazy"><div class="relation-symbol">骑</div><div><h3>菲鲁特</h3><a class="relation-story-link" href="#story-arc-01">查看剧情关联 ↗</a><p>莱茵哈鲁特保护并成为其骑士。两人的关系同时牵涉王选、身份与骑士誓约。</p><small>TV动画官方角色页 · 已有来源</small></div></article>
         
-        <article><img class="relation-portrait" src="https://www.re-zero.com/wp-content/uploads/2013/11/c011.jpg" alt="菜月昴官方角色立绘" loading="lazy"><div class="relation-symbol">昴</div><div><h3>菜月昴</h3><p>从王都篇的相遇开始，记录双方立场、误解、合作与后续变化。</p><small>原作章节索引 · 待补</small></div></article>
-        <article><img class="relation-portrait" src="https://pbs.twimg.com/media/GoFbKVVa8AAAVFc.png" alt="卢安娜动画画面，社区转载" loading="lazy"><div class="relation-symbol">母</div><div><h3>卢安娜·阿斯特雷亚</h3><p>母子关系。卢安娜长期处于「睡美人」状态，她的沉睡与莱茵哈鲁特幼年经历、海因克尔的家庭处境相连。</p><small>中文 Wiki 人物条目线索 · 原作与短篇逐项核对</small></div></article>
+        <article><img class="relation-portrait" src="https://www.re-zero.com/wp-content/uploads/2013/11/c011.jpg" alt="菜月昴官方角色立绘" loading="lazy"><div class="relation-symbol">昴</div><div><h3>菜月昴</h3><a class="relation-story-link" href="#story-arc-01">查看剧情关联 ↗</a><p>从王都篇的相遇开始，记录双方立场、误解、合作与后续变化。</p><small>原作章节索引 · 待补</small></div></article>
+        <article><img class="relation-portrait" src="https://pbs.twimg.com/media/GoFbKVVa8AAAVFc.png" alt="卢安娜动画画面，社区转载" loading="lazy"><div class="relation-symbol">母</div><div><h3>卢安娜·阿斯特雷亚</h3><a class="relation-story-link" href="#story-arc-09">查看剧情关联 ↗</a><p>母子关系。卢安娜长期处于「睡美人」状态，她的沉睡与莱茵哈鲁特幼年经历、海因克尔的家庭处境相连。</p><small>中文 Wiki 人物条目线索 · 原作与短篇逐项核对</small></div></article>
         
       </div>
       <div class="relation-evidence-panel">
@@ -514,12 +527,12 @@
 <section class="section" id="timeline">
       <div class="section-head"><span>04 / STORY CHRONICLE</span><h2>剧情经历</h2><p>按可定位的原作节点整理。家族旧事、莱茵哈鲁特本人行动与他人对他的叙述分开标记；没有明确日期或年龄的事件不强行补成年表。</p></div>
       <div class="timeline">
-        <div class="time-item"><span class="time-tag">ARC 01</span><div><h3>王都篇｜巷口相遇、盗品库战斗与菲鲁特</h3><p>WEB 第一章第15节先写莱茵哈鲁特在巷口制止三名混混围堵昴，并以骑士身份站到他身前；第21节则写他回应菲鲁特的求援，安排昴与菲鲁特撤离伤者，自己迎战艾尔莎。两节分别呈现他对陌生人的介入方式、现场判断与战斗自制。事件之后，菲鲁特成为王选候选人，莱茵哈鲁特成为她的骑士。</p><small>剧透等级：中 · WEB 第一章第15、21节；动画官方角色页确认后续骑士关系。版本分开记录。</small></div></div>
-        <div class="time-item"><span class="time-tag">ARC 03</span><div><h3>王选与白鲸讨伐相关篇章</h3><p>这一阶段的阅读重点不在于把所有王选或白鲸事件都归入莱茵哈鲁特名下，而在于辨认家族史如何进入主线：威尔海姆的经历呈现祖辈与剑的关系，海因克尔的身份则把家族与近卫骑士团联系起来。两人的行动有各自的动机和叙事重心，只有在文本明确建立联系时，才将其作为莱茵哈鲁特的背景材料。</p><small>剧透等级：中 · 需按 WEB／文库／动画版本补充场景索引</small></div></div>
-        <div class="time-item"><span class="time-tag">ARC 05</span><div><h3>水门都市篇｜阿斯特雷亚家族线索</h3><p>水门都市篇及其前后关联章节，是追踪阿斯特雷亚家族成员关系的重要阅读区间。这里需要把“莱茵哈鲁特本人做了什么”与“其他角色谈起他时透露了什么”分开：前者属于本人行动记录，后者属于身世与关系的间接证据。尤其涉及父子冲突、祖父的态度和家族旧事时，应保留说话者、叙述视角与事件发生时间，避免将不同人物的回忆拼成未经证实的单一版本。</p><small>剧透等级：高 · 具体卷章与动画集数待逐项校勘</small></div></div>
-        <div class="time-item"><span class="time-tag">ARC 09</span><div><h3>第九章｜菲鲁特推理卢安娜沉睡的原因</h3><p>第36节《命題》中，菲鲁特根据卢安娜仍被家人记得、没有遭到暴食受害者那样的关系与记忆抹除等差异，推断她并非暴食的受害者，并将沉睡原因指向莱茵哈鲁特。第44节《水面下の密約》由叙述者明确写出，卢安娜的沉睡原因与儿子莱茵哈鲁特有关。两节应分别标记为“菲鲁特的推断”与“叙述层面的确认”，不能把第36节单独当成已经完成的客观揭示。</p><small>剧透等级：极高 · 日文 WEB 原文；角色推断与叙述确认分开标注。</small></div></div>
-        <div class="time-item"><span class="time-tag">ARC 10</span><div><h3>第十章第46节｜《阿斯特雷亚家的悲剧》</h3><p>第46节《アストレア家の悲劇》以海因克尔的讲述回望阿斯特雷亚家的旧事，将卢安娜沉睡、特蕾西亚之死、海因克尔对剑圣加护继承的恐惧，以及他追求龙之血的目的放入同一段家族叙事。这里记录的是海因克尔的回忆与解释；具体事件的发生时间、他的主观理解和叙述者确认的事实仍需分别辨认。</p><small>剧透等级：极高 · 日文 WEB 原文；文库版对应章节待核对。</small></div></div>
-        <div class="time-item"><span class="time-tag">EX / SS</span><div><h3>外传、短篇与特典</h3><p>除主线外，重点追踪《最優紀行》（EX4）等与莱茵哈鲁特有关的外传、短篇和特典。特典需记录发行渠道、日期、收录载体与版本，不能仅凭 Wiki 的汇总标题判断内容性质。</p><small>剧透等级：依篇目而定 · 逐篇建立独立条目</small></div></div>
+        <div class="time-item" id="story-arc-01"><span class="time-tag">ARC 01</span><div><h3>王都篇｜巷口相遇、盗品库战斗与菲鲁特</h3><p>WEB 第一章第15节先写莱茵哈鲁特在巷口制止三名混混围堵昴，并以骑士身份站到他身前；第21节则写他回应菲鲁特的求援，安排昴与菲鲁特撤离伤者，自己迎战艾尔莎。两节分别呈现他对陌生人的介入方式、现场判断与战斗自制。事件之后，菲鲁特成为王选候选人，莱茵哈鲁特成为她的骑士。</p><small>剧透等级：中 · WEB 第一章第15、21节；动画官方角色页确认后续骑士关系。版本分开记录。</small></div></div>
+        <div class="time-item" id="story-arc-03"><span class="time-tag">ARC 03</span><div><h3>王选与白鲸讨伐相关篇章</h3><p>这一阶段的阅读重点不在于把所有王选或白鲸事件都归入莱茵哈鲁特名下，而在于辨认家族史如何进入主线：威尔海姆的经历呈现祖辈与剑的关系，海因克尔的身份则把家族与近卫骑士团联系起来。两人的行动有各自的动机和叙事重心，只有在文本明确建立联系时，才将其作为莱茵哈鲁特的背景材料。</p><small>剧透等级：中 · 需按 WEB／文库／动画版本补充场景索引</small></div></div>
+        <div class="time-item" id="story-arc-05"><span class="time-tag">ARC 05</span><div><h3>水门都市篇｜阿斯特雷亚家族线索</h3><p>水门都市篇及其前后关联章节，是追踪阿斯特雷亚家族成员关系的重要阅读区间。这里需要把“莱茵哈鲁特本人做了什么”与“其他角色谈起他时透露了什么”分开：前者属于本人行动记录，后者属于身世与关系的间接证据。尤其涉及父子冲突、祖父的态度和家族旧事时，应保留说话者、叙述视角与事件发生时间，避免将不同人物的回忆拼成未经证实的单一版本。</p><small>剧透等级：高 · 具体卷章与动画集数待逐项校勘</small></div></div>
+        <div class="time-item" id="story-arc-09"><span class="time-tag">ARC 09</span><div><h3>第九章｜菲鲁特推理卢安娜沉睡的原因</h3><p>第36节《命題》中，菲鲁特根据卢安娜仍被家人记得、没有遭到暴食受害者那样的关系与记忆抹除等差异，推断她并非暴食的受害者，并将沉睡原因指向莱茵哈鲁特。第44节《水面下の密約》由叙述者明确写出，卢安娜的沉睡原因与儿子莱茵哈鲁特有关。两节应分别标记为“菲鲁特的推断”与“叙述层面的确认”，不能把第36节单独当成已经完成的客观揭示。</p><small>剧透等级：极高 · 日文 WEB 原文；角色推断与叙述确认分开标注。</small></div></div>
+        <div class="time-item" id="story-arc-10"><span class="time-tag">ARC 10</span><div><h3>第十章第46节｜《阿斯特雷亚家的悲剧》</h3><p>第46节《アストレア家の悲劇》以海因克尔的讲述回望阿斯特雷亚家的旧事，将卢安娜沉睡、特蕾西亚之死、海因克尔对剑圣加护继承的恐惧，以及他追求龙之血的目的放入同一段家族叙事。这里记录的是海因克尔的回忆与解释；具体事件的发生时间、他的主观理解和叙述者确认的事实仍需分别辨认。</p><small>剧透等级：极高 · 日文 WEB 原文；文库版对应章节待核对。</small></div></div>
+        <div class="time-item" id="story-ex-ss"><span class="time-tag">EX / SS</span><div><h3>外传、短篇与特典</h3><p>除主线外，重点追踪《最優紀行》（EX4）等与莱茵哈鲁特有关的外传、短篇和特典。特典需记录发行渠道、日期、收录载体与版本，不能仅凭 Wiki 的汇总标题判断内容性质。</p><small>剧透等级：依篇目而定 · 逐篇建立独立条目</small></div></div>
       </div>
       <div class="web-chapter-index">
         <div class="dossier-heading"><span>WEB NOVEL / REINHARD & ASTREA READING ROUTE</span><p>以下链接来自你提供的 WEB 版中文目录。它们是章节定位入口，不等于文库版卷章编号；阅读时请保留 WEB 版版本标签。</p></div>
@@ -827,5 +840,6 @@
   <footer><span class="brand"><span class="crest">✦</span> ASTREA ARCHIVE</span><p>AN UNOFFICIAL FAN-MADE RESEARCH PROJECT</p><small>Re:Zero − Starting Life in Another World</small></footer>
   <script src="app.js"></script>
 <script src="motion.js"></script>
-<script src="archive-folds.js"></script></body>
+<script src="archive-folds.js"></script>
+<script src="global-search.js"></script></body>
 </html>
