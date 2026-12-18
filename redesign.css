@@ -108,3 +108,17 @@ body:has(>main .controls) .article{background:#eee9de;color:#272c36;border-radiu
 .dashboard-extra-links a{color:#d9c18d;text-decoration:none;border-bottom:1px solid #bda36b66;padding:4px 0}
 .dashboard-extra-links a:hover{color:#fff0c7;border-color:#fff0c7}
 @media(max-width:600px){.dashboard-extra-links{gap:14px;line-height:1.8}}
+
+/* Progressive disclosure: long dossiers are folded until requested */
+.archive-fold{margin:18px 0;border:1px solid rgba(198,170,115,.32);border-radius:14px;background:rgba(13,19,31,.46);overflow:hidden}
+.archive-fold>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px 20px;cursor:pointer;color:#f1e6cf}
+.archive-fold>summary::-webkit-details-marker{display:none}
+.archive-fold>summary:hover{background:rgba(198,170,115,.08)}
+.archive-fold-copy{display:grid;gap:5px;min-width:0}
+.archive-fold-title{font-family:inherit;font-size:15px;font-weight:700;letter-spacing:.04em}
+.archive-fold-copy small{font-size:12px;line-height:1.6;color:#aeb6c4;font-weight:400}
+.archive-fold-marker{display:grid;place-items:center;flex:0 0 28px;width:28px;height:28px;border:1px solid rgba(198,170,115,.5);border-radius:50%;font-size:18px;color:#d9bd88}
+.archive-fold[open]>summary{border-bottom:1px solid rgba(198,170,115,.2);background:rgba(198,170,115,.06)}
+.archive-fold> :not(summary){margin:0;padding:18px 20px 22px}
+.archive-fold .reading-title:first-child{margin-top:0}
+@media(max-width:640px){.archive-fold>summary{padding:14px 15px}.archive-fold> :not(summary){padding:14px 13px 18px}.archive-fold-copy small{font-size:11px}}
