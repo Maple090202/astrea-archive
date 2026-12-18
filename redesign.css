@@ -101,3 +101,10 @@ body:has(>main .controls) .article{background:#eee9de;color:#272c36;border-radiu
 .category-subnav{display:flex;flex-wrap:wrap;gap:7px;margin:3px 0 12px}
 .category-subnav a{font-size:11px;color:#d9c18d;text-decoration:none;border-bottom:1px solid #bda36b66;padding:3px 0}
 .category-subnav a:hover{color:#fff0c7;border-color:#fff0c7}
+
+/* Archive directory labels and standalone reading-room links */
+.category-subnav span{font-size:11px;color:#d9c18d;border-bottom:1px solid #bda36b66;padding:3px 0}
+.dashboard-extra-links{display:flex;gap:18px;flex-wrap:wrap;margin:16px 2px 0;font-size:12px;letter-spacing:.04em}
+.dashboard-extra-links a{color:#d9c18d;text-decoration:none;border-bottom:1px solid #bda36b66;padding:4px 0}
+.dashboard-extra-links a:hover{color:#fff0c7;border-color:#fff0c7}
+@media(max-width:600px){.dashboard-extra-links{gap:14px;line-height:1.8}}
