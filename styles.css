@@ -202,3 +202,16 @@
 .appearance-entry a{font-size:11px;color:#dfc78f;text-decoration:none;margin-right:14px}
 .appearance-entry a:hover{text-decoration:underline}
 @media(max-width:760px){.appearance-entry{grid-column:1/-1}}
+
+
+/* Verified Astrea family chronology */
+.family-chronology{margin:38px 0;padding:28px;background:#101a2b;border:1px solid #c9ad7655;border-top:2px solid #b99b61;color:#f5efe3}
+.family-chronology .reading-title h3{color:#f5efe3}
+.family-chronology-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.family-chronology-grid .dossier-card{margin:0;min-width:0}
+.family-chronology-grid .dossier-card h4{font-size:16px;font-weight:500;color:#f5efe3;margin:15px 0 10px}
+.family-chronology-grid .dossier-card a{color:#dfc78f;text-decoration:none}
+.family-chronology-grid .dossier-card a:hover{text-decoration:underline}
+.family-chronology .life-course-footnote{margin-top:18px;padding:15px 18px;border:1px dashed #c9ad7655;color:#c4ccd6;font-size:12px;line-height:1.9}
+.family-chronology .life-course-footnote b{color:#dfc78f}
+@media(max-width:700px){.family-chronology{padding:20px 15px}.family-chronology-grid{grid-template-columns:1fr}}
