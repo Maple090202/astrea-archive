@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101a2b">
-  <meta name="description" content="莱茵哈鲁特·梵·阿斯特雷亚个人资料档案。人物、家族、能力、关系、剧情索引与资料考据。">
+  <meta name="description" content="莱茵哈鲁特·梵·阿斯特雷亚个人资料档案。人物、身份能力、人物关系、剧情经历、视觉资料与原作资料考据。">
   <title>ASTREA ARCHIVE | 莱茵哈鲁特档案</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,11 +42,11 @@
     <section class="archive-dashboard" aria-label="档案馆动态">
       <div class="dashboard-heading"><span>ARCHIVE BULLETIN / 资料馆动态</span><h2>在故事留下的痕迹中，寻找剑圣</h2><p>从人物资料到原作篇章，从一句台词到一条家族线索。每份记录都保留可追溯的来源。</p></div>
       <div class="dashboard-grid archive-categories">
-        <a class="dashboard-card" href="#profile"><span>01 / PERSON</span><strong>人物档案</strong><p>基本资料、人物侧写与官方视觉资料。</p><div class="category-subnav"><a href="#visual-index">立绘图库</a></div><b>查看人物　↗</b></a>
-        <a class="dashboard-card" href="#family"><span>02 / FAMILY</span><strong>家族与关系</strong><p>阿斯特雷亚家族、亲属关系与重要人物关联。</p><div class="category-subnav"><a href="#relations">人物关系表</a></div><b>查看关系　↗</b></a>
+        <a class="dashboard-card" href="#profile"><span>01 / PERSON</span><strong>人物档案</strong><p>基础资料、人物侧写与正文行为观察。</p><div class="category-subnav"><span>立绘图库</span></div><b>查看人物　↗</b></a>
+        <a class="dashboard-card" href="#family"><span>02 / FAMILY</span><strong>人物关系</strong><p>莱茵哈鲁特与亲属、同伴及重要人物的关系。</p><div class="category-subnav"><span>人物关系表</span></div><b>查看关系　↗</b></a>
         <a class="dashboard-card" href="#abilities"><span>03 / ABILITIES</span><strong>能力设定</strong><p>剑圣加护、其他加护、武器与战斗相关资料。</p><b>查看设定　↗</b></a>
-        <a class="dashboard-card" href="#timeline"><span>04 / CHRONICLE</span><strong>剧情记录</strong><p>时间线、出场索引、章节关联与剧情考据。</p><div class="category-subnav"><a href="#appearances">作品出场索引</a><a href="reader.html">章节考据</a></div><b>查看记录　↗</b></a>
-        <a class="dashboard-card" href="#archive"><span>05 / COLLECTION</span><strong>资料中心</strong><p>语录收藏、Wiki专题、外部资料与来源说明。</p><div class="category-subnav"><a href="#wiki-dossiers">Wiki专题</a><a href="#sources">资料来源</a></div><b>进入资料库　↗</b></a>
+        <a class="dashboard-card" href="#timeline"><span>04 / CHRONICLE</span><strong>剧情经历</strong><p>按篇章整理莱茵哈鲁特的登场、行动与剧情变化。</p><div class="category-subnav"><span>作品出场索引</span><span>章节考据</span></div><b>查看记录　↗</b></a>
+        <a class="dashboard-card" href="#archive"><span>05 / COLLECTION</span><strong>资料中心</strong><p>语录收藏、Wiki专题、外部资料与来源说明。</p><div class="category-subnav"><span>Wiki专题</span><span>资料来源</span></div><b>进入资料库　↗</b></a>
         <a class="dashboard-card" href="original-archive.html"><span>06 / ORIGINAL TEXT</span><strong>原文阅览室</strong><p>按版本查阅公开原作章节，定位相关文本与回指线索。</p><b>打开阅览室　↗</b></a>
       </div>      <div class="dashboard-lower">
         <article class="quote-of-archive"><div><span>SELECTED LINE / 精选台词</span><button type="button" id="nextArchiveQuote" aria-label="切换精选台词">换一句 ↻</button></div><blockquote id="archiveQuote">「――そこまでだ」</blockquote><p id="archiveQuoteSource">原作官方角色介绍 · 莱茵哈鲁特</p><a href="https://www.re-zero.com/character/" target="_blank" rel="noopener">查看来源 ↗</a></article>
@@ -57,17 +57,7 @@
 
     <div class="notice"><strong>档案说明</strong>　这是非官方个人资料整理项目。官方介绍、原作定位与社区整理会分别标注；尚未逐项核实的内容不会冒充官方设定。剧情索引可能涉及原作剧透。</div>
 
-    <section class="archive-map" aria-label="档案分类导航">
-      <div class="section-head"><span>ARCHIVE MAP / QUICK ACCESS</span><h2>档案导航</h2><p>按问题查资料，不必从头翻到尾。每个分类只负责一种信息。</p></div>
-      <div class="archive-map-grid">
-        <a href="#profile"><b>01　角色总览</b><span>姓名、身份、基础设定、人物简介</span></a>
-        <a href="#abilities"><b>02　身份与能力</b><span>剑圣、加护、龙剑雷德、战斗机制</span></a>
-        <a href="#relations"><b>03　人物关系</b><span>父母、祖父母、菲鲁特、昴及其他关系</span></a>
-        <a href="#timeline"><b>04　剧情经历</b><span>按篇章查本人登场、行动与变化</span></a>
-        <a href="#visual-index"><b>05　视觉资料</b><span>官方立绘、动画截图、设定稿与图库来源</span></a>
-        <a href="#archive"><b>06　资料中心</b><span>语录、Wiki入口、个人笔记与出处</span></a>
-      </div>
-    </section>
+    
 
     <section class="section" id="profile">
       <div class="section-head"><span>01 / CHARACTER FILE</span><h2>人物基本资料</h2><p>在被称为“最强”的称号之外，先确认这个人本身。</p></div>
@@ -121,163 +111,7 @@
       </div>
 </section>
 
-
-    <section class="section visual-index-section" id="visual-index">
-      <div class="section-head"><span>05 / VISUAL ARCHIVE</span><h2>视觉资料</h2><p>本区只展示莱茵哈鲁特及与他有直接关系的阿斯特雷亚家族成员、菲鲁特与菜月昴。其他角色不收录。</p></div>
-      <div class="visual-source-note"><b>图片来源、素材类别与核验范围</b><p><b>原作官网角色立绘：</b>昴、菲鲁特、莱茵哈鲁特与威尔海姆的图片链接已逐项回查原作官网角色介绍页所使用的原图地址；其中莱茵哈鲁特为官方角色页直接链接的 c041.jpg。<b>TV动画官方素材：</b>海因克尔使用动画官网角色素材；特蕾西亚使用第64话官方剧情页的动画场景图，明确标作场景截图而非角色立绘。<b>社区转载：</b>卢安娜图片仍由外部 X 帖及其图片 CDN 提供，非官方角色立绘；原帖入口保留，因页面文本无法独立读取，来源状态标记为“保留原帖待人工复核”。</p><p>本站只做出处索引，不把社区转载提升为官方素材，也不将角色设定稿、动画截图、游戏插画和原作官网立绘混为一类。</p><a href="https://www.re-zero.com/character/" target="_blank" rel="noopener">原作官方角色介绍与立绘来源</a> · <a href="https://re-zero-anime.jp/tv/story/tv3.html" target="_blank" rel="noopener">TV动画官方第64话剧情与场景来源</a></div>
-      <div class="visual-gallery"><figure class="visual-card"><a href="https://www.re-zero.com/wp-content/uploads/2013/11/c011.jpg" target="_blank" rel="noopener" aria-label="打开菜月昴官方角色立绘原图"><img src="https://www.re-zero.com/wp-content/uploads/2013/11/c011.jpg" alt="菜月昴官方角色立绘" loading="lazy"></a><figcaption><b>菜月昴</b><span>原作官方角色页立绘</span></figcaption></figure>
-<figure class="visual-card"><a href="https://www.re-zero.com/wp-content/uploads/2013/11/c031.jpg" target="_blank" rel="noopener" aria-label="打开菲鲁特官方角色立绘原图"><img src="https://www.re-zero.com/wp-content/uploads/2013/11/c031.jpg" alt="菲鲁特官方角色立绘" loading="lazy"></a><figcaption><b>菲鲁特</b><span>原作官方角色页立绘</span></figcaption></figure>
-<figure class="visual-card"><a href="https://www.re-zero.com/wp-content/uploads/2013/11/c041.jpg" target="_blank" rel="noopener" aria-label="打开莱茵哈鲁特官方角色立绘原图"><img src="https://www.re-zero.com/wp-content/uploads/2013/11/c041.jpg" alt="莱茵哈鲁特官方角色立绘" loading="lazy"></a><figcaption><b>莱茵哈鲁特</b><span>原作官方角色页立绘</span></figcaption></figure>
-<figure class="visual-card"><a href="https://www.re-zero.com/wp-content/uploads/2014/07/f61eac7e6bfa9f1bf611f0c3637e87c41.png" target="_blank" rel="noopener" aria-label="打开威尔海姆·梵·阿斯特雷亚官方角色立绘原图"><img src="https://www.re-zero.com/wp-content/uploads/2014/07/f61eac7e6bfa9f1bf611f0c3637e87c41.png" alt="威尔海姆·梵·阿斯特雷亚官方角色立绘" loading="lazy"></a><figcaption><b>威尔海姆·梵·阿斯特雷亚</b><span>原作官方角色页立绘</span></figcaption></figure>
-<figure class="visual-card"><a href="https://re-zero-anime.jp/tv/assets/character/n/39.webp" target="_blank" rel="noopener" aria-label="打开海因克尔动画官方角色图"><img src="https://re-zero-anime.jp/tv/assets/character/n/39.webp" alt="海因克尔·阿斯特雷亚动画官方角色图" loading="lazy"></a><figcaption><b>海因克尔·梵·阿斯特雷亚</b><span>TV动画官方角色页图像 · 角色介绍</span></figcaption></figure>
-<figure class="visual-card scene-card"><a href="https://re-zero-anime.jp/tv/assets/episode/64/1.webp" target="_blank" rel="noopener" aria-label="打开特蕾西亚动画第64话官方场景图"><img src="https://re-zero-anime.jp/tv/assets/episode/64/1.webp" alt="特蕾西亚·梵·阿斯特雷亚动画第64话官方场景图" loading="lazy"></a><figcaption><b>特蕾西亚·梵·阿斯特雷亚</b><span>TV动画第64话官方场景图 · 非角色立绘</span></figcaption></figure>
-<figure class="visual-card"><a href="https://pbs.twimg.com/media/GoFbKVVa8AAAVFc.png" target="_blank" rel="noopener" aria-label="打开卢安娜动画画面转载图"><img src="https://pbs.twimg.com/media/GoFbKVVa8AAAVFc.png" alt="卢安娜·阿斯特雷亚动画画面，社区账号转载" loading="lazy"></a><figcaption><b>卢安娜·阿斯特雷亚</b><span>动画画面 · 社区转载图，非官方角色立绘；原帖待人工复核</span><a href="https://x.com/LoremIpsumVerb/status/1909908845390098641" target="_blank" rel="noopener">待复核出处：Re:Zero News by Ice 的 X 原帖</a></figcaption></figure></div>
-    
-      <div class="character-reading character-life-dossier">
-        <div class="reading-title"><span>ILLUSTRATION REFERENCE / CHARACTER DESIGN</span><h3>《Re:ゼロ キャラ設定資料集》｜莱茵哈鲁特角色设定页</h3></div>
-        <p>本馆已登记一份《Re:ゼロから始める異世界生活 キャラ設定資料集》（封面标注 MELONBOOKS，作者长月达平，插画／角色设计大塚真一郎）的扫描参考件。第6页（该页角色编号 No.6，日文名「ラインハルト」）为莱茵哈鲁特条目：页面上方为红发蓝眼的头部近景，下方为白色与蓝紫色相间的骑士服全身立绘，腰侧可见佩剑；旁边配有台词「そこまでだ」。该页可作为大塚真一郎早期角色设计与造型参考的对照索引。</p>
-        <p>这份资料与动画角色页、原作官网人物立绘属于不同载体：本条只记录书目身份及页码，不将设定集插画误标为动画截图，也不把扫描页作为本站公开图片重新托管。</p>
-        <p class="dossier-reading">资料状态：已依据本项目提供的12页扫描件核对封面及角色设定页；莱茵哈鲁特为 PDF 第6页（角色编号 No.6），第7页为罗姆爷与卡德蒙。当前记录仅覆盖该扫描件实际包含的内容，不推定整本设定集的完整目录、发行日期或其他版本信息。</p>
-        <small>馆藏定位：封面第1页；莱茵哈鲁特角色设定为 PDF 第6页（角色编号 No.6）；PDF 第7页实际为罗姆爷与卡德蒙。图源标注：Eminent（用户提供扫描件）。</small>
-      </div>
-      <div class="character-reading character-life-dossier">
-        <div class="reading-title"><span>GAME GUIDEBOOK / MEDIA SEPARATION</span><h3>《Witch's Re:surrection》公式 Guidebook｜媒介边界</h3></div>
-        <p>本项目另有《Re:ゼロから始める異世界生活 Witch's Re:surrection 公式ガイドブック（イラスト集付き）》24页扫描参考件。封面及第2至3页将其明确定位为《Re:ゼロ》10周年纪念新作3D RPG，介绍游戏自身的世界展开、玩家视角与系统内容。</p>
-        <p>逐页核对后，角色介绍位于 PDF 第4至7页；系统与攻略说明位于第8至15页；独立插画画廊位于第16至23页，收录艾米莉娅、雷姆、昴、拉姆、威尔海姆、库珥修、尤里乌斯与加菲尔。角色介绍页与独立插画页均未见莱茵哈鲁特专属角色页或单人画廊插图，因此本册可作为游戏相关角色的视觉索引，但目前不提供莱茵哈鲁特本人专属视觉素材。</p>
-        <p class="dossier-reading">资料状态：已完成本次24页扫描件逐页核对。本册归入“游戏／衍生媒介资料”，不与原作 WEB、文库正文或角色设定集混排；游戏中的玩家身份、任务、战斗类型、成长系统及剧情不能直接反推为原作正史设定。</p>
-        <small>馆藏定位：封面第1页；作品与游戏概述第2至3页；角色介绍第4至7页；系统说明第8至15页；插画画廊第16至23页；封底第24页。图源标注：Eminent（用户提供扫描件）。</small>
-      </div>
-      <div class="x-featured">
-        <div class="x-featured-head"><span>REINHARD-ONLY SOCIAL SOURCE INDEX</span><h3>莱茵哈鲁特相关 X 来源</h3><p>只收录与莱茵哈鲁特本人、他的官方形象、角色剧情、配音、游戏卡面及阿斯特雷亚家族直接相关的内容。账号的其他角色宣传不会进入本档案。</p></div>
-        <div class="x-embed-grid">
-          <div class="x-embed-card"><b>リゼパズ｜官方拼图游戏账号</b><p>《Re:ゼロから始める異世界生活～パズルコレクション～》官方账号。用于查找莱茵哈鲁特相关角色活动、卡面、游戏内视觉素材；只收录明确出现莱茵哈鲁特的原帖。</p><a href="https://x.com/rezero_puzzle" target="_blank" rel="noopener">打开 @rezero_puzzle 原账号</a></div>
-          <div class="x-embed-card"><b>Rezero_info｜非官方情报整理账号</b><p>粉丝运营的周边与最新情报汇总账号，不是版权方或制作委员会官方账号。只把其中可回溯到官方商品页、活动页或原始公告的莱茵哈鲁特相关信息作为检索线索。</p><a href="https://x.com/Rezero_info" target="_blank" rel="noopener">打开 @Rezero_info 原账号</a></div>
-          <div class="x-embed-card"><b>リゼロス｜已结束服务的官方手游账号</b><p>《Re:ゼロから始める異世界生活 Lost in Memories》官方账号。游戏已于2023年5月12日结束服务；适合追溯莱茵哈鲁特的旧活动、剧情、角色卡面与历史视觉素材，不代表游戏仍可游玩。</p><a href="https://x.com/re_zero_rezelos" target="_blank" rel="noopener">打开 @re_zero_rezelos 原账号</a></div>
-        </div>
-      </div><div class="character-reading character-life-dossier">
-        <div class="reading-title"><span>DAILY LIFE / AUTHOR Q&A · 2026-08-21</span><h3>成为菲鲁特的骑士之后｜日常生活中的变化</h3></div>
-        <p>莱茵哈鲁特的公开形象常常与剑圣、近卫骑士和“骑士中的骑士”联系在一起，但作者在45卷发售纪念问答中，也回应了他成为菲鲁特骑士后生活习惯的变化。问答提到，他开始照料特蕾西亚留下的花坛，也学习制作甜点；作者还谈及他在厨房哼歌的日常画面。</p>
-        <p>这些细节的重要性不在于把角色改写成“擅长园艺或料理的人”，而在于它们让身份变化落到可观察的生活行动上：花坛连接着祖母留下的记忆，制作甜点则是他在日常中学习的新事物。与其把这些细节概括成性格标签，不如保留作者给出的具体行为与语境。</p>
-        <p class="dossier-reading">阅读边界：这是作者在公开问答中补充的角色日常信息，不等同于主线正文已经完整描写过这些场景。档案将其标为“作者问答补充”，不与 WEB 正文情节混排。</p>
-        <small>依据：<a href="https://www.re-zero.com/news/2666/" target="_blank" rel="noopener">原作官方站｜2026年8月21日，45卷发售纪念＆《奪還編》开幕前长月达平问答</a>。含最新卷及特典相关剧透。</small>
-      </div>
-    </section>
-    <section class="section dark-section" id="family">
-      <div class="section-head"><span>03 / FAMILY CONTEXT</span><h2>家族背景</h2><p>只收录有助于理解莱茵哈鲁特本人身份与关系的家族信息；祖父母生平不在此独立展开。</p></div>
-      <div class="family-tree">
-        <div class="family-node"><img class="family-portrait" src="https://www.re-zero.com/wp-content/uploads/2014/07/f61eac7e6bfa9f1bf611f0c3637e87c41.png" alt="威尔海姆官方角色立绘" loading="lazy"><small>祖父</small><b>威尔海姆·梵·阿斯特雷亚</b><em>曾被称为「剑鬼」</em></div>
-        <div class="family-node"><img class="family-portrait" src="https://re-zero-anime.jp/tv/assets/episode/64/1.webp" alt="特蕾西亚动画第64话场景图" loading="lazy"><small>祖母</small><b>特蕾西亚·梵·阿斯特雷亚</b><em>先代剑圣</em></div>
-        <div class="tree-connector">│　　│<br>└──┬──┘</div>
-        <div class="family-parents">
-          <div class="family-node middle"><img class="family-portrait" src="https://re-zero-anime.jp/tv/assets/character/n/39.webp" alt="海因克尔动画官方角色图" loading="lazy"><small>父亲</small><b>海因克尔·梵·阿斯特雷亚</b><em>近卫骑士团副团长；阿斯特雷亚家现任家主</em></div>
-          <div class="family-node middle"><img class="family-portrait" src="https://pbs.twimg.com/media/GoFbKVVa8AAAVFc.png" alt="卢安娜动画画面，社区转载" loading="lazy"><small>母亲</small><b>卢安娜·阿斯特雷亚</b><em>ルアンナ・アストレア / Louanna Astrea</em></div>
-        </div>
-        <div class="tree-connector">│　│<br>└──┬──┘</div>
-        <div class="family-node current"><img class="family-portrait" src="https://www.re-zero.com/wp-content/uploads/2013/11/c041.jpg" alt="莱茵哈鲁特官方角色立绘" loading="lazy"><small>当前世代</small><b>莱茵哈鲁特·梵·阿斯特雷亚</b><em>儿子；现任剑圣</em></div>
-        <div class="luanna-dossier">
-          <div class="dossier-meta"><span>FAMILY DOSSIER / MOTHER</span><span class="evidence">人物身份已确认</span></div>
-          <h3>卢安娜·阿斯特雷亚｜沉睡的母亲</h3>
-          <div class="luanna-facts">
-            <div><small>日文名</small><b>ルアンナ・アストレア</b></div>
-            <div><small>英文名</small><b>Louanna Astrea</b></div>
-            <div><small>配偶</small><b>海因克尔·梵·阿斯特雷亚</b></div>
-            <div><small>儿子</small><b>莱茵哈鲁特·梵·阿斯特雷亚</b></div>
-          </div>
-          <p>卢安娜是海因克尔的妻子、莱茵哈鲁特的母亲。第九章第36节中，菲鲁特指出卢安娜已沉睡十年以上，并根据她仍被家人记得、没有遭到关系与记忆抹除等差异，推断她并非暴食的受害者，而沉睡原因指向莱茵哈鲁特；第44节的叙述随后明确写出，卢安娜的沉睡与儿子莱茵哈鲁特有关。当前可直接核对的这两处 WEB 原文没有给出沉睡开始时的精确年龄，因此本馆暂不把社区条目所列年龄写成已由这两节原文确认的事实。她的沉睡牵连着海因克尔的选择，也构成莱茵哈鲁特家庭经历中不可绕开的部分。</p>
-          <p class="dossier-reading">考据时需要把“她处于何种状态”“状态何时开始”“角色们如何理解原因”拆开记录。人物的推测、他人的说明与作品已经明确揭示的事实，不能混成一个结论。当前页面确认亲属身份与沉睡状态；病因及细节继续按 WEB、文库、短篇版本核对。</p>
-          <small>名称校订：中文统一使用「卢安娜」；日文为「ルアンナ」，英文资料常写作「Louanna」。旧稿中的「露安娜」属于译名不统一，现已修正。资料线索：中文 Re:Zero Wiki「卢安娜·阿斯特雷亚」条目。</small>
-        </div>
-      </div>
-      <div class="family-chronology">
-        <div class="reading-title"><span>ASTREA FAMILY / VERIFIED CHRONOLOGY</span><h3>家族时间线｜目前能够确认的节点</h3></div>
-        <div class="family-chronology-grid">
-          <article class="dossier-card"><div class="dossier-meta"><span>PREVIOUS GENERATION</span><span class="evidence">WEB 原文</span></div><h4>特蕾西亚十二岁｜获得剑圣加护</h4><p>第五章第73节明确写出，特蕾西亚在十二岁时获得「剣聖の加護」。她此前对剑术缺乏兴趣，并因自身「死神的加护」而害怕伤害他人；原文也交代她后来亲近花草、在庭园照料花坛的生活。</p><small><a href="https://ncode.syosetu.com/n2267be/390/" target="_blank" rel="noopener">WEB 第五章第73节《テレシア・ヴァン・アストレア》</a></small></article>
-          <article class="dossier-card"><div class="dossier-meta"><span>SWORD SAINT TRANSFER / WHITE WHALE</span><span class="evidence">WEB 第五章第45节</span></div><h4>白鲸讨伐战期间｜剑圣加护转移</h4><p>威尔海姆回忆，特蕾西亚在白鲸讨伐战中失去剑圣加护，加护转移给当时五岁的莱茵哈鲁特。特蕾西亚并未因失去加护立即离开战场，而是继续承担保护后方的职责。这里是家族裂痕的关键事件节点。</p><small><a href="https://ncode.syosetu.com/n2267be/361/" target="_blank" rel="noopener">WEB 第五章第45节《逃れ得ぬ呪縛》</a></small></article><article class="dossier-card"><div class="dossier-meta"><span>REINHARD / CHILDHOOD</span><span class="evidence">作者问答确认</span></div><h4>莱茵哈鲁特五岁｜击败父亲</h4><p>2026年5月2日公开的长月达平老师问答中，提问者询问莱茵哈鲁特幼年控制力量的问题，作者以「五岁就打败了父亲」作为回应，并再次确认他五岁时已经比父亲强。问答没有补充这件事的具体经过，因此本馆只记录年龄与结果。</p><small><a href="https://www.re-zero.com/news/2632/" target="_blank" rel="noopener">原作官网作者问答 · 第21问</a></small></article>
-          <article class="dossier-card"><div class="dossier-meta"><span>LUANNA / SLEEPING</span><span class="evidence">WEB 叙述确认</span></div><h4>卢安娜沉睡｜起始年龄暂不标定</h4><p>第九章第36节中，菲鲁特根据卢安娜的状态提出推断；第44节叙述明确写出她的沉睡原因与儿子莱茵哈鲁特有关。原文在这两节中称她已沉睡十年以上，但没有在此处给出开始沉睡时的精确年龄。</p><small><a href="https://ncode.syosetu.com/n2267be/732/" target="_blank" rel="noopener">第九章第36节《命題》</a> · <a href="https://ncode.syosetu.com/n2267be/740/" target="_blank" rel="noopener">第九章第44节《水面下の密約》</a></small></article>
-          <article class="dossier-card"><div class="dossier-meta"><span>HEINKEL / FAMILY HISTORY</span><span class="evidence">后续章节回溯</span></div><h4>第十章｜海因克尔讲述家族悲剧</h4><p>第十章第46节《アストレア家の悲劇》将海因克尔、卢安娜、特蕾西亚与莱茵哈鲁特的经历放进同一段家族叙述。此处属于后续章节对旧事的回溯，不能误写成事件发生当时的现场记录。</p><small><a href="https://ncode.syosetu.com/n2267be/806/" target="_blank" rel="noopener">WEB 第十章第46节《アストレア家の悲劇》</a></small></article>
-        </div>
-        <p class="life-course-footnote"><b>时间标注原则</b>：只有原文或官方问答明确给出年龄、先后关系时才标注；“十年以上”不换算成具体岁数。事件发生时间、角色得知真相的时间与读者获得叙述确认的时间分别记录。</p>
-      </div>
-      <div class="character-reading relationship-dossier" id="reinhard-family-impact">
-        <div class="reading-title"><span>REINHARD / FAMILY RELATIONSHIP & PERSONAL IMPACT</span><h3>莱茵哈鲁特与祖父母｜家族旧事如何落在他身上</h3></div>
-        <p>本专题只记录祖父威尔海姆、祖母特蕾西亚与莱茵哈鲁特本人之间有直接文本关联的内容。特蕾西亚与威尔海姆的恋爱经历不在此展开；只有当它影响莱茵哈鲁特的家庭关系、选择或主线行动时，才作为背景出现。</p>
-        <div class="life-course-grid">
-          <article class="dossier-card">
-            <div class="dossier-meta"><span>01 / GRANDFATHER & ESTRANGEMENT</span><span class="evidence">WEB 第五章相关叙述</span></div>
-            <h4>祖父威尔海姆｜十五年的沉默与隔阂</h4>
-            <p>水门都市篇中，莱茵哈鲁特与威尔海姆意外重逢。两人坐在一起却几乎不交谈，旁人也察觉祖孙之间存在长期裂痕。昴后来得知，威尔海姆把与孙子决裂视为自己人生中无法推卸的重大悔恨之一。</p>
-            <p class="dossier-reading">对莱茵哈鲁特而言，祖父不是单纯的「剑鬼前辈」，而是一个与自己有多年隔阂、又仍然重要的家人。关系条目应以祖孙互动为中心，而不是转去完整复述祖父的爱情故事。</p>
-            <small><a href="https://ncode.syosetu.com/n2267be/388/" target="_blank" rel="noopener">WEB 第五章第71节《剣鬼ＶＳ元剣聖》</a></small>
-          </article>
-          <article class="dossier-card">
-            <div class="dossier-meta"><span>02 / A SMALL RECONCILIATION</span><span class="evidence">WEB 原文直接场景</span></div>
-            <h4>烤肉桌前｜不是剑圣，只是莱茵哈鲁特</h4>
-            <p>在众人聚集的餐桌旁，威尔海姆终于主动叫住孙子，却没有谈剑、谈战功或谈家族责任，而是笨拙地请教烤肉的诀窍。莱茵哈鲁特先是睁大眼睛，随后闭眼叹息，露出一个不同于平日英雄式笑容的微笑，回答「好的，我明白了，祖父大人」。</p>
-            <p class="dossier-reading">原文特别区分了两种笑容：平日带给他人安心的「剑圣」笑容，与此刻属于「莱茵哈鲁特这个青年」的微笑。这个场景直接让读者看见，英雄身份之外的他也渴望并回应家庭关系的修复。</p>
-            <small>原作 WEB 水门都市篇祖孙烤肉场景；与<a href="https://ncode.syosetu.com/n2267be/388/" target="_blank" rel="noopener">第五章第71节</a>前后连读。</small>
-          </article>
-          <article class="dossier-card">
-            <div class="dossier-meta"><span>03 / GRANDMOTHER & THE FAMILY WOUND</span><span class="evidence">WEB 第十章第46节</span></div>
-            <h4>祖母特蕾西亚｜家族悲剧并非遥远的传说</h4>
-            <p>第十章《阿斯特雷亚家的悲剧》由海因克尔讲述家族旧事，将特蕾西亚之死、卢安娜沉睡、剑圣加护继承与父子关系的创伤放在同一条叙事线上。特蕾西亚在这里不是一篇与莱茵哈鲁特无关的独立传记，而是他幼年家庭崩塌、父亲与祖父长期失和的关键节点。</p>
-            <p class="dossier-reading">海因克尔的指控、威尔海姆与莱茵哈鲁特的沉默，以及昴对两人的信任，必须分开记录。沉默本身不能被当作对海因克尔每一句指控的承认；它首先呈现的是这段家族创伤难以启齿的重量。</p>
-            <small><a href="https://ncode.syosetu.com/n2267be/806/" target="_blank" rel="noopener">WEB 第十章第46节《アストレア家の悲劇》</a></small>
-          </article>
-        </div>
-        <p class="life-course-footnote"><b>收录原则：</b>本专题的主角始终是莱茵哈鲁特。祖父母的生平只在解释他的家庭关系、身份压力和本人行动时作为必要背景；不再扩写成独立的威尔海姆／特蕾西亚人物百科。</p>
-      </div>
-      <div class="character-reading life-course-dossier" id="life-course">
-        <div class="reading-title"><span>PERSONAL HISTORY / WEB NOVEL READING GUIDE</span><h3>个人经历索引｜从家族的孩子到菲鲁特的骑士</h3></div>
-        <p>本索引不把莱茵哈鲁特的一生压缩成单一的“剑圣成长史”，而是把可定位的事件按叙事时间与资料性质分开。现有章节索引能够确认的，是若干关键节点及其相互关联；没有明确年龄、日期或正文细节的部分，暂不补写成完整年表。</p>
-        <div class="life-course-grid">
-          <article class="dossier-card">
-            <div class="dossier-meta"><span>01 / CHILDHOOD & FAMILY</span><span class="evidence">原作正文回溯</span></div>
-            <h4>幼年时期｜家族悲剧中的孩子</h4>
-            <p>第五章第73节以特蕾西亚与威尔海姆的经历为主轴，叙事末尾将视线延伸至海因克尔、卢安娜与年幼的莱茵哈鲁特。第十章第46节则由海因克尔讲述阿斯特雷亚家的悲剧，补足卢安娜沉睡、特蕾西亚之死与莱茵哈鲁特幼年处境之间的时间联系。</p>
-            <p class="dossier-reading">阅读时应区分“祖辈故事中的下一代”与“莱茵哈鲁特本人正在行动的场景”。这两节是家族背景和幼年经历的回溯材料，并非幼年莱茵哈鲁特的连续日常记录。</p>
-            <small>回读：<a href="https://ncode.syosetu.com/n2267be/390/" target="_blank" rel="noopener">WEB 第五章第73节《テレシア・ヴァン・アストレア》</a> · <a href="https://ncode.syosetu.com/n2267be/806/" target="_blank" rel="noopener">WEB 第十章第46节《アストレア家の悲劇》</a></small>
-          </article>
-          <article class="dossier-card">
-            <div class="dossier-meta"><span>02 / SWORD SAINT SUCCESSION</span><span class="evidence">原作正文回溯</span></div>
-            <h4>剑圣加护继承｜称号背后的家庭断层</h4>
-            <p>第十章第46节把剑圣加护的继承放进阿斯特雷亚家族悲剧的叙述中，并呈现海因克尔对这一继承的恐惧。由此可见，“成为剑圣”并不只是能力与地位的增加，也被家人置于失去、责任和家族旧事的语境中理解。</p>
-            <p class="dossier-reading">现有索引足以确认该节涉及继承及父亲的恐惧，但不在这里擅自补出未经逐句核对的具体年龄、精确发生日期或加护机制。称号、加护的效果与家人对继承的情绪反应，仍是三个不同层次。</p>
-            <small>回读：<a href="https://ncode.syosetu.com/n2267be/806/" target="_blank" rel="noopener">WEB 第十章第46节《アストレア家の悲劇》</a></small>
-          </article>
-          <article class="dossier-card">
-            <div class="dossier-meta"><span>03 / RELATIONSHIP WITH FATHER</span><span class="evidence">正文与叙述回溯</span></div>
-            <h4>父亲海因克尔｜同一继承的两种重量</h4>
-            <p>海因克尔既是莱茵哈鲁特的父亲，也是第十章家族悲剧的讲述者。第九章第44节的叙述确认将卢安娜的沉睡与莱茵哈鲁特联系起来；第十章第46节再把海因克尔对剑圣加护继承的恐惧、盗取龙之血的目的及家族旧事纳入同一条叙事线索。</p>
-            <p class="dossier-reading">这组章节适合并读，但不能把海因克尔的讲述、菲鲁特在第九章的推断，以及叙述者给出的确认混为同一种证据。关系档案应保留每项信息由谁提出、在何处得到确认。</p>
-            <small>回读：<a href="https://ncode.syosetu.com/n2267be/740/" target="_blank" rel="noopener">WEB 第九章第44节《水面下の密約》</a> · <a href="https://ncode.syosetu.com/n2267be/806/" target="_blank" rel="noopener">WEB 第十章第46节《アストレア家の悲劇》</a></small>
-          </article>
-          <article class="dossier-card">
-            <div class="dossier-meta"><span>04 / RELATIONSHIP WITH MOTHER</span><span class="evidence">角色推断／叙述确认</span></div>
-            <h4>母亲卢安娜｜沉睡事件的两层揭示</h4>
-            <p>第九章第36节中，菲鲁特根据卢安娜的状态提出原因推断，并将线索指向莱茵哈鲁特；第44节则推进到叙述层面的确认。两节构成从角色推断到叙述确认的递进，也是理解莱茵哈鲁特家庭经历的重要入口。</p>
-            <p class="dossier-reading">本条只记录文本揭示的层次，不把“与莱茵哈鲁特有关”擅自扩写成完整的能力机制说明。若要说明事件如何发生，必须继续回到第十章及相关原文上下文。</p>
-            <small>回读：<a href="https://ncode.syosetu.com/n2267be/732/" target="_blank" rel="noopener">WEB 第九章第36节《命題》</a> · <a href="https://ncode.syosetu.com/n2267be/740/" target="_blank" rel="noopener">WEB 第九章第44节《水面下の密約》</a></small>
-          </article>
-          <article class="dossier-card">
-            <div class="dossier-meta"><span>05 / GRANDPARENTS</span><span class="evidence">家族背景</span></div>
-            <h4>祖父威尔海姆与祖母特蕾西亚｜剑与守护</h4>
-            <p>第三章第60节、第五章第71至73节主要呈现威尔海姆与特蕾西亚的经历。它们提供阿斯特雷亚家族上一代的剑士传统、婚姻与守护观念，也让读者看见家族悲剧并非只由某一个人的选择构成。</p>
-            <p class="dossier-reading">这些章节的叙事中心是祖父母，不是莱茵哈鲁特。档案将它们列为“家族背景”，用来理解他所继承的家族历史，而不把祖辈的经历误写成他的亲身回忆。</p>
-            <small>回读：<a href="https://ncode.syosetu.com/n2267be/137/" target="_blank" rel="noopener">WEB 第三章第60节</a> · <a href="https://ncode.syosetu.com/n2267be/388/" target="_blank" rel="noopener">第五章第71节</a> · <a href="https://ncode.syosetu.com/n2267be/389/" target="_blank" rel="noopener">第五章第72节</a> · <a href="https://ncode.syosetu.com/n2267be/390/" target="_blank" rel="noopener">第五章第73节</a></small>
-          </article>
-          <article class="dossier-card">
-            <div class="dossier-meta"><span>06 / KNIGHT OF FELT</span><span class="evidence">本人实际登场</span></div>
-            <h4>成为菲鲁特的骑士｜从王都事件开始</h4>
-            <p>第一章第15节，莱茵哈鲁特介入昴遭到围堵的场面；第21节，他回应菲鲁特的求援，安排同伴撤离并迎战艾尔莎。王都事件之后，菲鲁特成为王选候选人，莱茵哈鲁特成为她的骑士。这里是档案目前能够定位的主线身份转折入口。</p>
-            <p class="dossier-reading">“成为骑士”不应被理解为他此前所有身份的消失。剑圣、近卫骑士团成员、阿斯特雷亚家族成员与菲鲁特的骑士，是会在后续剧情中同时影响其行动的身份层次。</p>
-            <small>回读：<a href="https://ncode.syosetu.com/n2267be/16/" target="_blank" rel="noopener">WEB 第一章第15节《被称为〈剑圣〉的男人》</a> · <a href="https://ncode.syosetu.com/n2267be/22/" target="_blank" rel="noopener">WEB 第一章第21节《剑圣的威力》</a></small>
-          </article>
-        </div>
-        <div class="life-course-footnote"><b>版本与证据说明</b><p>以上章节定位来自 WEB 版索引。WEB 节号不能直接替代文库版卷章或动画集数；文库修订、动画改编、作者问答与社区 Wiki 内容会另行标注。当前索引能支持的是事件关联与叙述层次，不足以建立每一年、每一年龄段都连续无缺的完整年表。</p><a href="reader.html">进入章节考据室，查看关联章节索引 ↗</a></div>
-      </div>
-    </section>
-
-    <section class="section" id="abilities">
+<section class="section" id="abilities">
       <div class="section-head"><span>02 / IDENTITY & ABILITIES</span><h2>身份与能力</h2><p>“剑圣”是身份与称号，“剑圣加护”是世界观中的特殊加护，“最强”则是官方人物介绍对其战力的评价。三者彼此相关，却不是同一个概念。本区按身份、机制、装备和具体战斗场景分别整理。</p></div>
       <div class="three-cards">
         <article class="info-card"><span class="card-index">A</span><h3>剑圣</h3><p>莱茵哈鲁特被称为剑圣，官方角色介绍以“历代最强的剑圣”描述其地位。理解这一称号时，需要同时留意家族传承、剑圣加护与个人经历：家族中曾出现多位剑圣，但并不意味着每一位阿斯特雷亚成员都拥有相同的加护，也不意味着家族成员的剑术道路完全一致。</p><small>官方角色资料 · 已有来源</small></article>
@@ -371,7 +205,7 @@
       </div>
     </section>
 
-    <section class="section dark-section" id="relations">
+<section class="section dark-section" id="relations">
       <div class="section-head"><span>03 / RELATIONSHIP INDEX</span><h2>人物关系</h2><p>关系不只记录“认识谁”，也记录关系的变化、冲突与文本依据。</p></div>
       <div class="relation-list">
         <article><img class="relation-portrait" src="https://re-zero-anime.jp/tv/assets/character/n/39.webp" alt="海因克尔官方角色图" loading="lazy"><div class="relation-symbol">父</div><div><h3>海因克尔·梵·阿斯特雷亚</h3><p>父子关系。家庭内部的隔阂与责任，是理解莱茵哈鲁特的重要切口。</p><small>原作关系线索 · 需按篇章补齐</small></div></article>
@@ -560,7 +394,122 @@
       </div>
     </section>
 
-    <section class="section" id="timeline">
+<section class="section dark-section" id="family">
+      <div class="section-head"><span>03 / FAMILY CONTEXT</span><h2>家族背景｜莱茵哈鲁特的家庭关系</h2><p>只收录有助于理解莱茵哈鲁特本人身份与关系的家族信息；祖父母生平不在此独立展开。</p></div>
+      <div class="family-tree">
+        <div class="family-node"><img class="family-portrait" src="https://www.re-zero.com/wp-content/uploads/2014/07/f61eac7e6bfa9f1bf611f0c3637e87c41.png" alt="威尔海姆官方角色立绘" loading="lazy"><small>祖父</small><b>威尔海姆·梵·阿斯特雷亚</b><em>曾被称为「剑鬼」</em></div>
+        <div class="family-node"><img class="family-portrait" src="https://re-zero-anime.jp/tv/assets/episode/64/1.webp" alt="特蕾西亚动画第64话场景图" loading="lazy"><small>祖母</small><b>特蕾西亚·梵·阿斯特雷亚</b><em>先代剑圣</em></div>
+        <div class="tree-connector">│　　│<br>└──┬──┘</div>
+        <div class="family-parents">
+          <div class="family-node middle"><img class="family-portrait" src="https://re-zero-anime.jp/tv/assets/character/n/39.webp" alt="海因克尔动画官方角色图" loading="lazy"><small>父亲</small><b>海因克尔·梵·阿斯特雷亚</b><em>近卫骑士团副团长；阿斯特雷亚家现任家主</em></div>
+          <div class="family-node middle"><img class="family-portrait" src="https://pbs.twimg.com/media/GoFbKVVa8AAAVFc.png" alt="卢安娜动画画面，社区转载" loading="lazy"><small>母亲</small><b>卢安娜·阿斯特雷亚</b><em>ルアンナ・アストレア / Louanna Astrea</em></div>
+        </div>
+        <div class="tree-connector">│　│<br>└──┬──┘</div>
+        <div class="family-node current"><img class="family-portrait" src="https://www.re-zero.com/wp-content/uploads/2013/11/c041.jpg" alt="莱茵哈鲁特官方角色立绘" loading="lazy"><small>当前世代</small><b>莱茵哈鲁特·梵·阿斯特雷亚</b><em>儿子；现任剑圣</em></div>
+        <div class="luanna-dossier">
+          <div class="dossier-meta"><span>FAMILY DOSSIER / MOTHER</span><span class="evidence">人物身份已确认</span></div>
+          <h3>卢安娜·阿斯特雷亚｜沉睡的母亲</h3>
+          <div class="luanna-facts">
+            <div><small>日文名</small><b>ルアンナ・アストレア</b></div>
+            <div><small>英文名</small><b>Louanna Astrea</b></div>
+            <div><small>配偶</small><b>海因克尔·梵·阿斯特雷亚</b></div>
+            <div><small>儿子</small><b>莱茵哈鲁特·梵·阿斯特雷亚</b></div>
+          </div>
+          <p>卢安娜是海因克尔的妻子、莱茵哈鲁特的母亲。第九章第36节中，菲鲁特指出卢安娜已沉睡十年以上，并根据她仍被家人记得、没有遭到关系与记忆抹除等差异，推断她并非暴食的受害者，而沉睡原因指向莱茵哈鲁特；第44节的叙述随后明确写出，卢安娜的沉睡与儿子莱茵哈鲁特有关。当前可直接核对的这两处 WEB 原文没有给出沉睡开始时的精确年龄，因此本馆暂不把社区条目所列年龄写成已由这两节原文确认的事实。她的沉睡牵连着海因克尔的选择，也构成莱茵哈鲁特家庭经历中不可绕开的部分。</p>
+          <p class="dossier-reading">考据时需要把“她处于何种状态”“状态何时开始”“角色们如何理解原因”拆开记录。人物的推测、他人的说明与作品已经明确揭示的事实，不能混成一个结论。当前页面确认亲属身份与沉睡状态；病因及细节继续按 WEB、文库、短篇版本核对。</p>
+          <small>名称校订：中文统一使用「卢安娜」；日文为「ルアンナ」，英文资料常写作「Louanna」。旧稿中的「露安娜」属于译名不统一，现已修正。资料线索：中文 Re:Zero Wiki「卢安娜·阿斯特雷亚」条目。</small>
+        </div>
+      </div>
+      <div class="family-chronology">
+        <div class="reading-title"><span>ASTREA FAMILY / VERIFIED CHRONOLOGY</span><h3>家族时间线｜目前能够确认的节点</h3></div>
+        <div class="family-chronology-grid">
+          <article class="dossier-card"><div class="dossier-meta"><span>PREVIOUS GENERATION</span><span class="evidence">WEB 原文</span></div><h4>特蕾西亚十二岁｜获得剑圣加护</h4><p>第五章第73节明确写出，特蕾西亚在十二岁时获得「剣聖の加護」。她此前对剑术缺乏兴趣，并因自身「死神的加护」而害怕伤害他人；原文也交代她后来亲近花草、在庭园照料花坛的生活。</p><small><a href="https://ncode.syosetu.com/n2267be/390/" target="_blank" rel="noopener">WEB 第五章第73节《テレシア・ヴァン・アストレア》</a></small></article>
+          <article class="dossier-card"><div class="dossier-meta"><span>SWORD SAINT TRANSFER / WHITE WHALE</span><span class="evidence">WEB 第五章第45节</span></div><h4>白鲸讨伐战期间｜剑圣加护转移</h4><p>威尔海姆回忆，特蕾西亚在白鲸讨伐战中失去剑圣加护，加护转移给当时五岁的莱茵哈鲁特。特蕾西亚并未因失去加护立即离开战场，而是继续承担保护后方的职责。这里是家族裂痕的关键事件节点。</p><small><a href="https://ncode.syosetu.com/n2267be/361/" target="_blank" rel="noopener">WEB 第五章第45节《逃れ得ぬ呪縛》</a></small></article><article class="dossier-card"><div class="dossier-meta"><span>REINHARD / CHILDHOOD</span><span class="evidence">作者问答确认</span></div><h4>莱茵哈鲁特五岁｜击败父亲</h4><p>2026年5月2日公开的长月达平老师问答中，提问者询问莱茵哈鲁特幼年控制力量的问题，作者以「五岁就打败了父亲」作为回应，并再次确认他五岁时已经比父亲强。问答没有补充这件事的具体经过，因此本馆只记录年龄与结果。</p><small><a href="https://www.re-zero.com/news/2632/" target="_blank" rel="noopener">原作官网作者问答 · 第21问</a></small></article>
+          <article class="dossier-card"><div class="dossier-meta"><span>LUANNA / SLEEPING</span><span class="evidence">WEB 叙述确认</span></div><h4>卢安娜沉睡｜起始年龄暂不标定</h4><p>第九章第36节中，菲鲁特根据卢安娜的状态提出推断；第44节叙述明确写出她的沉睡原因与儿子莱茵哈鲁特有关。原文在这两节中称她已沉睡十年以上，但没有在此处给出开始沉睡时的精确年龄。</p><small><a href="https://ncode.syosetu.com/n2267be/732/" target="_blank" rel="noopener">第九章第36节《命題》</a> · <a href="https://ncode.syosetu.com/n2267be/740/" target="_blank" rel="noopener">第九章第44节《水面下の密約》</a></small></article>
+          <article class="dossier-card"><div class="dossier-meta"><span>HEINKEL / FAMILY HISTORY</span><span class="evidence">后续章节回溯</span></div><h4>第十章｜海因克尔讲述家族悲剧</h4><p>第十章第46节《アストレア家の悲劇》将海因克尔、卢安娜、特蕾西亚与莱茵哈鲁特的经历放进同一段家族叙述。此处属于后续章节对旧事的回溯，不能误写成事件发生当时的现场记录。</p><small><a href="https://ncode.syosetu.com/n2267be/806/" target="_blank" rel="noopener">WEB 第十章第46节《アストレア家の悲劇》</a></small></article>
+        </div>
+        <p class="life-course-footnote"><b>时间标注原则</b>：只有原文或官方问答明确给出年龄、先后关系时才标注；“十年以上”不换算成具体岁数。事件发生时间、角色得知真相的时间与读者获得叙述确认的时间分别记录。</p>
+      </div>
+      <div class="character-reading relationship-dossier" id="reinhard-family-impact">
+        <div class="reading-title"><span>REINHARD / FAMILY RELATIONSHIP & PERSONAL IMPACT</span><h3>莱茵哈鲁特与祖父母｜家族旧事如何落在他身上</h3></div>
+        <p>本专题只记录祖父威尔海姆、祖母特蕾西亚与莱茵哈鲁特本人之间有直接文本关联的内容。特蕾西亚与威尔海姆的恋爱经历不在此展开；只有当它影响莱茵哈鲁特的家庭关系、选择或主线行动时，才作为背景出现。</p>
+        <div class="life-course-grid">
+          <article class="dossier-card">
+            <div class="dossier-meta"><span>01 / GRANDFATHER & ESTRANGEMENT</span><span class="evidence">WEB 第五章相关叙述</span></div>
+            <h4>祖父威尔海姆｜十五年的沉默与隔阂</h4>
+            <p>水门都市篇中，莱茵哈鲁特与威尔海姆意外重逢。两人坐在一起却几乎不交谈，旁人也察觉祖孙之间存在长期裂痕。昴后来得知，威尔海姆把与孙子决裂视为自己人生中无法推卸的重大悔恨之一。</p>
+            <p class="dossier-reading">对莱茵哈鲁特而言，祖父不是单纯的「剑鬼前辈」，而是一个与自己有多年隔阂、又仍然重要的家人。关系条目应以祖孙互动为中心，而不是转去完整复述祖父的爱情故事。</p>
+            <small><a href="https://ncode.syosetu.com/n2267be/388/" target="_blank" rel="noopener">WEB 第五章第71节《剣鬼ＶＳ元剣聖》</a></small>
+          </article>
+          <article class="dossier-card">
+            <div class="dossier-meta"><span>02 / A SMALL RECONCILIATION</span><span class="evidence">WEB 原文直接场景</span></div>
+            <h4>烤肉桌前｜不是剑圣，只是莱茵哈鲁特</h4>
+            <p>在众人聚集的餐桌旁，威尔海姆终于主动叫住孙子，却没有谈剑、谈战功或谈家族责任，而是笨拙地请教烤肉的诀窍。莱茵哈鲁特先是睁大眼睛，随后闭眼叹息，露出一个不同于平日英雄式笑容的微笑，回答「好的，我明白了，祖父大人」。</p>
+            <p class="dossier-reading">原文特别区分了两种笑容：平日带给他人安心的「剑圣」笑容，与此刻属于「莱茵哈鲁特这个青年」的微笑。这个场景直接让读者看见，英雄身份之外的他也渴望并回应家庭关系的修复。</p>
+            <small>原作 WEB 水门都市篇祖孙烤肉场景；与<a href="https://ncode.syosetu.com/n2267be/388/" target="_blank" rel="noopener">第五章第71节</a>前后连读。</small>
+          </article>
+          <article class="dossier-card">
+            <div class="dossier-meta"><span>03 / GRANDMOTHER & THE FAMILY WOUND</span><span class="evidence">WEB 第十章第46节</span></div>
+            <h4>祖母特蕾西亚｜家族悲剧并非遥远的传说</h4>
+            <p>第十章《阿斯特雷亚家的悲剧》由海因克尔讲述家族旧事，将特蕾西亚之死、卢安娜沉睡、剑圣加护继承与父子关系的创伤放在同一条叙事线上。特蕾西亚在这里不是一篇与莱茵哈鲁特无关的独立传记，而是他幼年家庭崩塌、父亲与祖父长期失和的关键节点。</p>
+            <p class="dossier-reading">海因克尔的指控、威尔海姆与莱茵哈鲁特的沉默，以及昴对两人的信任，必须分开记录。沉默本身不能被当作对海因克尔每一句指控的承认；它首先呈现的是这段家族创伤难以启齿的重量。</p>
+            <small><a href="https://ncode.syosetu.com/n2267be/806/" target="_blank" rel="noopener">WEB 第十章第46节《アストレア家の悲劇》</a></small>
+          </article>
+        </div>
+        <p class="life-course-footnote"><b>收录原则：</b>本专题的主角始终是莱茵哈鲁特。祖父母的生平只在解释他的家庭关系、身份压力和本人行动时作为必要背景；不再扩写成独立的威尔海姆／特蕾西亚人物百科。</p>
+      </div>
+      <div class="character-reading life-course-dossier" id="life-course">
+        <div class="reading-title"><span>PERSONAL HISTORY / WEB NOVEL READING GUIDE</span><h3>个人经历索引｜从家族的孩子到菲鲁特的骑士</h3></div>
+        <p>本索引不把莱茵哈鲁特的一生压缩成单一的“剑圣成长史”，而是把可定位的事件按叙事时间与资料性质分开。现有章节索引能够确认的，是若干关键节点及其相互关联；没有明确年龄、日期或正文细节的部分，暂不补写成完整年表。</p>
+        <div class="life-course-grid">
+          <article class="dossier-card">
+            <div class="dossier-meta"><span>01 / CHILDHOOD & FAMILY</span><span class="evidence">原作正文回溯</span></div>
+            <h4>幼年时期｜家族悲剧中的孩子</h4>
+            <p>第五章第73节以特蕾西亚与威尔海姆的经历为主轴，叙事末尾将视线延伸至海因克尔、卢安娜与年幼的莱茵哈鲁特。第十章第46节则由海因克尔讲述阿斯特雷亚家的悲剧，补足卢安娜沉睡、特蕾西亚之死与莱茵哈鲁特幼年处境之间的时间联系。</p>
+            <p class="dossier-reading">阅读时应区分“祖辈故事中的下一代”与“莱茵哈鲁特本人正在行动的场景”。这两节是家族背景和幼年经历的回溯材料，并非幼年莱茵哈鲁特的连续日常记录。</p>
+            <small>回读：<a href="https://ncode.syosetu.com/n2267be/390/" target="_blank" rel="noopener">WEB 第五章第73节《テレシア・ヴァン・アストレア》</a> · <a href="https://ncode.syosetu.com/n2267be/806/" target="_blank" rel="noopener">WEB 第十章第46节《アストレア家の悲劇》</a></small>
+          </article>
+          <article class="dossier-card">
+            <div class="dossier-meta"><span>02 / SWORD SAINT SUCCESSION</span><span class="evidence">原作正文回溯</span></div>
+            <h4>剑圣加护继承｜称号背后的家庭断层</h4>
+            <p>第十章第46节把剑圣加护的继承放进阿斯特雷亚家族悲剧的叙述中，并呈现海因克尔对这一继承的恐惧。由此可见，“成为剑圣”并不只是能力与地位的增加，也被家人置于失去、责任和家族旧事的语境中理解。</p>
+            <p class="dossier-reading">现有索引足以确认该节涉及继承及父亲的恐惧，但不在这里擅自补出未经逐句核对的具体年龄、精确发生日期或加护机制。称号、加护的效果与家人对继承的情绪反应，仍是三个不同层次。</p>
+            <small>回读：<a href="https://ncode.syosetu.com/n2267be/806/" target="_blank" rel="noopener">WEB 第十章第46节《アストレア家の悲劇》</a></small>
+          </article>
+          <article class="dossier-card">
+            <div class="dossier-meta"><span>03 / RELATIONSHIP WITH FATHER</span><span class="evidence">正文与叙述回溯</span></div>
+            <h4>父亲海因克尔｜同一继承的两种重量</h4>
+            <p>海因克尔既是莱茵哈鲁特的父亲，也是第十章家族悲剧的讲述者。第九章第44节的叙述确认将卢安娜的沉睡与莱茵哈鲁特联系起来；第十章第46节再把海因克尔对剑圣加护继承的恐惧、盗取龙之血的目的及家族旧事纳入同一条叙事线索。</p>
+            <p class="dossier-reading">这组章节适合并读，但不能把海因克尔的讲述、菲鲁特在第九章的推断，以及叙述者给出的确认混为同一种证据。关系档案应保留每项信息由谁提出、在何处得到确认。</p>
+            <small>回读：<a href="https://ncode.syosetu.com/n2267be/740/" target="_blank" rel="noopener">WEB 第九章第44节《水面下の密約》</a> · <a href="https://ncode.syosetu.com/n2267be/806/" target="_blank" rel="noopener">WEB 第十章第46节《アストレア家の悲劇》</a></small>
+          </article>
+          <article class="dossier-card">
+            <div class="dossier-meta"><span>04 / RELATIONSHIP WITH MOTHER</span><span class="evidence">角色推断／叙述确认</span></div>
+            <h4>母亲卢安娜｜沉睡事件的两层揭示</h4>
+            <p>第九章第36节中，菲鲁特根据卢安娜的状态提出原因推断，并将线索指向莱茵哈鲁特；第44节则推进到叙述层面的确认。两节构成从角色推断到叙述确认的递进，也是理解莱茵哈鲁特家庭经历的重要入口。</p>
+            <p class="dossier-reading">本条只记录文本揭示的层次，不把“与莱茵哈鲁特有关”擅自扩写成完整的能力机制说明。若要说明事件如何发生，必须继续回到第十章及相关原文上下文。</p>
+            <small>回读：<a href="https://ncode.syosetu.com/n2267be/732/" target="_blank" rel="noopener">WEB 第九章第36节《命題》</a> · <a href="https://ncode.syosetu.com/n2267be/740/" target="_blank" rel="noopener">WEB 第九章第44节《水面下の密約》</a></small>
+          </article>
+          <article class="dossier-card">
+            <div class="dossier-meta"><span>05 / GRANDPARENTS</span><span class="evidence">家族背景</span></div>
+            <h4>祖父威尔海姆与祖母特蕾西亚｜剑与守护</h4>
+            <p>第三章第60节、第五章第71至73节主要呈现威尔海姆与特蕾西亚的经历。它们提供阿斯特雷亚家族上一代的剑士传统、婚姻与守护观念，也让读者看见家族悲剧并非只由某一个人的选择构成。</p>
+            <p class="dossier-reading">这些章节的叙事中心是祖父母，不是莱茵哈鲁特。档案将它们列为“家族背景”，用来理解他所继承的家族历史，而不把祖辈的经历误写成他的亲身回忆。</p>
+            <small>回读：<a href="https://ncode.syosetu.com/n2267be/137/" target="_blank" rel="noopener">WEB 第三章第60节</a> · <a href="https://ncode.syosetu.com/n2267be/388/" target="_blank" rel="noopener">第五章第71节</a> · <a href="https://ncode.syosetu.com/n2267be/389/" target="_blank" rel="noopener">第五章第72节</a> · <a href="https://ncode.syosetu.com/n2267be/390/" target="_blank" rel="noopener">第五章第73节</a></small>
+          </article>
+          <article class="dossier-card">
+            <div class="dossier-meta"><span>06 / KNIGHT OF FELT</span><span class="evidence">本人实际登场</span></div>
+            <h4>成为菲鲁特的骑士｜从王都事件开始</h4>
+            <p>第一章第15节，莱茵哈鲁特介入昴遭到围堵的场面；第21节，他回应菲鲁特的求援，安排同伴撤离并迎战艾尔莎。王都事件之后，菲鲁特成为王选候选人，莱茵哈鲁特成为她的骑士。这里是档案目前能够定位的主线身份转折入口。</p>
+            <p class="dossier-reading">“成为骑士”不应被理解为他此前所有身份的消失。剑圣、近卫骑士团成员、阿斯特雷亚家族成员与菲鲁特的骑士，是会在后续剧情中同时影响其行动的身份层次。</p>
+            <small>回读：<a href="https://ncode.syosetu.com/n2267be/16/" target="_blank" rel="noopener">WEB 第一章第15节《被称为〈剑圣〉的男人》</a> · <a href="https://ncode.syosetu.com/n2267be/22/" target="_blank" rel="noopener">WEB 第一章第21节《剑圣的威力》</a></small>
+          </article>
+        </div>
+        <div class="life-course-footnote"><b>版本与证据说明</b><p>以上章节定位来自 WEB 版索引。WEB 节号不能直接替代文库版卷章或动画集数；文库修订、动画改编、作者问答与社区 Wiki 内容会另行标注。当前索引能支持的是事件关联与叙述层次，不足以建立每一年、每一年龄段都连续无缺的完整年表。</p><a href="reader.html">进入章节考据室，查看关联章节索引 ↗</a></div>
+      </div>
+    </section>
+
+<section class="section" id="timeline">
       <div class="section-head"><span>04 / STORY CHRONICLE</span><h2>剧情经历</h2><p>按可定位的原作节点整理。家族旧事、莱茵哈鲁特本人行动与他人对他的叙述分开标记；没有明确日期或年龄的事件不强行补成年表。</p></div>
       <div class="timeline">
         <div class="time-item"><span class="time-tag">ARC 01</span><div><h3>王都篇｜巷口相遇、盗品库战斗与菲鲁特</h3><p>WEB 第一章第15节先写莱茵哈鲁特在巷口制止三名混混围堵昴，并以骑士身份站到他身前；第21节则写他回应菲鲁特的求援，安排昴与菲鲁特撤离伤者，自己迎战艾尔莎。两节分别呈现他对陌生人的介入方式、现场判断与战斗自制。事件之后，菲鲁特成为王选候选人，莱茵哈鲁特成为她的骑士。</p><small>剧透等级：中 · WEB 第一章第15、21节；动画官方角色页确认后续骑士关系。版本分开记录。</small></div></div>
@@ -595,7 +544,7 @@
       </div>
     </section>
 
-    <section class="section dark-section" id="appearances">
+<section class="section dark-section" id="appearances">
       <div class="section-head"><span>04A / APPEARANCE GUIDE</span><h2>作品出场索引</h2><p>同一角色在 WEB 连载、文库修订版、TV 动画、外传短篇和游戏中的呈现方式并不完全相同。此处的“出场”只表示该媒介中可以定位到角色本人或明确相关内容，不代表各版本情节逐字一致；若仅被提及，也会与本人实际登场分开标记。</p></div>
       <div class="appearance-grid">
         <div><b>轻小说</b><span>第一卷王都篇相关情节</span><small>以纸本卷数、章节标题和页码为最终定位；WEB 节号不可直接替代文库版页码。</small></div>
@@ -674,7 +623,48 @@
       </div>
     </section>
 
-    <section class="section" id="archive">
+<section class="section visual-index-section" id="visual-index">
+      <div class="section-head"><span>05 / VISUAL ARCHIVE</span><h2>视觉资料</h2><p>本区只展示莱茵哈鲁特及与他有直接关系的阿斯特雷亚家族成员、菲鲁特与菜月昴。其他角色不收录。</p></div>
+      <div class="visual-source-note"><b>图片来源、素材类别与核验范围</b><p><b>原作官网角色立绘：</b>昴、菲鲁特、莱茵哈鲁特与威尔海姆的图片链接已逐项回查原作官网角色介绍页所使用的原图地址；其中莱茵哈鲁特为官方角色页直接链接的 c041.jpg。<b>TV动画官方素材：</b>海因克尔使用动画官网角色素材；特蕾西亚使用第64话官方剧情页的动画场景图，明确标作场景截图而非角色立绘。<b>社区转载：</b>卢安娜图片仍由外部 X 帖及其图片 CDN 提供，非官方角色立绘；原帖入口保留，因页面文本无法独立读取，来源状态标记为“保留原帖待人工复核”。</p><p>本站只做出处索引，不把社区转载提升为官方素材，也不将角色设定稿、动画截图、游戏插画和原作官网立绘混为一类。</p><a href="https://www.re-zero.com/character/" target="_blank" rel="noopener">原作官方角色介绍与立绘来源</a> · <a href="https://re-zero-anime.jp/tv/story/tv3.html" target="_blank" rel="noopener">TV动画官方第64话剧情与场景来源</a></div>
+      <div class="visual-gallery"><figure class="visual-card"><a href="https://www.re-zero.com/wp-content/uploads/2013/11/c011.jpg" target="_blank" rel="noopener" aria-label="打开菜月昴官方角色立绘原图"><img src="https://www.re-zero.com/wp-content/uploads/2013/11/c011.jpg" alt="菜月昴官方角色立绘" loading="lazy"></a><figcaption><b>菜月昴</b><span>原作官方角色页立绘</span></figcaption></figure>
+<figure class="visual-card"><a href="https://www.re-zero.com/wp-content/uploads/2013/11/c031.jpg" target="_blank" rel="noopener" aria-label="打开菲鲁特官方角色立绘原图"><img src="https://www.re-zero.com/wp-content/uploads/2013/11/c031.jpg" alt="菲鲁特官方角色立绘" loading="lazy"></a><figcaption><b>菲鲁特</b><span>原作官方角色页立绘</span></figcaption></figure>
+<figure class="visual-card"><a href="https://www.re-zero.com/wp-content/uploads/2013/11/c041.jpg" target="_blank" rel="noopener" aria-label="打开莱茵哈鲁特官方角色立绘原图"><img src="https://www.re-zero.com/wp-content/uploads/2013/11/c041.jpg" alt="莱茵哈鲁特官方角色立绘" loading="lazy"></a><figcaption><b>莱茵哈鲁特</b><span>原作官方角色页立绘</span></figcaption></figure>
+<figure class="visual-card"><a href="https://www.re-zero.com/wp-content/uploads/2014/07/f61eac7e6bfa9f1bf611f0c3637e87c41.png" target="_blank" rel="noopener" aria-label="打开威尔海姆·梵·阿斯特雷亚官方角色立绘原图"><img src="https://www.re-zero.com/wp-content/uploads/2014/07/f61eac7e6bfa9f1bf611f0c3637e87c41.png" alt="威尔海姆·梵·阿斯特雷亚官方角色立绘" loading="lazy"></a><figcaption><b>威尔海姆·梵·阿斯特雷亚</b><span>原作官方角色页立绘</span></figcaption></figure>
+<figure class="visual-card"><a href="https://re-zero-anime.jp/tv/assets/character/n/39.webp" target="_blank" rel="noopener" aria-label="打开海因克尔动画官方角色图"><img src="https://re-zero-anime.jp/tv/assets/character/n/39.webp" alt="海因克尔·阿斯特雷亚动画官方角色图" loading="lazy"></a><figcaption><b>海因克尔·梵·阿斯特雷亚</b><span>TV动画官方角色页图像 · 角色介绍</span></figcaption></figure>
+<figure class="visual-card scene-card"><a href="https://re-zero-anime.jp/tv/assets/episode/64/1.webp" target="_blank" rel="noopener" aria-label="打开特蕾西亚动画第64话官方场景图"><img src="https://re-zero-anime.jp/tv/assets/episode/64/1.webp" alt="特蕾西亚·梵·阿斯特雷亚动画第64话官方场景图" loading="lazy"></a><figcaption><b>特蕾西亚·梵·阿斯特雷亚</b><span>TV动画第64话官方场景图 · 非角色立绘</span></figcaption></figure>
+<figure class="visual-card"><a href="https://pbs.twimg.com/media/GoFbKVVa8AAAVFc.png" target="_blank" rel="noopener" aria-label="打开卢安娜动画画面转载图"><img src="https://pbs.twimg.com/media/GoFbKVVa8AAAVFc.png" alt="卢安娜·阿斯特雷亚动画画面，社区账号转载" loading="lazy"></a><figcaption><b>卢安娜·阿斯特雷亚</b><span>动画画面 · 社区转载图，非官方角色立绘；原帖待人工复核</span><a href="https://x.com/LoremIpsumVerb/status/1909908845390098641" target="_blank" rel="noopener">待复核出处：Re:Zero News by Ice 的 X 原帖</a></figcaption></figure></div>
+    
+      <div class="character-reading character-life-dossier">
+        <div class="reading-title"><span>ILLUSTRATION REFERENCE / CHARACTER DESIGN</span><h3>《Re:ゼロ キャラ設定資料集》｜莱茵哈鲁特角色设定页</h3></div>
+        <p>本馆已登记一份《Re:ゼロから始める異世界生活 キャラ設定資料集》（封面标注 MELONBOOKS，作者长月达平，插画／角色设计大塚真一郎）的扫描参考件。第6页（该页角色编号 No.6，日文名「ラインハルト」）为莱茵哈鲁特条目：页面上方为红发蓝眼的头部近景，下方为白色与蓝紫色相间的骑士服全身立绘，腰侧可见佩剑；旁边配有台词「そこまでだ」。该页可作为大塚真一郎早期角色设计与造型参考的对照索引。</p>
+        <p>这份资料与动画角色页、原作官网人物立绘属于不同载体：本条只记录书目身份及页码，不将设定集插画误标为动画截图，也不把扫描页作为本站公开图片重新托管。</p>
+        <p class="dossier-reading">资料状态：已依据本项目提供的12页扫描件核对封面及角色设定页；莱茵哈鲁特为 PDF 第6页（角色编号 No.6），第7页为罗姆爷与卡德蒙。当前记录仅覆盖该扫描件实际包含的内容，不推定整本设定集的完整目录、发行日期或其他版本信息。</p>
+        <small>馆藏定位：封面第1页；莱茵哈鲁特角色设定为 PDF 第6页（角色编号 No.6）；PDF 第7页实际为罗姆爷与卡德蒙。图源标注：Eminent（用户提供扫描件）。</small>
+      </div>
+      <div class="character-reading character-life-dossier">
+        <div class="reading-title"><span>GAME GUIDEBOOK / MEDIA SEPARATION</span><h3>《Witch's Re:surrection》公式 Guidebook｜媒介边界</h3></div>
+        <p>本项目另有《Re:ゼロから始める異世界生活 Witch's Re:surrection 公式ガイドブック（イラスト集付き）》24页扫描参考件。封面及第2至3页将其明确定位为《Re:ゼロ》10周年纪念新作3D RPG，介绍游戏自身的世界展开、玩家视角与系统内容。</p>
+        <p>逐页核对后，角色介绍位于 PDF 第4至7页；系统与攻略说明位于第8至15页；独立插画画廊位于第16至23页，收录艾米莉娅、雷姆、昴、拉姆、威尔海姆、库珥修、尤里乌斯与加菲尔。角色介绍页与独立插画页均未见莱茵哈鲁特专属角色页或单人画廊插图，因此本册可作为游戏相关角色的视觉索引，但目前不提供莱茵哈鲁特本人专属视觉素材。</p>
+        <p class="dossier-reading">资料状态：已完成本次24页扫描件逐页核对。本册归入“游戏／衍生媒介资料”，不与原作 WEB、文库正文或角色设定集混排；游戏中的玩家身份、任务、战斗类型、成长系统及剧情不能直接反推为原作正史设定。</p>
+        <small>馆藏定位：封面第1页；作品与游戏概述第2至3页；角色介绍第4至7页；系统说明第8至15页；插画画廊第16至23页；封底第24页。图源标注：Eminent（用户提供扫描件）。</small>
+      </div>
+      <div class="x-featured">
+        <div class="x-featured-head"><span>REINHARD-ONLY SOCIAL SOURCE INDEX</span><h3>莱茵哈鲁特相关 X 来源</h3><p>只收录与莱茵哈鲁特本人、他的官方形象、角色剧情、配音、游戏卡面及阿斯特雷亚家族直接相关的内容。账号的其他角色宣传不会进入本档案。</p></div>
+        <div class="x-embed-grid">
+          <div class="x-embed-card"><b>リゼパズ｜官方拼图游戏账号</b><p>《Re:ゼロから始める異世界生活～パズルコレクション～》官方账号。用于查找莱茵哈鲁特相关角色活动、卡面、游戏内视觉素材；只收录明确出现莱茵哈鲁特的原帖。</p><a href="https://x.com/rezero_puzzle" target="_blank" rel="noopener">打开 @rezero_puzzle 原账号</a></div>
+          <div class="x-embed-card"><b>Rezero_info｜非官方情报整理账号</b><p>粉丝运营的周边与最新情报汇总账号，不是版权方或制作委员会官方账号。只把其中可回溯到官方商品页、活动页或原始公告的莱茵哈鲁特相关信息作为检索线索。</p><a href="https://x.com/Rezero_info" target="_blank" rel="noopener">打开 @Rezero_info 原账号</a></div>
+          <div class="x-embed-card"><b>リゼロス｜已结束服务的官方手游账号</b><p>《Re:ゼロから始める異世界生活 Lost in Memories》官方账号。游戏已于2023年5月12日结束服务；适合追溯莱茵哈鲁特的旧活动、剧情、角色卡面与历史视觉素材，不代表游戏仍可游玩。</p><a href="https://x.com/re_zero_rezelos" target="_blank" rel="noopener">打开 @re_zero_rezelos 原账号</a></div>
+        </div>
+      </div><div class="character-reading character-life-dossier">
+        <div class="reading-title"><span>DAILY LIFE / AUTHOR Q&A · 2026-08-21</span><h3>成为菲鲁特的骑士之后｜日常生活中的变化</h3></div>
+        <p>莱茵哈鲁特的公开形象常常与剑圣、近卫骑士和“骑士中的骑士”联系在一起，但作者在45卷发售纪念问答中，也回应了他成为菲鲁特骑士后生活习惯的变化。问答提到，他开始照料特蕾西亚留下的花坛，也学习制作甜点；作者还谈及他在厨房哼歌的日常画面。</p>
+        <p>这些细节的重要性不在于把角色改写成“擅长园艺或料理的人”，而在于它们让身份变化落到可观察的生活行动上：花坛连接着祖母留下的记忆，制作甜点则是他在日常中学习的新事物。与其把这些细节概括成性格标签，不如保留作者给出的具体行为与语境。</p>
+        <p class="dossier-reading">阅读边界：这是作者在公开问答中补充的角色日常信息，不等同于主线正文已经完整描写过这些场景。档案将其标为“作者问答补充”，不与 WEB 正文情节混排。</p>
+        <small>依据：<a href="https://www.re-zero.com/news/2666/" target="_blank" rel="noopener">原作官方站｜2026年8月21日，45卷发售纪念＆《奪還編》开幕前长月达平问答</a>。含最新卷及特典相关剧透。</small>
+      </div>
+    </section>
+
+<section class="section" id="archive">
       <div class="section-head"><span>06 / PERSONAL REFERENCE</span><h2>语录与个人资料库</h2><p>本区分为公开来源索引与访客本地收藏两部分：公开资料只登记能够回溯到官方页面或明确原帖的图像、台词和商品视觉；个人收藏、摘录卡与笔记则只保存在当前设备浏览器，不会上传到网站。商品插画、动画截图、角色立绘和设定稿属于不同素材类型，不能互相替代。</p></div>
       <div class="visual-source-note"><b>官方图像收录说明</b><p>本档案目前展示原作官方角色介绍页公开的莱茵哈鲁特角色立绘。图片仍由官方站点提供，点击图片可打开原图；本站仅作非官方资料索引与出处展示。</p><a href="https://www.re-zero.com/character/" target="_blank" rel="noopener">查看官方角色介绍页 ↗</a></div><div class="quote-panel"><span>OFFICIAL CHARACTER PROFILE</span><blockquote>「――そこまでだ」</blockquote><small>原作官方角色介绍页面收录的标志性台词。</small></div>
       <div class="archive-tools">
@@ -691,7 +681,7 @@
       </form>
     </section>
 
-    <section class="section" id="wiki-dossiers">
+<section class="section" id="wiki-dossiers">
       <div class="section-head"><span>06A / COMMUNITY REFERENCE</span><h2>Wiki 与社区资料入口</h2><p>把社区已经整理出的资料拆成可阅读的专题条目。以下内容注明整理来源，不冒充官方设定；引用保留原文与页面出处。</p></div>
       <div class="wiki-dossier-grid reinhard-wiki-entrypoints">
         <article class="wiki-dossier"><small>COMMUNITY WIKI · CHARACTER PROFILE</small><h3>莱茵哈鲁特·梵·阿斯特雷亚｜人物总档</h3><p>人物基础资料总入口。用于查阅身份、外貌、称号、能力、武器与经历等莱茵哈鲁特本人条目；具体内容以原作及官方资料交叉核验。</p><a href="https://rezero.fandom.com/zh/wiki/角色:莱因哈鲁特·梵·阿斯特雷亚" target="_blank" rel="noopener">打开 Wiki 人物总档 ↗</a></article>
@@ -785,7 +775,7 @@
       <div class="wiki-credit"><b>来源与转载说明</b><p>本区摘录自 Re:从零开始的异世界生活 Wiki 对应页面，属于社区编辑与翻译整理，不是官方发布。Fandom 页面标示社区内容采用 CC BY-SA 许可；本站保留来源链接与许可说明。若继续改写或扩充这些社区内容，将注明改编并按相同许可分享。Wiki 页面中的作者问答译文仍需区分“作者原始回答”与“社区中文翻译”，原始推文能定位时优先回链原推。</p><a href="https://www.fandom.com/licensing" target="_blank" rel="noopener">Fandom 内容许可说明 ↗</a></div>
     </section>
 
-    <section class="section dark-section" id="sources">
+<section class="section dark-section" id="sources">
       <div class="section-head"><span>06B / SOURCE REGISTER</span><h2>来源与考据规则</h2><p>本档案只引用能帮助确认莱茵哈鲁特本人、他的关系、经历、能力与视觉资料的来源。</p></div>
       <div class="source-stack">
         <div class="source-stack-entry"><b>《Re:ゼロから始める異世界生活 キャラ設定資料集》｜扫描件馆藏记录</b><span>封面标注长月达平、大塚真一郎与 MELONBOOKS；PDF 第6页（角色 No.6）为莱茵哈鲁特角色设定页，第7页为罗姆爷与卡德蒙。本站只登记书目与页码，不公开转载扫描页。</span><em>CHARACTER DESIGN REFERENCE · USER-SUPPLIED SCAN</em></div>
