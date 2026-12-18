@@ -215,3 +215,19 @@
 .family-chronology .life-course-footnote{margin-top:18px;padding:15px 18px;border:1px dashed #c9ad7655;color:#c4ccd6;font-size:12px;line-height:1.9}
 .family-chronology .life-course-footnote b{color:#dfc78f}
 @media(max-width:700px){.family-chronology{padding:20px 15px}.family-chronology-grid{grid-template-columns:1fr}}
+
+
+/* Relationship evidence matrix */
+.relation-evidence-panel{margin:30px 0 38px;padding:28px;background:#101a2b;border:1px solid #c9ad7655;border-top:2px solid #b99b61;color:#f5efe3}
+.relation-evidence-panel .reading-title h3{color:#f5efe3}
+.relation-panel-intro{max-width:850px;color:#c4ccd6;font-size:13px;line-height:1.9;margin:12px 0 20px}
+.relation-evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.relation-evidence-card{padding:19px;background:#17243a;border:1px solid #c9ad7633;min-width:0}
+.relation-evidence-card h4{margin:10px 0 8px;color:#f5efe3;font-size:16px;font-weight:500}
+.relation-evidence-card p{margin:0 0 12px;color:#c4ccd6;font-size:13px;line-height:1.9}
+.relation-evidence-card small{font-size:11px;line-height:1.8}
+.relation-evidence-card a{color:#dfc78f;text-decoration:none}
+.relation-evidence-card a:hover{text-decoration:underline}
+.relation-kind{display:inline-block;padding:4px 8px;border:1px solid #c9ad7666;color:#dfc78f;font-size:10px;letter-spacing:.08em}
+.relation-panel-foot{margin:17px 0 0;padding:14px 17px;border:1px dashed #c9ad7655;color:#c4ccd6;font-size:12px;line-height:1.9}
+@media(max-width:700px){.relation-evidence-panel{padding:20px 15px}.relation-evidence-grid{grid-template-columns:1fr}}
