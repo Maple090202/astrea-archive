@@ -1,12 +1,15 @@
 (() => {
   const items = [
-    ["top","档案首页","✦"],["global-search","全站搜索","⌕"],
-    ["profile","角色总览","01"],["abilities","身份与能力","02"],
-    ["relations","人物关系","03"],["relationship-constellation","关系图谱","↗"],
-    ["family","家族背景","04"],["timeline","剧情经历","05"],
-    ["appearances","作品出场","06"],["visual-index","视觉资料","07"],
-    ["archive","资料中心","08"],["quote-vault","莱茵哈鲁特语录","❝"],
-    ["wiki-dossiers","Wiki 与问答","09"],["sources","来源与考据","10"]
+    ["index.html#top","档案首页","✦"],
+    ["catalog.html","内容分类","00"],
+    ["character.html","人物档案","01"],
+    ["relationships.html","人物关系","02"],
+    ["story.html","剧情经历","03"],
+    ["visuals.html","视觉资料","04"],
+    ["library.html","资料考据","05"],
+    ["reader.html","章节考据室","06"],
+    ["original-archive.html","原文阅览","07"],
+    ["index.html#global-search","全站搜索","⌕"]
   ];
 
   function init() {
@@ -18,7 +21,7 @@
       aside.setAttribute("aria-label", "档案快速定位");
       aside.innerHTML = '<div class="sidebar-brand"><span>✦</span><b>ASTREA <i>ARCHIVE</i></b></div><div class="sidebar-caption">QUICK ACCESS / 快速定位</div><nav class="sidebar-links" aria-label="档案分类导航"></nav><div class="sidebar-bottom"><span>THE SWORD SAINT</span><button type="button" id="sidebarTop">回到顶部 ↑</button></div>';
       const nav = aside.querySelector("nav");
-      items.forEach(([id, label, icon]) => {
+      items.forEach(([href, label, icon]) => {
         const a = document.createElement("a");
         a.href = "#" + id;
         a.dataset.target = id;
