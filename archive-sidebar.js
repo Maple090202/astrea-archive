@@ -22,6 +22,55 @@
     if(!toggle){toggle=document.createElement("button");toggle.type="button";toggle.id="sidebarToggle";toggle.className="sidebar-mobile-toggle";toggle.setAttribute("aria-label","打开快速定位侧边栏");toggle.setAttribute("aria-expanded","false");toggle.innerHTML='<span aria-hidden="true">☰</span><b>目录</b>';document.body.append(toggle);}
     let scrim=document.querySelector(".sidebar-scrim");
     if(!scrim){scrim=document.createElement("button");scrim.type="button";scrim.className="sidebar-scrim";scrim.setAttribute("aria-label","关闭导航");document.body.append(scrim);}
+    // Allow the floating directory tab to be dragged anywhere on screen (mouse + touch).
+    if(!toggle.dataset.dragReady){
+      toggle.dataset.dragReady="1";
+      toggle.style.touchAction="none";
+      let dragState=null, dragged=false;
+      const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
+      try{
+        const saved=JSON.parse(localStorage.getItem("astrea-sidebar-position")||"null");
+        if(saved&&Number.isFinite(saved.x)&&Number.isFinite(saved.y)){
+          toggle.style.left=clamp(saved.x,0,Math.max(0,innerWidth-toggle.offsetWidth))+"px";
+          toggle.style.top=clamp(saved.y,0,Math.max(0,innerHeight-toggle.offsetHeight))+"px";
+          toggle.style.right="auto";toggle.style.bottom="auto";
+        }
+      }catch(_){}
+      toggle.addEventListener("pointerdown",e=>{
+        if(e.button!==undefined&&e.button!==0)return;
+        const r=toggle.getBoundingClientRect();
+        dragState={id:e.pointerId,startX:e.clientX,startY:e.clientY,left:r.left,top:r.top};
+        dragged=false;
+        try{toggle.setPointerCapture(e.pointerId)}catch(_){}
+      });
+      toggle.addEventListener("pointermove",e=>{
+        if(!dragState||dragState.id!==e.pointerId)return;
+        const dx=e.clientX-dragState.startX,dy=e.clientY-dragState.startY;
+        if(!dragged&&Math.hypot(dx,dy)<5)return;
+        dragged=true;
+        const x=clamp(dragState.left+dx,0,Math.max(0,innerWidth-toggle.offsetWidth));
+        const y=clamp(dragState.top+dy,0,Math.max(0,innerHeight-toggle.offsetHeight));
+        toggle.style.left=x+"px";toggle.style.top=y+"px";
+        toggle.style.right="auto";toggle.style.bottom="auto";
+      });
+      const finishDrag=e=>{
+        if(!dragState||dragState.id!==e.pointerId)return;
+        if(dragged){
+          const r=toggle.getBoundingClientRect();
+          try{localStorage.setItem("astrea-sidebar-position",JSON.stringify({x:r.left,y:r.top}))}catch(_){}
+          toggle.dataset.justDragged="1";
+          setTimeout(()=>delete toggle.dataset.justDragged,250);
+        }
+        dragState=null;
+      };
+      toggle.addEventListener("pointerup",finishDrag);
+      toggle.addEventListener("pointercancel",finishDrag);
+      toggle.addEventListener("click",e=>{if(toggle.dataset.justDragged==="1"){e.preventDefault();e.stopImmediatePropagation();}},true);
+      addEventListener("resize",()=>{
+        const r=toggle.getBoundingClientRect();
+        if(toggle.style.left){toggle.style.left=clamp(r.left,0,Math.max(0,innerWidth-toggle.offsetWidth))+"px";toggle.style.top=clamp(r.top,0,Math.max(0,innerHeight-toggle.offsetHeight))+"px";}
+      });
+    }
     const close=()=>{aside.classList.remove("is-open");scrim.classList.remove("is-visible");toggle.setAttribute("aria-expanded","false");};
     toggle.onclick=()=>{const open=!aside.classList.contains("is-open");aside.classList.toggle("is-open",open);scrim.classList.toggle("is-visible",open);toggle.setAttribute("aria-expanded",String(open));};
     scrim.onclick=close;
