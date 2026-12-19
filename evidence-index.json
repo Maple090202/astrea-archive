@@ -122,6 +122,36 @@
       "evidenceType": "正文动作与对话",
       "claim": "莱茵哈鲁特因自身判断失误向爱蜜莉雅正式致歉；爱蜜莉雅感谢他的援助，并拒绝将全部责任归给他。",
       "boundary": "此场景支持双方的礼貌互动与责任观，不构成恋爱关系证据。"
+    },
+    {
+      "id": "anime-s3-58-reinhard-arrival",
+      "topic": "TV动画第三季第58话莱茵哈鲁特登场",
+      "medium": "TV动画第三季",
+      "locator": "第58话《いつか好きになる人》",
+      "url": "https://re-zero-anime.jp/tv/story/tv3.html",
+      "evidenceType": "动画官方剧情简介",
+      "claim": "官方简介记载，都市厅会议室中的昴等人迎来莱茵哈鲁特一行，随后共同讨论魔女教提出的四项要求。",
+      "boundary": "官方梗概支持莱茵哈鲁特在会议场景到场及参与该段剧情；不代替逐镜头核验，也不用于推定小说版本的对应章节。"
+    },
+    {
+      "id": "anime-s3-59-reinhard-operation",
+      "topic": "TV动画第三季第59话莱茵哈鲁特行动线",
+      "medium": "TV动画第三季",
+      "locator": "第59话《混戦都市》",
+      "url": "https://re-zero-anime.jp/tv/story/tv3.html",
+      "evidenceType": "动画官方剧情简介",
+      "claim": "官方简介明确记载，昴与莱茵哈鲁特前往雷古勒斯所在之处，目标是夺回爱蜜莉雅；与此同时其他阵营成员分别攻略不同街区。",
+      "boundary": "仅确认官方梗概所述的行动组合与目标，不扩写为完整战斗过程或镜头细节。"
+    },
+    {
+      "id": "anime-s3-60-reinhard-regulus-battle",
+      "topic": "TV动画第三季第60话莱茵哈鲁特与雷古勒斯战斗",
+      "medium": "TV动画第三季",
+      "locator": "第60话《強欲攻略戦》",
+      "url": "https://re-zero-anime.jp/tv/story/tv3.html",
+      "evidenceType": "动画官方剧情简介",
+      "claim": "官方简介明确写出，第三街区莱茵哈鲁特与雷古勒斯之间「最強対無敵」的战斗正式展开。",
+      "boundary": "官方梗概确认战斗线及其概述，不据此推演完整能力机制、战斗胜负细节或小说版本章节对应。"
     }
   ]
 }
