@@ -23,10 +23,8 @@
       const nav = aside.querySelector("nav");
       items.forEach(([href, label, icon]) => {
         const a = document.createElement("a");
-        a.href = "#" + id;
-        a.dataset.target = id;
+        a.href = href;
         a.innerHTML = '<span class="sidebar-icon" aria-hidden="true">' + icon + '</span><span class="sidebar-label">' + label + '</span>';
-        if (id === "relationship-constellation" || id === "quote-vault") a.className = "sidebar-subitem";
         nav.append(a);
       });
       document.body.append(aside);
