@@ -55,6 +55,8 @@
     if (!toggle.dataset.dragReady) {
       toggle.dataset.dragReady = "1";
       toggle.style.touchAction = "none";
+      toggle.title = "按住拖动可移动目录按钮；Alt + 方向键可微调位置";
+      toggle.setAttribute("aria-keyshortcuts", "Alt+ArrowUp Alt+ArrowDown Alt+ArrowLeft Alt+ArrowRight");
       let dragState = null;
       let dragged = false;
       const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
@@ -95,7 +97,6 @@
           top: rect.top
         };
         dragged = false;
-        event.preventDefault();
       });
 
       const movePointer = event => {
