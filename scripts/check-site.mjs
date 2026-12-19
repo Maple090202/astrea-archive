@@ -58,7 +58,7 @@ for (const item of catalog.records) {
   assert.ok(existsSync(page), "档案条目 " + item.id + " 指向的页面不存在：" + page);
   if (anchor) {
     const html = readFileSync(page, "utf8");
-    assert.ok(new RegExp('\\\\bid\\\\s*=\\\\s*["\\\\']' + anchor + '["\\\\']').test(html), "档案条目 " + item.id + " 的锚点不存在：" + item.page);
+    assert.ok(html.includes('id="' + anchor + '"') || html.includes("id='" + anchor + "'"), "档案条目 " + item.id + " 的锚点不存在：" + item.page);
   }
 }
 
