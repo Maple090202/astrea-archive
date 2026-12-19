@@ -49,5 +49,17 @@ for (const item of catalog.categories) {
   assert.ok(existsSync(page), "分类 " + item.id + " 指向的页面不存在：" + page);
 }
 assert.equal(catalog.currentInventory.length, 11, "当前库存登记应与 11 类分类一一对应");
+assert.ok(Array.isArray(catalog.records) && catalog.records.length > 0, "必须登记具体档案条目");
+const recordIds = catalog.records.map((item) => item.id);
+assert.equal(new Set(recordIds).size, recordIds.length, "具体档案条目 ID 不得重复");
+for (const item of catalog.records) {
+  assert.ok(categoryIds.includes(item.category), "档案条目 " + item.id + " 的主分类不存在：" + item.category);
+  const [page, anchor] = item.page.split("#");
+  assert.ok(existsSync(page), "档案条目 " + item.id + " 指向的页面不存在：" + page);
+  if (anchor) {
+    const html = readFileSync(page, "utf8");
+    assert.ok(new RegExp('\\\\bid\\\\s*=\\\\s*["\\\\']' + anchor + '["\\\\']').test(html), "档案条目 " + item.id + " 的锚点不存在：" + item.page);
+  }
+}
 
-console.log("检查通过：关键文件、三页 HTML 锚点、本地资源、JavaScript 语法及分类登记表均正常。");
+console.log("检查通过：关键文件、HTML 锚点、本地资源、JavaScript 语法、分类登记表及具体档案条目均正常。");
