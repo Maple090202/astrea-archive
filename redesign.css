@@ -253,3 +253,45 @@ body{padding-left:var(--archive-sidebar-width)}
 .archive-category-heading h3{margin:8px 0;font:500 21px/1.5 'Noto Serif SC',serif;color:var(--aa-ink)}
 .archive-category-heading p{margin:0;color:var(--aa-muted);font-size:13px}
 .archive-category-grid a:focus-visible{outline:2px solid var(--aa-gold);outline-offset:3px}
+
+
+/* Interactive relationship constellation */
+.relationship-constellation{margin:34px 0;padding:clamp(18px,3vw,34px);background:linear-gradient(145deg,#101d30,#0b1626);border:1px solid var(--aa-line);position:relative;overflow:hidden}
+.relationship-constellation:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 28% 48%,#d8bd800c,transparent 54%)}
+.constellation-toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
+.constellation-filter{border:1px solid #bda36b66;background:#14243a;color:#d9d3c7;padding:9px 15px;font:inherit;font-size:12px;cursor:pointer;transition:background .2s,border-color .2s}
+.constellation-filter:hover,.constellation-filter.is-active{background:#d8bd80;color:#101a2b;border-color:#d8bd80}
+.constellation-layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(240px,.8fr);gap:20px;align-items:stretch}
+.constellation-stage{min-height:440px;position:relative;overflow:hidden;background:radial-gradient(ellipse at center,#1b2b42 0,#0b1626 72%);border:1px solid #bda36b38}
+.constellation-orbit{position:absolute;left:50%;top:50%;border:1px solid #d8bd8020;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}
+.constellation-orbit-outer{width:78%;height:82%}.constellation-orbit-inner{width:48%;height:50%;border-style:dashed}
+.constellation-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.constellation-lines path{fill:none;stroke:#d8bd806b;stroke-width:1.4;stroke-dasharray:4 6}
+.constellation-social-lines path{stroke:#a9c3df80;stroke-dasharray:2 6}
+.constellation-node{position:absolute;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:104px;min-height:62px;padding:8px 10px;background:#15263c;border:1px solid #8e9db066;color:#e9e4da;cursor:pointer;box-shadow:0 8px 22px #0005;transition:transform .2s,border-color .2s,background .2s}
+.constellation-node:hover{transform:translate(-50%,-50%) scale(1.06);border-color:#e4cb8f}
+.constellation-node span{font-size:10px;color:#d8bd80;letter-spacing:.06em}
+.constellation-node b{font-family:"Noto Serif SC",serif;font-size:13px;font-weight:600;white-space:nowrap}
+.constellation-node small{font-size:10px;color:#aab6c6}
+.constellation-node.is-selected{background:#d8bd80;color:#101a2b;border-color:#f4dfad;box-shadow:0 0 0 4px #d8bd8024,0 10px 28px #0007}
+.constellation-node.is-selected span,.constellation-node.is-selected small{color:#26354a}
+.constellation-node[hidden]{display:none}
+.node-reinhard{left:50%;top:50%;transform:translate(-50%,-50%);min-width:132px;min-height:78px;border-radius:50%}
+.node-reinhard:hover{transform:translate(-50%,-50%) scale(1.06)}
+.node-hein{left:25%;top:19%;transform:translate(-50%,-50%)}
+.node-luana{left:75%;top:19%;transform:translate(-50%,-50%)}
+.node-wilhelm{left:25%;top:81%;transform:translate(-50%,-50%)}
+.node-theresia{left:75%;top:81%;transform:translate(-50%,-50%)}
+.node-felt{left:50%;top:9%;transform:translate(-50%,-50%)}
+.node-subaru{left:50%;top:91%;transform:translate(-50%,-50%)}
+.node-hein:hover,.node-luana:hover,.node-wilhelm:hover,.node-theresia:hover,.node-felt:hover,.node-subaru:hover{transform:translate(-50%,-50%) scale(1.06)}
+.constellation-hint{position:absolute;bottom:7px;left:12px;margin:0;color:#8293aa;font-size:10px}
+.constellation-detail{position:relative;z-index:1;padding:24px;background:#17263b;border:1px solid #d8bd8040;display:flex;flex-direction:column;align-items:flex-start;min-height:300px}
+.constellation-detail-kicker{font-size:10px;letter-spacing:.12em;color:#d8bd80}
+.constellation-detail h4{font-family:"Noto Serif SC",serif;font-size:20px;line-height:1.6;margin:16px 0 10px;color:#f0e8d9}
+.constellation-detail p{font-size:13px;line-height:2;color:#c0cad7;margin:0 0 18px}
+.constellation-evidence{font-size:12px;line-height:1.9;color:#aab6c6;border-left:2px solid #d8bd80;padding:8px 0 8px 12px;margin-top:auto}
+.constellation-story-link{display:inline-block;margin-top:20px;color:#e3cc93;font-size:12px;text-decoration:none;border-bottom:1px solid #d8bd8066;padding-bottom:4px}
+.constellation-story-link:hover{color:#fff0c9}
+@media(max-width:760px){.relationship-constellation{padding:17px 13px}.constellation-layout{grid-template-columns:1fr}.constellation-stage{min-height:390px}.constellation-node{min-width:86px;min-height:56px;padding:6px}.constellation-node b{font-size:11px}.constellation-node span,.constellation-node small{font-size:9px}.node-reinhard{min-width:112px;min-height:70px}.constellation-detail{min-height:260px;padding:19px}.constellation-lines{inset:0}}
+@media(max-width:390px){.constellation-stage{min-height:350px}.constellation-node{min-width:76px}.node-reinhard{min-width:100px}.constellation-node b{font-size:10px}}
