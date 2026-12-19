@@ -20,7 +20,8 @@
     const fingerprint=[sid,title,txt].join("\u241f");
     if(seenEntries.has(fingerprint))return;
     seenEntries.add(fingerprint);
-    const targetId=el.id||sid;\n    entries.push({section:sid,category:sectionNames[sid]||sid,title,text:txt,source,sourceLabel,url:(pageFor[sid]||"index.html")+"#"+encodeURIComponent(targetId)});
+    const targetId=el.id||sid;
+    entries.push({section:sid,category:sectionNames[sid]||sid,title,text:txt,source,sourceLabel,url:(pageFor[sid]||"index.html")+"#"+encodeURIComponent(targetId)});
    });
   });
  };
