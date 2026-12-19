@@ -116,3 +116,11 @@ astrea-archive/
 - [路线图](ROADMAP.md)
 - [资料来源登记](SOURCES.md)
 - [待办事项](TODO.md)
+
+## 自动维护与来源巡检
+
+- GitHub Actions 每日自动巡检 `SOURCES.md` 及结构化资料中登记的来源链接。
+- 巡检报告以 Actions Artifact 保存，不会因为第三方网站限流、robots 限制或临时网络错误而擅自删除来源。
+- 可在 GitHub 仓库的 **Actions → ASTREA ARCHIVE source monitor → Run workflow** 手动触发。
+- 巡检仅检查链接可达性，不代表页面内容已核验，也不会自动把 Wiki 或社区推断写成事实。
+- AI 辅助研究与自动生成更新需要单独配置 API 密钥；密钥必须存放在 GitHub Actions Secrets，不得写入公开源码。自动发布范围应限于来源明确、证据充分、结构检查通过的低风险条目；其余内容进入审核队列。
