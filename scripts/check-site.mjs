@@ -32,7 +32,7 @@ const pageIds = new Map();
 for (const page of pages) {
   const html = readFileSync(page, "utf8");
   pageContents.set(page, html);
-  const ids = [...html.matchAll(/\\bid\\s*=\\s*["']([^"']+)["']/g)].map((m) => m[1]);
+  const ids = [...html.matchAll(/\bid\s*=\s*["']([^"']+)["']/g)].map((m) => m[1]);
   const seen = new Set();
   const duplicates = new Set();
   for (const id of ids) {
@@ -45,14 +45,14 @@ for (const page of pages) {
 
 for (const page of pages) {
   const html = pageContents.get(page);
-  const internalLinks = [...html.matchAll(/\\bhref\\s*=\\s*["']([^"']+)["']/g)].map((m) => m[1])
-    .filter((href) => !/^(?:https?:|mailto:|tel:|javascript:|data:|\\/\\/)/i.test(href));
+  const internalLinks = [...html.matchAll(/\bhref\s*=\s*["']([^"']+)["']/g)].map((m) => m[1])
+    .filter((href) => !/^(?:https?:|mailto:|tel:|javascript:|data:|\/\/)/i.test(href));
   for (const href of internalLinks) {
     const [target, anchor] = href.split("#");
     const cleanTarget = (target || page).split("?")[0];
     const targetPath = resolve(dirname(page), cleanTarget);
     assert.ok(existsSync(targetPath), `${page} 内部链接目标不存在：${href}`);
-    if (anchor && /\\.html?$/i.test(cleanTarget)) {
+    if (anchor && /\.html?$/i.test(cleanTarget)) {
       const targetHtml = readFileSync(targetPath, "utf8");
       assert.ok(targetHtml.includes('id="' + anchor + '"') || targetHtml.includes("id='" + anchor + "'"), `${page} 内部链接锚点不存在：${href}`);
     } else if (anchor && !target) {
@@ -61,9 +61,9 @@ for (const page of pages) {
   }
 
   const localAssets = [
-    ...[...html.matchAll(/\\bsrc\\s*=\\s*["']([^"']+)["']/g)].map((m) => m[1]),
-    ...[...html.matchAll(/\\bhref\\s*=\\s*["']([^"']+\\.(?:css|js)(?:\\?[^"']*)?)["']/g)].map((m) => m[1])
-  ].filter((path) => !/^(?:https?:)?\\/\\//i.test(path) && !/^(?:data:|#)/i.test(path));
+    ...[...html.matchAll(/\bsrc\s*=\s*["']([^"']+)["']/g)].map((m) => m[1]),
+    ...[...html.matchAll(/\bhref\s*=\s*["']([^"']+\.(?:css|js)(?:\?[^"']*)?)["']/g)].map((m) => m[1])
+  ].filter((path) => !/^(?:https?:)?\/\//i.test(path) && !/^(?:data:|#)/i.test(path));
   for (const asset of localAssets) {
     const cleanPath = asset.split("?")[0].split("#")[0];
     assert.ok(existsSync(resolve(dirname(page), cleanPath)), `${page} 引用的本地资源不存在：${asset}`);
