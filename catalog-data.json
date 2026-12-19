@@ -491,7 +491,7 @@
         "Guidebook",
         "游戏"
       ],
-      "status": "已核对扫描件"
+      "status": "24页逐页核对；未见莱茵哈鲁特专属页或单人画廊图"
     },
     {
       "id": "personal-library",
@@ -605,6 +605,22 @@
         "海因克尔"
       ],
       "status": "阶段性核对"
+    },
+    {
+      "id": "otsuka-setting-no6",
+      "category": "visuals",
+      "title": "大塚真一郎角色设定集｜莱茵哈鲁特 No.6",
+      "page": "visuals.html#official-art",
+      "group": "media",
+      "keywords": [
+        "大塚真一郎",
+        "角色设定集",
+        "No.6",
+        "莱茵哈鲁特",
+        "骑士服",
+        "表情草图"
+      ],
+      "status": "已核对封面与PDF第6页"
     }
   ]
 }
