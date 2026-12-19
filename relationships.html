@@ -42,6 +42,40 @@
         </div>
         <p class="relation-panel-foot">校勘提醒：亲属称谓、社会身份、共同经历与角色感情是不同维度。后续新增关系条目时，将优先记录具体场景和说话者，再讨论关系变化；社区 Wiki 的关系概括只作为检索线索。</p>
       </div>
+      <section class="relationship-constellation" id="relationship-constellation" aria-labelledby="constellation-title">
+        <div class="reading-title"><span>INTERACTIVE RELATIONSHIP CONSTELLATION</span><h3 id="constellation-title">关系交互图谱｜选择人物，展开关系档案</h3></div>
+        <p class="relation-panel-intro">以莱茵哈鲁特为中心，切换家族与外部关系。连线表示档案已记录的关系类别，不代表亲密程度；选择人物后，可查看关系说明与可回查的剧情入口。</p>
+        <div class="constellation-toolbar" role="group" aria-label="关系类别筛选">
+          <button type="button" class="constellation-filter is-active" data-filter="all" aria-pressed="true">全部关系</button>
+          <button type="button" class="constellation-filter" data-filter="family" aria-pressed="false">家族关系</button>
+          <button type="button" class="constellation-filter" data-filter="social" aria-pressed="false">王选与相识</button>
+        </div>
+        <div class="constellation-layout">
+          <div class="constellation-stage" aria-label="可选择的人物节点">
+            <div class="constellation-orbit constellation-orbit-outer"></div><div class="constellation-orbit constellation-orbit-inner"></div>
+            <svg class="constellation-lines" viewBox="0 0 600 440" role="img" aria-label="莱茵哈鲁特与相关人物之间的关系连线">
+              <g class="constellation-family-lines"><path d="M300 220 L150 85 M300 220 L450 85 M300 220 L150 355 M300 220 L450 355 M150 85 L300 38 M450 85 L300 38"/></g>
+              <g class="constellation-social-lines"><path d="M300 220 L300 38 M300 220 L300 402"/></g>
+            </svg>
+            <button class="constellation-node node-reinhard is-selected" type="button" data-person="reinhard" data-kind="all" aria-pressed="true"><span>剑圣</span><b>莱茵哈鲁特</b><small>中心人物</small></button>
+            <button class="constellation-node node-hein" type="button" data-person="hein" data-kind="family" aria-pressed="false"><span>父亲</span><b>海因克尔</b></button>
+            <button class="constellation-node node-luana" type="button" data-person="luana" data-kind="family" aria-pressed="false"><span>母亲</span><b>卢安娜</b></button>
+            <button class="constellation-node node-wilhelm" type="button" data-person="wilhelm" data-kind="family" aria-pressed="false"><span>祖父</span><b>威尔海姆</b></button>
+            <button class="constellation-node node-theresia" type="button" data-person="theresia" data-kind="family" aria-pressed="false"><span>祖母</span><b>特蕾西亚</b></button>
+            <button class="constellation-node node-felt" type="button" data-person="felt" data-kind="social" aria-pressed="false"><span>骑士侍奉关系</span><b>菲鲁特</b></button>
+            <button class="constellation-node node-subaru" type="button" data-person="subaru" data-kind="social" aria-pressed="false"><span>王都事件相识</span><b>菜月昴</b></button>
+            <p class="constellation-hint">点击节点查看关系。手机端可上下滑动浏览。</p>
+          </div>
+          <aside class="constellation-detail" aria-live="polite" aria-atomic="true">
+            <span class="constellation-detail-kicker" id="constellationKind">CENTRAL RECORD / 核心人物</span>
+            <h4 id="constellationName">莱茵哈鲁特·梵·阿斯特雷亚</h4>
+            <p id="constellationDescription">剑圣、阿斯特雷亚家族成员，也是本档案的中心人物。选择周围人物，查看具体关系及其文本依据。</p>
+            <div class="constellation-evidence" id="constellationEvidence">关系图谱是导航索引，不替代原作正文。每条关系均应回到对应章节核对。</div>
+            <a class="constellation-story-link" id="constellationSource" href="#relations">查看相关档案 ↗</a>
+          </aside>
+        </div>
+        <noscript><p class="relation-panel-foot">交互图谱需要启用 JavaScript。下方家族关系图谱与关系证据矩阵仍可直接阅读。</p></noscript>
+      </section>
       <div class="family-relationship-map" id="family-relationship-map">
         <div class="reading-title"><span>ASTREA / KINSHIP & RELATIONSHIP LAYERS</span><h3>阿斯特雷亚家族关系图谱｜血缘不是关系的全部</h3></div>
         <p class="relation-panel-intro">本图谱把亲属身份与文本呈现的关系状态分开。连线说明“是谁”，下方说明“作品如何写他们之间的联系”；不以家谱推导亲密程度，也不把某位角色的主观解释当成另一人的内心事实。</p>
@@ -322,4 +356,4 @@
       </div>
     </section>
 
-</main><footer><span class="brand"><span class="crest">✦</span> ASTREA ARCHIVE</span><p>AN UNOFFICIAL FAN-MADE RESEARCH PROJECT</p><small>Re:Zero − Starting Life in Another World</small></footer><script src="app.js"></script><script src="motion.js"></script><script src="archive-folds.js"></script><script src="global-search.js"></script><script src="archive-enhancements.js"></script><script src="archive-sidebar.js"></script></body></html>
+</main><footer><span class="brand"><span class="crest">✦</span> ASTREA ARCHIVE</span><p>AN UNOFFICIAL FAN-MADE RESEARCH PROJECT</p><small>Re:Zero − Starting Life in Another World</small></footer><script src="app.js"></script><script src="motion.js"></script><script src="archive-folds.js"></script><script src="global-search.js"></script><script src="archive-enhancements.js"></script><script src="relationship-constellation.js"></script><script src="archive-sidebar.js"></script></body></html>
