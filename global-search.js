@@ -17,10 +17,10 @@
     const title=(heading?.textContent||sectionNames[sid]||"档案条目").trim();
     const [source,sourceLabel]=infer(el,txt);
     // The current page is indexed once directly and again through fetch(); collapse exact duplicates.
-    const fingerprint=[sid,title,txt].join("\\u241f");
+    const fingerprint=[sid,title,txt].join("\u241f");
     if(seenEntries.has(fingerprint))return;
     seenEntries.add(fingerprint);
-    entries.push({section:sid,category:sectionNames[sid]||sid,title,text:txt,source,sourceLabel,url:(pageFor[sid]||"index.html")+"#"+sid});
+    const targetId=el.id||sid;\n    entries.push({section:sid,category:sectionNames[sid]||sid,title,text:txt,source,sourceLabel,url:(pageFor[sid]||"index.html")+"#"+encodeURIComponent(targetId)});
    });
   });
  };
