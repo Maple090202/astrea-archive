@@ -354,3 +354,10 @@ body{padding-left:var(--archive-sidebar-width)}
  .archive-category-card,.catalog-card{padding:18px}
  .notice{margin:16px 14px;padding:11px 13px;font-size:11px}
 }
+
+
+/* Relationship evidence: keep media/version context visible beside each selected edge. */
+.constellation-version{margin:14px 0 8px;color:var(--muted,#aebbd0);font-size:.78rem;line-height:1.6;letter-spacing:.04em}
+.constellation-source-list{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:10px}
+.constellation-source-list a{display:inline-flex;align-items:center;color:var(--accent,#d6bc81);font-size:.82rem;text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent,#d6bc81) 45%,transparent);padding:3px 0}
+.constellation-source-list a:hover,.constellation-source-list a:focus-visible{color:var(--ink,#f2eadb);border-bottom-color:currentColor}
