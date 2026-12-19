@@ -70,6 +70,16 @@ for (const page of pages) {
   }
 }
 
+for (const page of pages) {
+  assert.ok(pageContents.get(page).includes('src="archive-sidebar.js"'), page + ' 缺少统一侧边目录脚本');
+}
+const sidebarScript = readFileSync('archive-sidebar.js', 'utf8');
+for (const href of ['index.html#top','catalog.html','character.html','relationships.html','story.html','visuals.html','library.html','reader.html','original-archive.html','index.html#global-search']) {
+  assert.ok(sidebarScript.includes(JSON.stringify(href)), '侧边目录缺少入口：' + href);
+}
+assert.ok(sidebarScript.includes('setPointerCapture'), '侧边目录拖动需要指针捕获');
+assert.ok(sidebarScript.includes('astrea-sidebar-position'), '侧边目录需要保存自定义位置');
+
 assert.ok(pageContents.get("index.html").includes('href="reader.html"'), "档案首页没有章节考据室入口");
 assert.ok(pageContents.get("index.html").includes('href="catalog.html"'), "档案首页没有内容分类入口");
 
