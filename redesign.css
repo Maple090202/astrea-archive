@@ -203,7 +203,7 @@ body{padding-left:var(--archive-sidebar-width)}
  .topbar{left:0}
  .archive-sidebar{width:min(286px,84vw);z-index:1004;transform:translateX(-105%);transition:transform .25s ease;box-shadow:18px 0 45px rgba(0,0,0,.4)}
  .archive-sidebar.is-open{transform:translateX(0)}
- .sidebar-mobile-toggle,#sidebarToggle{display:flex;align-items:center;justify-content:center;gap:7px;position:fixed;left:10px;top:44vh;bottom:auto;z-index:1006;width:auto;min-width:74px;height:48px;padding:0 14px;border:2px solid #e5c98d;border-radius:999px;background:#101e31;color:#fff0c7;font:600 14px/1 sans-serif;box-shadow:0 4px 22px #000e;opacity:1;visibility:visible;pointer-events:auto}
+ .sidebar-mobile-toggle,#sidebarToggle{display:flex;align-items:center;justify-content:center;gap:7px;position:fixed;left:10px;top:44vh;bottom:auto;z-index:1006;width:auto;min-width:74px;height:48px;padding:0 14px;border:2px solid #e5c98d;border-radius:999px;background:#101e31;color:#fff0c7;font:600 14px/1 sans-serif;box-shadow:0 4px 22px #000e;opacity:1;visibility:visible;pointer-events:auto;right:auto;touch-action:none!important;user-select:none;-webkit-user-select:none;cursor:grab;will-change:left,top}.sidebar-mobile-toggle:active,#sidebarToggle:active{cursor:grabbing}
  .sidebar-mobile-toggle b,#sidebarToggle b{display:inline;font-size:13px;font-weight:600}
  .sidebar-scrim.is-visible{display:block;position:fixed;z-index:1003;inset:0;width:100%;height:100%;border:0;background:rgba(0,0,0,.52)}
 }
