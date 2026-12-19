@@ -205,3 +205,13 @@ body{padding-left:var(--archive-sidebar-width)}
  .sidebar-scrim.is-visible{display:block;position:fixed;z-index:999;inset:0;width:100%;height:100%;border:0;background:rgba(0,0,0,.52)}
 }
 @media(min-width:901px) and (max-width:1120px){:root{--archive-sidebar-width:194px}.archive-sidebar{padding-inline:10px}.sidebar-links a{gap:8px;padding-inline:7px}}
+
+/* Sidebar visibility fix: desktop rail + unmistakable mobile directory tab */
+.archive-sidebar{visibility:visible!important;opacity:1!important;pointer-events:auto!important}
+@media(min-width:901px){body{padding-left:var(--archive-sidebar-width)!important}.topbar{left:var(--archive-sidebar-width)!important}.archive-sidebar{display:flex!important}}
+@media(max-width:900px){
+ .sidebar-mobile-toggle{display:flex!important;align-items:center;justify-content:center;gap:7px;position:fixed!important;z-index:1102!important;left:12px!important;top:45%!important;bottom:auto!important;width:auto!important;min-width:48px;height:48px;padding:0 13px!important;border:1px solid #d8bd80!important;border-radius:999px!important;background:#101e31!important;color:#f1dba9!important;box-shadow:0 5px 24px #000b!important;font-size:14px!important}
+ .sidebar-mobile-toggle b{font-size:12px!important;font-weight:600!important;display:inline!important}
+ .archive-sidebar{z-index:1104!important}
+ .sidebar-scrim.is-visible{z-index:1103!important}
+}
