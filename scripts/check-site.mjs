@@ -1,20 +1,38 @@
 import { readFileSync, existsSync } from "node:fs";
 import { spawnSync } from "node:child_process";
+import { dirname, resolve } from "node:path";
 import assert from "node:assert/strict";
 
-const requiredFiles = ["index.html", "styles.css", "app.js", "reader.html", "reader.css", "reader.js", "catalog.html", "catalog.js", "catalog-data.json"];
+const pages = [
+  "index.html", "character.html", "relationships.html", "story.html",
+  "visuals.html", "library.html", "reader.html", "original-archive.html",
+  "catalog.html", "reader/index.html"
+];
+const requiredFiles = [
+  ...pages, "styles.css", "redesign.css", "app.js", "reader.css",
+  "reader.js", "catalog.js", "catalog-data.json", "scripts/check-site.mjs"
+];
 for (const file of requiredFiles) {
   assert.ok(existsSync(file), `缺少必要文件：${file}`);
 }
 
-for (const script of ["app.js", "reader.js", "catalog.js"]) {
+for (const script of [
+  "app.js", "reader.js", "catalog.js", "archive-sidebar.js",
+  "archive-enhancements.js", "archive-folds.js", "global-search.js",
+  "chronology-filters.js", "relationship-constellation.js", "motion.js",
+  "public-excerpts.js"
+]) {
+  if (!existsSync(script)) continue;
   const result = spawnSync(process.execPath, ["--check", script], { encoding: "utf8" });
   assert.equal(result.status, 0, `${script} 语法检查失败：${result.stderr || result.stdout}`);
 }
 
-for (const page of ["index.html", "reader.html", "catalog.html"]) {
+const pageContents = new Map();
+const pageIds = new Map();
+for (const page of pages) {
   const html = readFileSync(page, "utf8");
-  const ids = [...html.matchAll(/\bid\s*=\s*["']([^"']+)["']/g)].map((m) => m[1]);
+  pageContents.set(page, html);
+  const ids = [...html.matchAll(/\\bid\\s*=\\s*["']([^"']+)["']/g)].map((m) => m[1]);
   const seen = new Set();
   const duplicates = new Set();
   for (const id of ids) {
@@ -22,23 +40,38 @@ for (const page of ["index.html", "reader.html", "catalog.html"]) {
     seen.add(id);
   }
   assert.equal(duplicates.size, 0, `${page} 存在重复 id：${[...duplicates].join(", ")}`);
+  pageIds.set(page, seen);
+}
 
-  const anchors = [...html.matchAll(/\bhref\s*=\s*["']#([^"']+)["']/g)].map((m) => m[1]);
-  const missingAnchors = [...new Set(anchors.filter((id) => !seen.has(id)))];
-  assert.equal(missingAnchors.length, 0, `${page} 页面锚点目标不存在：${missingAnchors.join(", ")}`);
+for (const page of pages) {
+  const html = pageContents.get(page);
+  const internalLinks = [...html.matchAll(/\\bhref\\s*=\\s*["']([^"']+)["']/g)].map((m) => m[1])
+    .filter((href) => !/^(?:https?:|mailto:|tel:|javascript:|data:|\\/\\/)/i.test(href));
+  for (const href of internalLinks) {
+    const [target, anchor] = href.split("#");
+    const cleanTarget = (target || page).split("?")[0];
+    const targetPath = resolve(dirname(page), cleanTarget);
+    assert.ok(existsSync(targetPath), `${page} 内部链接目标不存在：${href}`);
+    if (anchor && /\\.html?$/i.test(cleanTarget)) {
+      const targetHtml = readFileSync(targetPath, "utf8");
+      assert.ok(targetHtml.includes('id="' + anchor + '"') || targetHtml.includes("id='" + anchor + "'"), `${page} 内部链接锚点不存在：${href}`);
+    } else if (anchor && !target) {
+      assert.ok(pageIds.get(page).has(anchor), `${page} 页面锚点目标不存在：${href}`);
+    }
+  }
 
   const localAssets = [
-    ...[...html.matchAll(/\bsrc\s*=\s*["']([^"']+)["']/g)].map((m) => m[1]),
-    ...[...html.matchAll(/\bhref\s*=\s*["']([^"']+\.(?:css|js)(?:\?[^"']*)?)["']/g)].map((m) => m[1])
-  ].filter((path) => !/^(?:https?:)?\/\//i.test(path) && !/^(?:data:|#)/i.test(path));
+    ...[...html.matchAll(/\\bsrc\\s*=\\s*["']([^"']+)["']/g)].map((m) => m[1]),
+    ...[...html.matchAll(/\\bhref\\s*=\\s*["']([^"']+\\.(?:css|js)(?:\\?[^"']*)?)["']/g)].map((m) => m[1])
+  ].filter((path) => !/^(?:https?:)?\\/\\//i.test(path) && !/^(?:data:|#)/i.test(path));
   for (const asset of localAssets) {
     const cleanPath = asset.split("?")[0].split("#")[0];
-    assert.ok(existsSync(cleanPath), `${page} 引用的本地资源不存在：${asset}`);
+    assert.ok(existsSync(resolve(dirname(page), cleanPath)), `${page} 引用的本地资源不存在：${asset}`);
   }
 }
 
-assert.ok(readFileSync("index.html", "utf8").includes('href="reader.html"'), "档案首页没有剧情索引入口");
-assert.ok(readFileSync("index.html", "utf8").includes('href="catalog.html"'), "档案首页没有内容分类入口");
+assert.ok(pageContents.get("index.html").includes('href="reader.html"'), "档案首页没有章节考据室入口");
+assert.ok(pageContents.get("index.html").includes('href="catalog.html"'), "档案首页没有内容分类入口");
 
 const catalog = JSON.parse(readFileSync("catalog-data.json", "utf8"));
 assert.equal(catalog.categories.length, 11, "内容分类应为 11 类");
@@ -62,4 +95,4 @@ for (const item of catalog.records) {
   }
 }
 
-console.log("检查通过：关键文件、HTML 锚点、本地资源、JavaScript 语法、分类登记表及具体档案条目均正常。");
+console.log("检查通过：全站十个 HTML 页面、内部链接与锚点、本地资源、JavaScript 语法、分类登记表及具体档案条目均正常。");
