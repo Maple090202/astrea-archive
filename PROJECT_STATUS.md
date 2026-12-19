@@ -15,7 +15,7 @@
 - 剧情阅读器：`reader.html`、`reader.js`、`reader.css`、`reader/index.html`
 - 剧情摘录数据：`reinhard-excerpts.json`
 - 引文及档案辅助：`public-excerpts.js`、`archive-tools.js`、`original-archive.html`
-- 工具页：`tools/wiki-reader.html`
+- 分类索引：`catalog.html`、`catalog-data.json`、`catalog.js`
 - 质量检查：`.github/workflows/quality-check.yml`、`scripts/check-site.mjs`
 
 仓库使用原生 HTML、CSS、JavaScript，无框架构建步骤。README 说明 GitHub Pages 从 `main` 根目录发布。
@@ -101,3 +101,13 @@
 - 用户 TXT 为私人研究材料；文件包含章节下载失败占位内容，且文件书籍信息章节数与当前解析出的章节段落统计口径不一致。不得将其标记为完整无缺的原作文本。
 - 大塚真一郎角色设定集当前登记到已核对的封面与莱茵哈鲁特 No.6 设定页（PDF第6页）；《Witch's Re:surrection》公式 Guidebook 归入游戏衍生媒介。尚未逐页核验的内容继续标记为待整理。
 - 本轮更新后 GitHub Actions 与 Pages 状态待对应新提交运行完成后复核。
+
+
+
+## 2026-12-20 全站整理
+
+- 已将分类页的版本规则、证据等级、参考文件说明和新增资料流程收束到资料考据页，分类页只保留入口。
+- 人物页删除重复的能力概述卡片，保留具体加护、龙剑、剑圣继承与作者问答证据。
+- 资料页删除重复社区索引与重复来源链接；剧情页缩短重复的篇章说明并回链至详细档案。
+- 删除未被引用的通用 Wiki Reader 页面；独立的原文阅览、章节考据和本地 TXT 阅读功能继续保留。
+- 最近提交：`2cc3595a7107bea86281454d13326849f52c9d1a`。质量检查与 Pages 部署待对应提交完成后确认。
