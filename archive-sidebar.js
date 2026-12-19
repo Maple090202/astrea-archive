@@ -1,211 +1,41 @@
 (() => {
-  const items = [
-    ["index.html#top","档案首页","✦"],
-    ["catalog.html","内容分类","00"],
-    ["character.html","人物档案","01"],
-    ["relationships.html","人物关系","02"],
-    ["story.html","剧情经历","03"],
-    ["visuals.html","视觉资料","04"],
-    ["library.html","资料考据","05"],
-    ["reader.html","章节考据室","06"],
-    ["original-archive.html","原文阅览","07"],
-    ["index.html#global-search","全站搜索","⌕"]
-  ];
-
-  function init() {
-    let aside = document.getElementById("archive-sidebar");
-    if (!aside) {
-      aside = document.createElement("aside");
-      aside.id = "archive-sidebar";
-      aside.className = "archive-sidebar";
-      aside.setAttribute("aria-label", "档案快速定位");
-      aside.innerHTML = '<div class="sidebar-brand"><span>✦</span><b>ASTREA <i>ARCHIVE</i></b></div><div class="sidebar-caption">QUICK ACCESS / 快速定位</div><nav class="sidebar-links" aria-label="档案分类导航"></nav><div class="sidebar-bottom"><span>THE SWORD SAINT</span><button type="button" id="sidebarTop">回到顶部 ↑</button></div>';
-      const nav = aside.querySelector("nav");
-      items.forEach(([href, label, icon]) => {
-        const a = document.createElement("a");
-        a.href = href;
-        a.innerHTML = '<span class="sidebar-icon" aria-hidden="true">' + icon + '</span><span class="sidebar-label">' + label + '</span>';
-        nav.append(a);
-      });
-      document.body.append(aside);
-    }
-
-    const toggle = document.getElementById("sidebarToggle") || (() => {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.id = "sidebarToggle";
-      button.className = "sidebar-mobile-toggle";
-      button.setAttribute("aria-label", "打开快速定位侧边栏");
-      button.setAttribute("aria-expanded", "false");
-      button.innerHTML = '<span aria-hidden="true">☰</span><b>目录</b>';
-      document.body.append(button);
-      return button;
-    })();
-
-    let scrim = document.querySelector(".sidebar-scrim");
-    if (!scrim) {
-      scrim = document.createElement("button");
-      scrim.type = "button";
-      scrim.className = "sidebar-scrim";
-      scrim.setAttribute("aria-label", "关闭导航");
-      scrim.hidden = true;
-      document.body.append(scrim);
-    }
-
-    // Drag the floating directory tab on touch screens and desktop pointer devices.
-    if (!toggle.dataset.dragReady) {
-      toggle.dataset.dragReady = "1";
-      toggle.style.touchAction = "none";
-      toggle.title = "按住拖动可移动目录按钮；Alt + 方向键可微调位置";
-      toggle.setAttribute("aria-keyshortcuts", "Alt+ArrowUp Alt+ArrowDown Alt+ArrowLeft Alt+ArrowRight");
-      let dragState = null;
-      let dragged = false;
-      const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
-      const bounds = () => ({
-        maxX: Math.max(0, window.innerWidth - toggle.offsetWidth),
-        maxY: Math.max(0, window.innerHeight - toggle.offsetHeight)
-      });
-      const applyPosition = (x, y) => {
-        const limit = bounds();
-        toggle.style.left = clamp(x, 0, limit.maxX) + "px";
-        toggle.style.top = clamp(y, 0, limit.maxY) + "px";
-        toggle.style.right = "auto";
-        toggle.style.bottom = "auto";
-      };
-      const savePosition = () => {
-        const rect = toggle.getBoundingClientRect();
-        try {
-          localStorage.setItem("astrea-sidebar-position", JSON.stringify({
-            x: Math.round(rect.left), y: Math.round(rect.top)
-          }));
-        } catch (_) {}
-      };
-      try {
-        const saved = JSON.parse(localStorage.getItem("astrea-sidebar-position") || "null");
-        if (saved && Number.isFinite(saved.x) && Number.isFinite(saved.y)) {
-          requestAnimationFrame(() => applyPosition(saved.x, saved.y));
-        }
-      } catch (_) {}
-
-      toggle.addEventListener("pointerdown", event => {
-        if (event.button !== undefined && event.button !== 0) return;
-        const rect = toggle.getBoundingClientRect();
-        dragState = {
-          pointerId: event.pointerId,
-          startX: event.clientX,
-          startY: event.clientY,
-          left: rect.left,
-          top: rect.top
-        };
-        dragged = false;
-      });
-
-      const movePointer = event => {
-        if (!dragState || dragState.pointerId !== event.pointerId) return;
-        const dx = event.clientX - dragState.startX;
-        const dy = event.clientY - dragState.startY;
-        if (!dragged && Math.hypot(dx, dy) < 4) return;
-        dragged = true;
-        event.preventDefault();
-        applyPosition(dragState.left + dx, dragState.top + dy);
-      };
-      const finishPointer = event => {
-        if (!dragState || dragState.pointerId !== event.pointerId) return;
-        if (dragged) {
-          savePosition();
-          toggle.dataset.justDragged = "1";
-          window.setTimeout(() => delete toggle.dataset.justDragged, 350);
-        }
-        dragState = null;
-      };
-      window.addEventListener("pointermove", movePointer, { passive: false });
-      window.addEventListener("pointerup", finishPointer);
-      window.addEventListener("pointercancel", finishPointer);
-
-      toggle.addEventListener("click", event => {
-        if (toggle.dataset.justDragged === "1") {
-          event.preventDefault();
-          event.stopImmediatePropagation();
-        }
-      }, true);
-
-      window.addEventListener("resize", () => {
-        const rect = toggle.getBoundingClientRect();
-        applyPosition(rect.left, rect.top);
-        if (toggle.style.left) savePosition();
-      });
-      toggle.addEventListener("keydown", event => {
-        if (!event.altKey || !["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(event.key)) return;
-        event.preventDefault();
-        const rect = toggle.getBoundingClientRect();
-        const step = event.shiftKey ? 24 : 8;
-        const dx = event.key === "ArrowLeft" ? -step : event.key === "ArrowRight" ? step : 0;
-        const dy = event.key === "ArrowUp" ? -step : event.key === "ArrowDown" ? step : 0;
-        applyPosition(rect.left + dx, rect.top + dy);
-        savePosition();
-      });
-    }
-
-    const close = () => {
-      aside.classList.remove("is-open");
-      scrim.classList.remove("is-visible");
-      scrim.hidden = true;
-      toggle.setAttribute("aria-expanded", "false");
-      toggle.setAttribute("aria-label", "打开快速定位侧边栏");
-    };
-    toggle.onclick = () => {
-      const open = !aside.classList.contains("is-open");
-      aside.classList.toggle("is-open", open);
-      scrim.hidden = !open;
-      scrim.classList.toggle("is-visible", open);
-      toggle.setAttribute("aria-expanded", String(open));
-      toggle.setAttribute("aria-label", open ? "关闭快速定位侧边栏" : "打开快速定位侧边栏");
-    };
-    scrim.onclick = close;
-
-    const nav = aside.querySelector("nav");
-    if (nav) nav.addEventListener("click", e => {
-      if (e.target.closest("a")) close();
-    });
-
-    const topButton = aside.querySelector("#sidebarTop");
-    if (topButton) topButton.addEventListener("click", () => {
-      window.scrollTo({ top: 0, behavior: "smooth" });
-      close();
-    });
-
-    document.addEventListener("keydown", e => {
-      if (e.key === "Escape") close();
-    });
-
-    // Existing page-level sidebars use page links; generated sidebars use section anchors.
-    const pageName = location.pathname.split("/").pop() || "index.html";
-    aside.querySelectorAll("nav a").forEach(a => {
-      const href = (a.getAttribute("href") || "").split("#")[0];
-      if (href && href === pageName) a.setAttribute("aria-current", "page");
-      else if (a.getAttribute("aria-current") === "page") a.removeAttribute("aria-current");
-    });
-
-    const sectionLinks = [...aside.querySelectorAll("nav a[data-target]")];
-    if ("IntersectionObserver" in window && sectionLinks.length) {
-      const observer = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          if (!entry.isIntersecting) return;
-          sectionLinks.forEach(a => {
-            const active = a.dataset.target === entry.target.id;
-            a.classList.toggle("is-active", active);
-            if (active) a.setAttribute("aria-current", "location");
-            else if (a.getAttribute("aria-current") === "location") a.removeAttribute("aria-current");
-          });
-        });
-      }, { rootMargin: "-18% 0px -68% 0px" });
-      sectionLinks.forEach(a => {
-        const target = document.getElementById(a.dataset.target);
-        if (target) observer.observe(target);
-      });
-    }
-  }
-
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
-  else init();
+"use strict";
+const items=[["index.html#top","档案首页","✦"],["catalog.html","内容分类","00"],["character.html","人物档案","01"],["relationships.html","人物关系","02"],["story.html","剧情经历","03"],["visuals.html","视觉资料","04"],["library.html","资料考据","05"],["reader.html","章节考据室","06"],["original-archive.html","原文阅览","07"],["index.html#global-search","全站搜索","⌕"]];
+const KEY="astrea-sidebar-position";
+function getSidebar(){
+ let a=document.getElementById("archive-sidebar");
+ if(!a){a=document.createElement("aside");a.id="archive-sidebar";a.className="archive-sidebar";a.setAttribute("aria-label","档案分区导航");
+ a.innerHTML='<div class="sidebar-brand"><span>✦</span><b>ASTREA <i>ARCHIVE</i></b></div><div class="sidebar-caption">ARCHIVE SECTIONS / 档案分区</div><nav class="sidebar-links" aria-label="档案分类导航"></nav><div class="sidebar-bottom"><span>THE SWORD SAINT</span><button type="button" id="sidebarTop">回到顶部 ↑</button></div>';
+ const nav=a.querySelector("nav");items.forEach(([href,label,icon])=>{const link=document.createElement("a");link.href=href;link.innerHTML='<span class="sidebar-icon" aria-hidden="true">'+icon+'</span><span class="sidebar-label">'+label+'</span>';nav.append(link);});document.body.append(a);}
+ return a;
+}
+function getToggle(){
+ let b=document.getElementById("sidebarToggle");
+ if(!b){b=document.createElement("button");b.type="button";b.id="sidebarToggle";b.className="sidebar-mobile-toggle";b.setAttribute("aria-label","打开档案分区导航");b.setAttribute("aria-expanded","false");b.innerHTML='<span aria-hidden="true">☰</span><b>目录</b>';document.body.append(b);}
+ return b;
+}
+function getScrim(){let b=document.querySelector(".sidebar-scrim");if(!b){b=document.createElement("button");b.type="button";b.className="sidebar-scrim";b.setAttribute("aria-label","关闭导航");b.hidden=true;document.body.append(b);}return b;}
+function enableDrag(b){
+ if(b.dataset.dragReady==="1")return;b.dataset.dragReady="1";b.style.touchAction="none";b.style.userSelect="none";b.style.webkitUserSelect="none";b.setAttribute("aria-keyshortcuts","Alt+ArrowUp Alt+ArrowDown Alt+ArrowLeft Alt+ArrowRight");b.title="按住目录按钮拖动可移动位置；Alt + 方向键可微调";
+ const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
+ const place=(x,y)=>{b.style.position="fixed";b.style.left=clamp(x,0,Math.max(0,innerWidth-b.offsetWidth))+"px";b.style.top=clamp(y,0,Math.max(0,innerHeight-b.offsetHeight))+"px";b.style.right="auto";b.style.bottom="auto";};
+ const save=()=>{const r=b.getBoundingClientRect();try{localStorage.setItem(KEY,JSON.stringify({x:Math.round(r.left),y:Math.round(r.top)}));}catch(_){}};
+ try{const p=JSON.parse(localStorage.getItem(KEY)||"null");if(p&&Number.isFinite(p.x)&&Number.isFinite(p.y))requestAnimationFrame(()=>place(p.x,p.y));}catch(_){}
+ let state=null,moved=false,suppress=false;
+ b.addEventListener("pointerdown",e=>{if(e.pointerType==="mouse"&&e.button!==0)return;const r=b.getBoundingClientRect();state={id:e.pointerId,x:e.clientX,y:e.clientY,left:r.left,top:r.top};moved=false;try{b.setPointerCapture(e.pointerId);}catch(_){}});
+ b.addEventListener("pointermove",e=>{if(!state||e.pointerId!==state.id)return;const dx=e.clientX-state.x,dy=e.clientY-state.y;if(!moved&&Math.hypot(dx,dy)<5)return;moved=true;e.preventDefault();place(state.left+dx,state.top+dy);},{passive:false});
+ const finish=e=>{if(!state||(e.pointerId!==undefined&&e.pointerId!==state.id))return;if(moved){save();suppress=true;b.dataset.justDragged="1";requestAnimationFrame(()=>{suppress=false;delete b.dataset.justDragged;});}state=null;};
+ b.addEventListener("pointerup",finish);b.addEventListener("pointercancel",finish);b.addEventListener("lostpointercapture",finish);
+ b.addEventListener("click",e=>{if(!suppress&&b.dataset.justDragged!=="1")return;e.preventDefault();e.stopImmediatePropagation();},true);
+ window.addEventListener("resize",()=>{const r=b.getBoundingClientRect();if(b.style.left||b.style.top){place(r.left,r.top);save();}});
+ b.addEventListener("keydown",e=>{if(!e.altKey||!["ArrowUp","ArrowDown","ArrowLeft","ArrowRight"].includes(e.key))return;e.preventDefault();const r=b.getBoundingClientRect(),step=e.shiftKey?24:8;place(r.left+(e.key==="ArrowLeft"?-step:e.key==="ArrowRight"?step:0),r.top+(e.key==="ArrowUp"?-step:e.key==="ArrowDown"?step:0));save();});
+}
+function init(){
+ const a=getSidebar(),b=getToggle(),scrim=getScrim();enableDrag(b);
+ const close=()=>{a.classList.remove("is-open");scrim.classList.remove("is-visible");scrim.hidden=true;b.setAttribute("aria-expanded","false");b.setAttribute("aria-label","打开档案分区导航");};
+ b.addEventListener("click",()=>{const open=!a.classList.contains("is-open");a.classList.toggle("is-open",open);scrim.hidden=!open;scrim.classList.toggle("is-visible",open);b.setAttribute("aria-expanded",String(open));b.setAttribute("aria-label",open?"关闭档案分区导航":"打开档案分区导航");});
+ scrim.addEventListener("click",close);a.querySelector("nav")?.addEventListener("click",e=>{if(e.target.closest("a"))close();});a.querySelector("#sidebarTop")?.addEventListener("click",()=>{scrollTo({top:0,behavior:"smooth"});close();});document.addEventListener("keydown",e=>{if(e.key==="Escape")close();});
+ const page=location.pathname.split("/").pop()||"index.html";a.querySelectorAll("nav a").forEach(link=>{const target=(link.getAttribute("href")||"").split("#")[0];if(target===page)link.setAttribute("aria-current","page");else link.removeAttribute("aria-current");});
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
 })();
