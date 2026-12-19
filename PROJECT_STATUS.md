@@ -130,3 +130,12 @@
 - 为人物正文观察新增 character-study 锚点，并同步修正 catalog-data.json 的直达链接。
 - 分类登记表目前为20条记录；本轮读取核对未发现重复ID，分类页静态条目数量与数据记录数量一致。
 - 本轮变更后的质量检查与 Pages 部署状态须以最新提交触发的 Actions 为准，不能沿用上一轮结果。
+
+
+## 2026-12-20 侧边目录拖动修复（待最终 CI/部署确认）
+
+- 已定位并修复拖动失效根因：移动端 CSS 对 `left/top` 使用 `!important`，使 JavaScript 更新的位置被覆盖。
+- `redesign.css` 中重复的侧边目录覆盖规则已合并为单一规则组；拖动按钮的坐标不再被强制定位覆盖。
+- `archive-sidebar.js` 使用窗口级 Pointer Events 处理拖动，保存位置、限制可视区域，并提供 Alt + 方向键辅助定位。
+- 已将共享目录导航脚本接入 `reader.html` 与 `original-archive.html`；本机 TXT 阅读器 `reader/index.html` 保持独立阅读界面。
+- 本轮最终提交对应质量检查、Pages 部署仍须以最新 Actions 结果为准；真实手机端拖动验收尚待用户设备确认。
