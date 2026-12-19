@@ -2,17 +2,17 @@ import { readFileSync, existsSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import assert from "node:assert/strict";
 
-const requiredFiles = ["index.html", "styles.css", "app.js", "reader.html", "reader.css", "reader.js"];
+const requiredFiles = ["index.html", "styles.css", "app.js", "reader.html", "reader.css", "reader.js", "catalog.html", "catalog.js", "catalog-data.json"];
 for (const file of requiredFiles) {
   assert.ok(existsSync(file), `缺少必要文件：${file}`);
 }
 
-for (const script of ["app.js", "reader.js"]) {
+for (const script of ["app.js", "reader.js", "catalog.js"]) {
   const result = spawnSync(process.execPath, ["--check", script], { encoding: "utf8" });
   assert.equal(result.status, 0, `${script} 语法检查失败：${result.stderr || result.stdout}`);
 }
 
-for (const page of ["index.html", "reader.html"]) {
+for (const page of ["index.html", "reader.html", "catalog.html"]) {
   const html = readFileSync(page, "utf8");
   const ids = [...html.matchAll(/\bid\s*=\s*["']([^"']+)["']/g)].map((m) => m[1]);
   const seen = new Set();
@@ -38,4 +38,16 @@ for (const page of ["index.html", "reader.html"]) {
 }
 
 assert.ok(readFileSync("index.html", "utf8").includes('href="reader.html"'), "档案首页没有剧情索引入口");
-console.log("检查通过：关键文件、两页 HTML 锚点、本地资源及 JavaScript 语法均正常。");
+assert.ok(readFileSync("index.html", "utf8").includes('href="catalog.html"'), "档案首页没有内容分类入口");
+
+const catalog = JSON.parse(readFileSync("catalog-data.json", "utf8"));
+assert.equal(catalog.categories.length, 11, "内容分类应为 11 类");
+const categoryIds = catalog.categories.map((item) => item.id);
+assert.equal(new Set(categoryIds).size, categoryIds.length, "内容分类 ID 不得重复");
+for (const item of catalog.categories) {
+  const page = item.page.split("#")[0];
+  assert.ok(existsSync(page), "分类 " + item.id + " 指向的页面不存在：" + page);
+}
+assert.equal(catalog.currentInventory.length, 11, "当前库存登记应与 11 类分类一一对应");
+
+console.log("检查通过：关键文件、三页 HTML 锚点、本地资源、JavaScript 语法及分类登记表均正常。");
