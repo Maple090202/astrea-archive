@@ -361,3 +361,17 @@ body{padding-left:var(--archive-sidebar-width)}
 .constellation-source-list{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:10px}
 .constellation-source-list a{display:inline-flex;align-items:center;color:var(--accent,#d6bc81);font-size:.82rem;text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent,#d6bc81) 45%,transparent);padding:3px 0}
 .constellation-source-list a:hover,.constellation-source-list a:focus-visible{color:var(--ink,#f2eadb);border-bottom-color:currentColor}
+
+
+/* Relationship index: portrait and identity form one unified person card. */
+.relation-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}
+.relation-list article{display:block;min-width:0;padding:0;border:1px solid rgba(216,189,128,.18);border-radius:14px;background:linear-gradient(145deg,rgba(23,38,59,.82),rgba(12,22,36,.92));overflow:hidden}
+.relation-person{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:stretch;gap:16px;min-height:126px}
+.relation-portrait{display:block;width:104px;height:100%;min-height:126px;max-height:150px;object-fit:cover;object-position:center top;background:#fff;border:0;border-right:1px solid rgba(216,189,128,.2)}
+.relation-person-info{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-width:0;padding:14px 16px 14px 0}
+.relation-person-info .relation-symbol{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:auto;height:auto;min-height:22px;margin:0 0 7px;padding:2px 9px;border:1px solid rgba(216,189,128,.5);border-radius:999px;font-size:10px;line-height:1.4;letter-spacing:.04em}
+.relation-person-info h3{margin:0 0 7px;font-size:15px;line-height:1.55;overflow-wrap:anywhere}
+.relation-person-info .relation-story-link{font-size:11px;margin-bottom:5px}
+.relation-person-info small{font-size:10px;line-height:1.65;color:var(--aa-muted,#aab6c6)}
+@media(max-width:760px){.relation-list{grid-template-columns:1fr;gap:10px}.relation-person{grid-template-columns:88px minmax(0,1fr);min-height:112px}.relation-portrait{width:88px;min-height:112px;max-height:132px}.relation-person-info{padding:11px 13px 11px 0}}
+@media(max-width:380px){.relation-person{grid-template-columns:76px minmax(0,1fr);gap:12px}.relation-portrait{width:76px}.relation-person-info h3{font-size:14px}}
