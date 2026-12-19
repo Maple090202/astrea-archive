@@ -51,64 +51,96 @@
       document.body.append(scrim);
     }
 
-    // Keep the optional floating directory tab usable with both mouse and touch.
+    // Drag the floating directory tab on touch screens and desktop pointer devices.
     if (!toggle.dataset.dragReady) {
       toggle.dataset.dragReady = "1";
       toggle.style.touchAction = "none";
       let dragState = null;
       let dragged = false;
-      const clamp = (v, min, max) => Math.max(min, Math.min(max, v));
+      const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
+      const bounds = () => ({
+        maxX: Math.max(0, window.innerWidth - toggle.offsetWidth),
+        maxY: Math.max(0, window.innerHeight - toggle.offsetHeight)
+      });
+      const applyPosition = (x, y) => {
+        const limit = bounds();
+        toggle.style.left = clamp(x, 0, limit.maxX) + "px";
+        toggle.style.top = clamp(y, 0, limit.maxY) + "px";
+        toggle.style.right = "auto";
+        toggle.style.bottom = "auto";
+      };
+      const savePosition = () => {
+        const rect = toggle.getBoundingClientRect();
+        try {
+          localStorage.setItem("astrea-sidebar-position", JSON.stringify({
+            x: Math.round(rect.left), y: Math.round(rect.top)
+          }));
+        } catch (_) {}
+      };
       try {
         const saved = JSON.parse(localStorage.getItem("astrea-sidebar-position") || "null");
         if (saved && Number.isFinite(saved.x) && Number.isFinite(saved.y)) {
-          toggle.style.left = clamp(saved.x, 0, Math.max(0, innerWidth - toggle.offsetWidth)) + "px";
-          toggle.style.top = clamp(saved.y, 0, Math.max(0, innerHeight - toggle.offsetHeight)) + "px";
-          toggle.style.right = "auto";
-          toggle.style.bottom = "auto";
+          requestAnimationFrame(() => applyPosition(saved.x, saved.y));
         }
       } catch (_) {}
 
-      toggle.addEventListener("pointerdown", e => {
-        if (e.button !== undefined && e.button !== 0) return;
-        const r = toggle.getBoundingClientRect();
-        dragState = { id: e.pointerId, startX: e.clientX, startY: e.clientY, left: r.left, top: r.top };
+      toggle.addEventListener("pointerdown", event => {
+        if (event.button !== undefined && event.button !== 0) return;
+        const rect = toggle.getBoundingClientRect();
+        dragState = {
+          pointerId: event.pointerId,
+          startX: event.clientX,
+          startY: event.clientY,
+          left: rect.left,
+          top: rect.top
+        };
         dragged = false;
-        try { toggle.setPointerCapture(e.pointerId); } catch (_) {}
+        event.preventDefault();
       });
-      toggle.addEventListener("pointermove", e => {
-        if (!dragState || dragState.id !== e.pointerId) return;
-        const dx = e.clientX - dragState.startX;
-        const dy = e.clientY - dragState.startY;
-        if (!dragged && Math.hypot(dx, dy) < 5) return;
+
+      const movePointer = event => {
+        if (!dragState || dragState.pointerId !== event.pointerId) return;
+        const dx = event.clientX - dragState.startX;
+        const dy = event.clientY - dragState.startY;
+        if (!dragged && Math.hypot(dx, dy) < 4) return;
         dragged = true;
-        toggle.style.left = clamp(dragState.left + dx, 0, Math.max(0, innerWidth - toggle.offsetWidth)) + "px";
-        toggle.style.top = clamp(dragState.top + dy, 0, Math.max(0, innerHeight - toggle.offsetHeight)) + "px";
-        toggle.style.right = "auto";
-        toggle.style.bottom = "auto";
-      });
-      const finishDrag = e => {
-        if (!dragState || dragState.id !== e.pointerId) return;
+        event.preventDefault();
+        applyPosition(dragState.left + dx, dragState.top + dy);
+      };
+      const finishPointer = event => {
+        if (!dragState || dragState.pointerId !== event.pointerId) return;
         if (dragged) {
-          const r = toggle.getBoundingClientRect();
-          try { localStorage.setItem("astrea-sidebar-position", JSON.stringify({ x: r.left, y: r.top })); } catch (_) {}
+          savePosition();
           toggle.dataset.justDragged = "1";
-          setTimeout(() => delete toggle.dataset.justDragged, 250);
+          window.setTimeout(() => delete toggle.dataset.justDragged, 350);
         }
         dragState = null;
       };
-      toggle.addEventListener("pointerup", finishDrag);
-      toggle.addEventListener("pointercancel", finishDrag);
-      toggle.addEventListener("click", e => {
+      window.addEventListener("pointermove", movePointer, { passive: false });
+      window.addEventListener("pointerup", finishPointer);
+      window.addEventListener("pointercancel", finishPointer);
+
+      toggle.addEventListener("click", event => {
         if (toggle.dataset.justDragged === "1") {
-          e.preventDefault();
-          e.stopImmediatePropagation();
+          event.preventDefault();
+          event.stopImmediatePropagation();
         }
       }, true);
-      addEventListener("resize", () => {
-        if (!toggle.style.left) return;
-        const r = toggle.getBoundingClientRect();
-        toggle.style.left = clamp(r.left, 0, Math.max(0, innerWidth - toggle.offsetWidth)) + "px";
-        toggle.style.top = clamp(r.top, 0, Math.max(0, innerHeight - toggle.offsetHeight)) + "px";
+
+      window.addEventListener("resize", () => {
+        const rect = toggle.getBoundingClientRect();
+        applyPosition(rect.left, rect.top);
+        if (toggle.style.left) savePosition();
+      });
+      toggle.addEventListener("keydown", event => {
+        if (!event.altKey || !["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(event.key)) return;
+        event.preventDefault();
+        const rect = toggle.getBoundingClientRect();
+        const step = event.shiftKey ? 24 : 8;
+        const dx = event.key === "ArrowLeft" ? -step : event.key === "ArrowRight" ? step : 0;
+        const dy = event.key === "ArrowUp" ? -step : event.key === "ArrowDown" ? step : 0;
+        applyPosition(rect.left + dx, rect.top + dy);
+        savePosition();
       });
     }
 
