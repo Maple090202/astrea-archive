@@ -215,3 +215,12 @@ body{padding-left:var(--archive-sidebar-width)}
  .archive-sidebar{z-index:1104!important}
  .sidebar-scrim.is-visible{z-index:1103!important}
 }
+
+/* Guaranteed mobile directory control: markup is present in index.html */
+#sidebarToggle{display:none}
+@media(max-width:900px){
+  #sidebarToggle{display:flex!important;position:fixed!important;left:10px!important;top:44vh!important;bottom:auto!important;z-index:2147483000!important;align-items:center!important;justify-content:center!important;gap:7px!important;width:auto!important;min-width:74px!important;height:48px!important;padding:0 14px!important;border:2px solid #e5c98d!important;border-radius:999px!important;background:#101e31!important;color:#fff0c7!important;font:600 14px/1 sans-serif!important;box-shadow:0 4px 22px #000e!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important}
+  #sidebarToggle b{display:inline!important;font-size:13px!important}
+  #archive-sidebar{position:fixed!important;left:0!important;top:0!important;bottom:0!important;z-index:2147482999!important;width:min(286px,84vw)!important;display:flex!important;transform:translateX(-110%)!important}
+  #archive-sidebar.is-open{transform:translateX(0)!important}
+}
