@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-20",
+  "policy": "记录图片直链与发布者页面分别保存；官方页面、动画场景、出版物页码和社区转载不可混标。未核验的社区转载不作为官方视觉证据。",
+  "types": [
+    {
+      "id": "official-character-art",
+      "label": "原作官网立绘"
+    },
+    {
+      "id": "anime-character-art",
+      "label": "动画角色素材"
+    },
+    {
+      "id": "anime-scene",
+      "label": "动画场景截图"
+    },
+    {
+      "id": "publication-page",
+      "label": "出版物设定页"
+    },
+    {
+      "id": "game-art",
+      "label": "游戏素材"
+    },
+    {
+      "id": "community-repost",
+      "label": "社区转载"
+    }
+  ],
+  "records": [
+    {
+      "id": "subaru-official",
+      "name": "菜月昴",
+      "type": "official-character-art",
+      "label": "原作官网角色立绘",
+      "publisher": "Re:ゼロ原作官方站",
+      "assetUrl": "https://www.re-zero.com/wp-content/uploads/2013/11/c011.jpg",
+      "sourceUrl": "https://www.re-zero.com/character/",
+      "status": "official-page-and-asset-linked",
+      "media": "原作官网人物介绍页",
+      "note": "官网人物介绍页所用立绘直链；本次已核验角色页入口与原图地址。"
+    },
+    {
+      "id": "felt-official",
+      "name": "菲鲁特",
+      "type": "official-character-art",
+      "label": "原作官网角色立绘",
+      "publisher": "Re:ゼロ原作官方站",
+      "assetUrl": "https://www.re-zero.com/wp-content/uploads/2013/11/c031.jpg",
+      "sourceUrl": "https://www.re-zero.com/character/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%88/",
+      "status": "official-page-and-asset-linked",
+      "media": "原作官网人物介绍页",
+      "note": "官方角色页「フェルト」；原图地址与页面入口分开登记。"
+    },
+    {
+      "id": "reinhard-official",
+      "name": "莱茵哈鲁特",
+      "type": "official-character-art",
+      "label": "原作官网角色立绘",
+      "publisher": "Re:ゼロ原作官方站",
+      "assetUrl": "https://www.re-zero.com/wp-content/uploads/2013/11/c041.jpg",
+      "sourceUrl": "https://www.re-zero.com/character/%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%8F%E3%83%AB%E3%83%88/",
+      "status": "official-page-and-asset-linked",
+      "media": "原作官网人物介绍页",
+      "note": "官方角色页「ラインハルト」；页面日期为2013-11-27。"
+    },
+    {
+      "id": "wilhelm-official",
+      "name": "威尔海姆·梵·阿斯特雷亚",
+      "type": "official-character-art",
+      "label": "原作官网角色立绘",
+      "publisher": "Re:ゼロ原作官方站",
+      "assetUrl": "https://www.re-zero.com/wp-content/uploads/2014/07/f61eac7e6bfa9f1bf611f0c3637e87c41.png",
+      "sourceUrl": "https://www.re-zero.com/character/%E3%83%B4%E3%82%A3%E3%83%AB%E3%83%98%E3%83%AB%E3%83%A0/",
+      "status": "official-page-and-asset-linked",
+      "media": "原作官网人物介绍页",
+      "note": "官方角色页「ヴィルヘルム」；该页对人物身份的描述不应被立绘本身替代。"
+    },
+    {
+      "id": "heinkel-anime",
+      "name": "海因克尔·梵·阿斯特雷亚",
+      "type": "anime-character-art",
+      "label": "TV动画官方角色素材",
+      "publisher": "Re:ゼロ TV动画官方站",
+      "assetUrl": "https://re-zero-anime.jp/tv/assets/character/n/39.webp",
+      "sourceUrl": "https://re-zero-anime.jp/tv/character/",
+      "status": "official-character-page",
+      "media": "TV动画官网角色页",
+      "note": "动画官网角色页列出ハインケル・アストレア，并说明其为莱茵哈鲁特之父。"
+    },
+    {
+      "id": "theresia-anime-scene",
+      "name": "特蕾西亚·梵·阿斯特雷亚",
+      "type": "anime-scene",
+      "label": "TV动画官方场景截图",
+      "publisher": "Re:ゼロ TV动画官方站",
+      "assetUrl": "https://re-zero-anime.jp/tv/assets/episode/64/1.webp",
+      "sourceUrl": "https://re-zero-anime.jp/tv/story/tv3.html",
+      "status": "official-episode-scene",
+      "media": "TV动画第64话「テレシア・ヴァン・アストレア」",
+      "note": "第64话官方剧情页；这是动画场景截图，不是独立角色立绘。"
+    },
+    {
+      "id": "luana-community-repost",
+      "name": "卢安娜·阿斯特雷亚",
+      "type": "community-repost",
+      "label": "社区转载动画画面",
+      "publisher": "X 社区账号 Re:Zero News by Ice（原帖待复核）",
+      "assetUrl": "https://pbs.twimg.com/media/GoFbKVVa8AAAVFc.png",
+      "sourceUrl": "https://x.com/LoremIpsumVerb/status/1909908845390098641",
+      "status": "source-post-unverified",
+      "media": "社交平台转载图片",
+      "note": "原帖正文未能独立核验；保留为检索线索，不作为官方图像证据。"
+    }
+  ]
+}
