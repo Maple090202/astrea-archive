@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.0.0",
+  "updated": "2026-12-20",
+  "policy": "每条记录只陈述来源直接支持的事实；角色推断、叙述确认、作者问答与档案解释分开标记。WEB版、文库版、动画和衍生作品不自动互相替代。",
+  "records": [
+    {
+      "id": "blessing-transfer-arc5-45",
+      "topic": "剑圣加护继承",
+      "medium": "WEB",
+      "locator": "第五章第45节《逃れ得ぬ呪縛》",
+      "url": "https://ncode.syosetu.com/n2267be/361/",
+      "evidenceType": "正文对话与叙述",
+      "claim": "威尔海姆说明剑圣加护沿阿斯特雷亚血脉传承；莱茵哈鲁特是在白鲸讨伐战进行期间继承特蕾西亚的加护，特蕾西亚失去加护后仍负责殿后。",
+      "boundary": "威尔海姆将妻子之死归咎于自己的回忆与自责，不能直接改写成全知叙述者的单一因果判决。"
+    },
+    {
+      "id": "hein-no-van-arc5-16",
+      "topic": "海因克尔的称号",
+      "medium": "WEB",
+      "locator": "第五章第16节《招かれざる客人》",
+      "url": "https://ncode.syosetu.com/n2267be/332/",
+      "evidenceType": "角色明确自述",
+      "claim": "海因克尔明确表示自己没有获得「ヴァン」这一荣誉称号，要求昴称他为海因克尔·阿斯特雷亚。",
+      "boundary": "家族姓氏与「ヴァン」功绩称号不可混为一谈。"
+    },
+    {
+      "id": "van-title-author-q44",
+      "topic": "「ヴァン」称号与剑圣",
+      "medium": "官方作者问答",
+      "locator": "2026年5月2日作者问答 Q44",
+      "url": "https://www.re-zero.com/news/2632/",
+      "evidenceType": "作者本人公开回答",
+      "claim": "获得剑圣加护的历代剑圣基本都会带有「ヴァン」；威尔海姆则是与剑圣加护无关、凭自身功绩获得该称号的罕见例子。",
+      "boundary": "作者回答使用「基本上」而非无例外的绝对规则；不可把「ヴァン」视作剑圣加护的机械证明。"
+    },
+    {
+      "id": "father-defeat-author-q21",
+      "topic": "莱茵哈鲁特幼年力量",
+      "medium": "官方作者问答",
+      "locator": "2026年5月2日作者问答 Q21",
+      "url": "https://www.re-zero.com/news/2632/",
+      "evidenceType": "作者本人公开回答",
+      "claim": "作者确认莱茵哈鲁特五岁时已经打败过父亲海因克尔。",
+      "boundary": "此问答只确认幼年胜过父亲这一事件，不足以推出他当时已经掌握所有力量或完整加护机制。"
+    },
+    {
+      "id": "luanna-cause-arc9-36",
+      "topic": "卢安娜沉睡原因线索",
+      "medium": "WEB",
+      "locator": "第九章第36节《命題》",
+      "url": "https://ncode.syosetu.com/n2267be/732/",
+      "evidenceType": "角色推断与反应",
+      "claim": "菲鲁特依据卢安娜仍被亲友记得、并非暴食受害者等线索，推断莱茵哈鲁特与母亲沉睡有关；莱茵哈鲁特的反应促使她确信。",
+      "boundary": "本节主要呈现菲鲁特推理过程，不单独解释具体机制。"
+    },
+    {
+      "id": "luanna-cause-arc9-44",
+      "topic": "卢安娜沉睡原因确认",
+      "medium": "WEB",
+      "locator": "第九章第44节《水面下の密約》",
+      "url": "https://ncode.syosetu.com/n2267be/740/",
+      "evidenceType": "叙述层面确认",
+      "claim": "叙述明确指出，海因克尔最爱的女性卢安娜的沉睡原因与其儿子莱茵哈鲁特有关。",
+      "boundary": "确认关联归属，不等于该节已经解释莱茵哈鲁特具体做了什么。"
+    },
+    {
+      "id": "luanna-timeline-arc10-46",
+      "topic": "卢安娜沉睡时间与龙之血",
+      "medium": "WEB",
+      "locator": "第十章第46节《アストレア家の悲劇》",
+      "url": "https://ncode.syosetu.com/n2267be/806/",
+      "evidenceType": "海因克尔回忆与叙述",
+      "claim": "十五年前王城事件时，卢安娜已经沉睡三年；海因克尔为唤醒她而盗取龙之血，原本打算让她服用，却失手使龙之血进入自己体内。",
+      "boundary": "盗取龙之血是卢安娜沉睡后的救治尝试，不是她最初陷入沉睡的原因。此节仍未完整解释莱茵哈鲁特造成母亲沉睡的具体机制。"
+    },
+    {
+      "id": "reinhard-age-five-arc10-46",
+      "topic": "五岁继承剑圣加护",
+      "medium": "WEB",
+      "locator": "第十章第46节《アストレア家の悲劇》",
+      "url": "https://ncode.syosetu.com/n2267be/806/",
+      "evidenceType": "叙述确认",
+      "claim": "第十章第46节再次明确莱茵哈鲁特五岁时继承剑圣加护。",
+      "boundary": "年龄与继承事实不应和作者问答 Q21 的「五岁打败父亲」混作同一事件。"
+    }
+  ]
+}
