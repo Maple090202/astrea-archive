@@ -32,15 +32,10 @@
 </section>
 <section class="text-index-section" id="text-index">
 <div class="archive-section-head"><div><span class="eyebrow">REINHARD TEXT INDEX / WEB</span><h2 id="indexTitle">莱茵哈鲁特相关原文索引</h2><p id="indexDescription">已建立明确章节定位的 WEB 版原文入口。点击条目可查看档案梗概、关联章节，并打开作者公开原文。</p></div><span class="archive-count-label" id="indexCount">07 RECORDS</span></div>
-<div class="archive-tools-row">
-  <button type="button" id="showBookmarks">☆ 我的收藏 <span id="bookmarkCount">0</span></button>
-  <button type="button" id="showTimeline">⌁ 时间脉络</button>
-  <button type="button" id="openExcerpt">＋ 制作摘录卡</button>
-  <span class="archive-tools-hint">收藏与摘录仅保存在当前浏览器</span>
+<div class="archive-tools-row archive-tools-link">
+  <span class="archive-tools-hint">收藏、时间线与摘录卡统一在考据工作台管理，避免重复保存。</span>
+  <a href="reader.html#chapterContent">打开章节考据工作台 ↗</a>
 </div>
-<div id="archiveBookmarks" class="archive-utility-panel" hidden><div class="archive-utility-head"><b>MY BOOKMARKS / 我的收藏</b><button type="button" id="closeBookmarks">收起</button></div><div class="row"><button type="button" id="exportBookmarks">导出 JSON</button><label class="archive-import-label">导入 JSON<input id="importBookmarks" type="file" accept=".json,application/json"></label></div><div id="bookmarkItems"></div></div>
-<div id="archiveTimeline" class="archive-utility-panel" hidden><div class="archive-utility-head"><b>STORY TIMELINE / 剧情时间脉络</b><button type="button" id="closeTimeline">收起</button></div><div id="timelineItems"></div></div>
-<div id="excerptComposer" class="archive-utility-panel" hidden><div class="archive-utility-head"><b>QUOTE STUDIO / 台词摘录卡</b><button type="button" id="closeExcerpt">收起</button></div><p class="archive-utility-note">可以先在原文页选中一段文字，再点“取用选中文本”；也可以手动编辑摘录。请保留作品来源信息。</p><textarea id="excerptText" rows="4" placeholder="在这里粘贴或编辑摘录……"></textarea><div class="excerpt-options"><label>卡片比例<select id="excerptRatio"><option value="1 / 1">正方形 1:1</option><option value="4 / 5">竖版 4:5</option><option value="16 / 9">横版 16:9</option></select></label><label>主题<select id="excerptTheme"><option value="midnight">星夜蓝金</option><option value="paper">档案纸色</option><option value="wine">深红典藏</option></select></label></div><div class="row"><button type="button" id="useSelection">取用选中文本</button><button type="button" id="renderExcerpt" class="primary">生成卡片预览</button><button type="button" id="downloadExcerpt">保存 PNG</button></div><div id="excerptPreview" class="excerpt-preview" aria-live="polite"></div></div>
 <div class="archive-searchbar"><label><span>⌕</span><input id="archiveSearch" type="search" placeholder="搜索章节、人物、事件、关键词……"></label><select id="archiveSort" aria-label="排序"><option value="asc">按原作顺序</option><option value="desc">由近及远</option></select></div>
 <div class="archive-reader-layout">
 <aside class="archive-chapter-list"><div class="list-caption">CHAPTER LOCATOR <span id="visibleCount">07</span></div><div id="archiveChapterList"></div></aside>
@@ -53,4 +48,4 @@
 <div class="local-reading-mark"><span>LOCAL</span><b>READING<br>DESK</b><small>YOUR DEVICE · YOUR PROGRESS</small></div>
 </section>
 <footer class="archive-footer"><a href="index.html">返回 ASTREA ARCHIVE 首页</a><span>ASTREA ARCHIVE · ORIGINAL TEXT READING ROOM</span></footer>
-</main><script src="archive.js"></script><script src="archive-tools.js"></script><script src="motion.js"></script></body></html>
+</main><script src="archive.js"></script><script src="motion.js"></script></body></html>
