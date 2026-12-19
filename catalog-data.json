@@ -317,5 +317,292 @@
     "gameCanonAutoMerge": false,
     "externalSiteAutoHighlight": false,
     "note": "外部原文网站受跨域限制，本站不能承诺替外站自动高亮。可控的本地页面可实现证据卡、定位和返回档案。"
-  }
+  },
+  "records": [
+    {
+      "id": "character-profile",
+      "category": "character",
+      "title": "人物基本资料",
+      "page": "character.html#profile",
+      "group": "person",
+      "keywords": [
+        "姓名",
+        "身份",
+        "年龄",
+        "生日",
+        "外貌",
+        "官方立绘"
+      ],
+      "status": "已建档"
+    },
+    {
+      "id": "character-study",
+      "category": "character",
+      "title": "人物侧写与正文行为观察",
+      "page": "character.html#profile",
+      "group": "person",
+      "keywords": [
+        "气质",
+        "骑士理想",
+        "责任感",
+        "行为",
+        "对话"
+      ],
+      "status": "已建档"
+    },
+    {
+      "id": "ability-dossier",
+      "category": "abilities",
+      "title": "身份、加护与战斗档案",
+      "page": "character.html#abilities",
+      "group": "person",
+      "keywords": [
+        "剑圣",
+        "加护",
+        "龙剑雷德",
+        "矢避け",
+        "战斗"
+      ],
+      "status": "持续校勘"
+    },
+    {
+      "id": "relationship-dossiers",
+      "category": "relationships",
+      "title": "人物关系档案",
+      "page": "relationships.html#relations",
+      "group": "person",
+      "keywords": [
+        "菲鲁特",
+        "菜月昴",
+        "尤里乌斯",
+        "父子",
+        "朋友"
+      ],
+      "status": "已建档"
+    },
+    {
+      "id": "relationship-constellation",
+      "category": "relationships",
+      "title": "交互关系图谱",
+      "page": "relationships.html#relationship-constellation",
+      "group": "person",
+      "keywords": [
+        "人物节点",
+        "关系筛选",
+        "家族",
+        "王选"
+      ],
+      "status": "交互已建立"
+    },
+    {
+      "id": "family-map",
+      "category": "family",
+      "title": "阿斯特雷亚家族关系图谱",
+      "page": "relationships.html#family-relationship-map",
+      "group": "person",
+      "keywords": [
+        "海因克尔",
+        "卢安娜",
+        "威尔海姆",
+        "特蕾西亚"
+      ],
+      "status": "已建档"
+    },
+    {
+      "id": "family-impact",
+      "category": "family",
+      "title": "家族事件对莱茵哈鲁特的影响",
+      "page": "relationships.html#reinhard-family-impact",
+      "group": "person",
+      "keywords": [
+        "家族悲剧",
+        "剑圣继承",
+        "家庭创伤"
+      ],
+      "status": "持续校勘"
+    },
+    {
+      "id": "life-course",
+      "category": "story",
+      "title": "个人经历索引",
+      "page": "relationships.html#life-course",
+      "group": "story",
+      "keywords": [
+        "幼年",
+        "继承",
+        "家族",
+        "菲鲁特骑士"
+      ],
+      "status": "阶段性索引"
+    },
+    {
+      "id": "story-timeline",
+      "category": "story",
+      "title": "剧情时间线",
+      "page": "story.html#timeline",
+      "group": "story",
+      "keywords": [
+        "王都篇",
+        "王选",
+        "白鲸",
+        "水门都市",
+        "第九章",
+        "第十章"
+      ],
+      "status": "六个节点"
+    },
+    {
+      "id": "appearance-index",
+      "category": "media-index",
+      "title": "作品出场索引",
+      "page": "story.html#appearances",
+      "group": "media",
+      "keywords": [
+        "WEB",
+        "文库",
+        "动画",
+        "外传",
+        "短篇",
+        "游戏"
+      ],
+      "status": "部分建立"
+    },
+    {
+      "id": "visual-index",
+      "category": "visuals",
+      "title": "视觉资料总览",
+      "page": "visuals.html#visual-index",
+      "group": "media",
+      "keywords": [
+        "官方立绘",
+        "动画截图",
+        "设定集",
+        "转载"
+      ],
+      "status": "已建档"
+    },
+    {
+      "id": "official-art",
+      "category": "visuals",
+      "title": "官方角色立绘",
+      "page": "visuals.html#official-art",
+      "group": "media",
+      "keywords": [
+        "官方角色页",
+        "立绘",
+        "原图"
+      ],
+      "status": "来源已登记"
+    },
+    {
+      "id": "game-visuals",
+      "category": "visuals",
+      "title": "游戏视觉资料与媒介边界",
+      "page": "visuals.html#game-visuals",
+      "group": "media",
+      "keywords": [
+        "Witch's Re:surrection",
+        "Guidebook",
+        "游戏"
+      ],
+      "status": "已核对扫描件"
+    },
+    {
+      "id": "personal-library",
+      "category": "text-study",
+      "title": "语录与个人资料库",
+      "page": "library.html#archive",
+      "group": "story",
+      "keywords": [
+        "摘录",
+        "收藏",
+        "台词",
+        "本地记录"
+      ],
+      "status": "功能已建立"
+    },
+    {
+      "id": "community-sources",
+      "category": "sources",
+      "title": "Wiki 与社区资料索引",
+      "page": "library.html#wiki-dossiers",
+      "group": "source",
+      "keywords": [
+        "Wiki",
+        "社区翻译",
+        "人物志",
+        "作者问答"
+      ],
+      "status": "二手来源"
+    },
+    {
+      "id": "official-profiles",
+      "category": "official",
+      "title": "官方人物资料与作者问答",
+      "page": "library.html#official-profiles",
+      "group": "source",
+      "keywords": [
+        "原作官网",
+        "动画官网",
+        "作者问答"
+      ],
+      "status": "来源已登记"
+    },
+    {
+      "id": "source-method",
+      "category": "sources",
+      "title": "来源与考据规范",
+      "page": "library.html#source-method",
+      "group": "source",
+      "keywords": [
+        "证据等级",
+        "版本",
+        "原始出处",
+        "核验"
+      ],
+      "status": "规则已建立"
+    },
+    {
+      "id": "excerpt-workbench",
+      "category": "reading-room",
+      "title": "章节摘录与考据工作台",
+      "page": "reader.html",
+      "group": "story",
+      "keywords": [
+        "摘录卡",
+        "书签",
+        "章节搜索",
+        "回指"
+      ],
+      "status": "工具已建立"
+    },
+    {
+      "id": "original-text-index",
+      "category": "reading-room",
+      "title": "原作原文索引",
+      "page": "original-archive.html#text-index",
+      "group": "story",
+      "keywords": [
+        "版本",
+        "章节",
+        "原文定位",
+        "关联线索"
+      ],
+      "status": "工具已建立"
+    },
+    {
+      "id": "local-txt-reader",
+      "category": "reading-room",
+      "title": "本机 TXT 阅读器",
+      "page": "reader/index.html",
+      "group": "story",
+      "keywords": [
+        "本地导入",
+        "阅读进度",
+        "书签",
+        "文本搜索"
+      ],
+      "status": "本地工具"
+    }
+  ]
 }
