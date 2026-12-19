@@ -116,7 +116,7 @@ for (const item of visualData.records) {
 
 
 const evidenceIndex = JSON.parse(readFileSync("evidence-index.json", "utf8"));
-assert.ok(evidenceIndex.records.length >= 8, "原作证据索引至少应有八条记录");
+assert.ok(evidenceIndex.records.length >= 15, "原作与动画证据索引至少应有十五条记录");
 const evidenceIds = evidenceIndex.records.map(item => item.id);
 assert.equal(new Set(evidenceIds).size, evidenceIds.length, "原作证据 ID 不得重复");
 for (const item of evidenceIndex.records) {
