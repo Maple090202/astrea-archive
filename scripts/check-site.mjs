@@ -10,7 +10,7 @@ const pages = [
 ];
 const requiredFiles = [
   ...pages, "styles.css", "redesign.css", "app.js", "reader.css",
-  "reader.js", "catalog.js", "catalog-data.json", "appearance-filters.js", "visual-filters.js", "visual-data.json", "evidence-index.json", "scripts/check-site.mjs"
+  "reader.js", "catalog.js", "catalog-data.json", "archive-filters.js", "visual-data.json", "evidence-index.json", "scripts/check-site.mjs"
 ];
 for (const file of requiredFiles) {
   assert.ok(existsSync(file), `缺少必要文件：${file}`);
@@ -19,7 +19,7 @@ for (const file of requiredFiles) {
 for (const script of [
   "app.js", "reader.js", "catalog.js", "archive-sidebar.js",
   "archive-enhancements.js", "archive-folds.js", "global-search.js",
-  "chronology-filters.js", "relationship-constellation.js", "appearance-filters.js", "visual-filters.js", "motion.js",
+  "archive-filters.js", "relationship-constellation.js", "motion.js",
   "public-excerpts.js"
 ]) {
   if (!existsSync(script)) continue;
@@ -94,7 +94,7 @@ assert.equal(appearanceKinds.length, 14, "作品出场索引应有十四条已�
 for (const kind of appearanceKinds) {
   assert.ok(["anime", "web-direct", "family", "mention"].includes(kind), "作品出场索引存在未知分类：" + kind);
 }
-assert.ok(storyHtml.includes('src="appearance-filters.js"'), "剧情页没有加载出场索引筛选脚本");
+assert.ok(storyHtml.includes('src="archive-filters.js"'), "剧情页没有加载共享筛选脚本");
 
 const visualsHtml = pageContents.get("visuals.html");
 const visualCards = [...visualsHtml.matchAll(/<figure class="visual-card[^"]*" data-visual-kind="([^"]+)">/g)];
@@ -103,7 +103,7 @@ for (const match of visualCards) {
   assert.ok(["official-character-art", "anime-character-art", "anime-scene", "community-repost"].includes(match[1]), "视觉资料存在未知素材分类：" + match[1]);
 }
 assert.equal((visualsHtml.match(/class="visual-source-link"/g) || []).length, 7, "每张视觉素材卡都必须提供来源页入口");
-assert.ok(visualsHtml.includes('src="visual-filters.js"'), "视觉资料页没有加载来源筛选脚本");
+assert.ok(visualsHtml.includes('src="archive-filters.js"'), "视觉资料页没有加载共享筛选脚本");
 const visualData = JSON.parse(readFileSync("visual-data.json", "utf8"));
 assert.equal(visualData.records.length, 7, "视觉来源登记应与七张素材卡一致");
 const visualIds = visualData.records.map(item => item.id);
