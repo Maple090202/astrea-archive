@@ -139,3 +139,14 @@
 - `archive-sidebar.js` 使用窗口级 Pointer Events 处理拖动，保存位置、限制可视区域，并提供 Alt + 方向键辅助定位。
 - 已将共享目录导航脚本接入 `reader.html` 与 `original-archive.html`；本机 TXT 阅读器 `reader/index.html` 保持独立阅读界面。
 - 本轮最终提交对应质量检查、Pages 部署仍须以最新 Actions 结果为准；真实手机端拖动验收尚待用户设备确认。
+
+
+## 2026-12-20 侧边目录拖动修复
+
+- 重写 `archive-sidebar.js` 的拖动与导航初始化，使用 Pointer Events + setPointerCapture，处理 pointerup、pointercancel 与 lostpointercapture。
+- 拖动超过 5px 才进入移动状态，拖动后屏蔽合成 click，防止误打开侧栏。
+- 位置限制在可视窗口内，resize 后重新约束，使用 `astrea-sidebar-position` 保存位置；支持 Alt + 方向键微调。
+- 修复动态侧栏生成器使用未定义变量构建导航链接的问题。
+- 加强移动端按钮触控样式，目录入口在章节考据室与原文阅览室统一可用。
+- 更新 `scripts/check-site.mjs`，增加侧栏脚本覆盖、全部导航入口、指针捕获与位置记忆的回归检查。
+- 最新质量检查 run `50517880149` 成功；Pages run `50517878176` 尚待完成。手机实机触控仍需用户端验收。
