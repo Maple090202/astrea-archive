@@ -10,7 +10,7 @@ const pages = [
 ];
 const requiredFiles = [
   ...pages, "styles.css", "redesign.css", "app.js", "reader.css",
-  "reader.js", "catalog.js", "catalog-data.json", "scripts/check-site.mjs"
+  "reader.js", "catalog.js", "catalog-data.json", "appearance-filters.js", "scripts/check-site.mjs"
 ];
 for (const file of requiredFiles) {
   assert.ok(existsSync(file), `缺少必要文件：${file}`);
@@ -19,7 +19,7 @@ for (const file of requiredFiles) {
 for (const script of [
   "app.js", "reader.js", "catalog.js", "archive-sidebar.js",
   "archive-enhancements.js", "archive-folds.js", "global-search.js",
-  "chronology-filters.js", "relationship-constellation.js", "motion.js",
+  "chronology-filters.js", "relationship-constellation.js", "appearance-filters.js", "motion.js",
   "public-excerpts.js"
 ]) {
   if (!existsSync(script)) continue;
@@ -82,6 +82,20 @@ assert.ok(sidebarScript.includes('astrea-sidebar-position'), '侧边目录需要
 
 assert.ok(pageContents.get("index.html").includes('href="reader.html"'), "档案首页没有章节考据室入口");
 assert.ok(pageContents.get("index.html").includes('href="catalog.html"'), "档案首页没有内容分类入口");
+
+const relationshipsHtml = pageContents.get("relationships.html");
+const groupedPeople = [...relationshipsHtml.matchAll(/<div class="relation-person"><img class="relation-portrait"/g)];
+assert.equal(groupedPeople.length, 6, "关系人物索引应有六组人物图片与人物资料组合");
+assert.ok(!relationshipsHtml.includes('<img class="relation-portrait"'), "关系人物图片不得脱离人物资料单独排列");
+
+const storyHtml = pageContents.get("story.html");
+const appearanceKinds = [...storyHtml.matchAll(/class="appearance-entry" data-appearance-kind="([^"]+)"/g)].map((m) => m[1]);
+assert.equal(appearanceKinds.length, 8, "作品出场索引应有八条已分类记录");
+for (const kind of appearanceKinds) {
+  assert.ok(["anime", "web-direct", "family", "mention"].includes(kind), "作品出场索引存在未知分类：" + kind);
+}
+assert.ok(storyHtml.includes('src="appearance-filters.js"'), "剧情页没有加载出场索引筛选脚本");
+
 
 const catalog = JSON.parse(readFileSync("catalog-data.json", "utf8"));
 assert.equal(catalog.categories.length, 11, "内容分类应为 11 类");
