@@ -422,20 +422,6 @@
       "status": "持续校勘"
     },
     {
-      "id": "life-course",
-      "category": "story",
-      "title": "个人经历索引",
-      "page": "relationships.html#life-course",
-      "group": "story",
-      "keywords": [
-        "幼年",
-        "继承",
-        "家族",
-        "菲鲁特骑士"
-      ],
-      "status": "阶段性索引"
-    },
-    {
       "id": "story-timeline",
       "category": "story",
       "title": "剧情时间线",
