@@ -589,6 +589,22 @@
         "文本搜索"
       ],
       "status": "本地工具"
+    },
+    {
+      "id": "family-chronology",
+      "category": "family",
+      "title": "家族时间线",
+      "page": "relationships.html#family-chronology",
+      "group": "person",
+      "keywords": [
+        "特蕾西亚",
+        "剑圣加护转移",
+        "白鲸讨伐战",
+        "莱茵哈鲁特五岁",
+        "卢安娜沉睡",
+        "海因克尔"
+      ],
+      "status": "阶段性核对"
     }
   ]
 }
