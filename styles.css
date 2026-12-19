@@ -236,11 +236,4 @@
 /* Layered Astrea kinship map */
 .family-relationship-map{margin:38px 0;padding:28px;background:linear-gradient(145deg,#111c2e,#172338);border:1px solid #c9ad7655;border-top:2px solid #b99b61;color:#f5efe3}
 .family-relationship-map .reading-title h3{color:#f5efe3}
-.family-bond-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
-.family-bond-card{padding:20px;background:#0c1524;border:1px solid #c9ad7633;border-radius:8px;min-width:0}
-.family-bond-card h4{margin:12px 0 9px;color:#f5efe3;font-size:16px;font-weight:550}
-.family-bond-card p{color:#c4ccd6;font-size:13px;line-height:1.95}
-.family-bond-card small{display:block;margin-top:12px;color:#aeb9c8;line-height:1.8}
-.family-bond-card a{color:#dfc78f;text-decoration:none}
-.family-bond-card a:hover{text-decoration:underline}
-@media(max-width:700px){.family-relationship-map{padding:20px 15px}.family-bond-grid{grid-template-columns:1fr}.family-bond-card{padding:17px}}
+@media(max-width:700px){.family-relationship-map{padding:20px 15px}}
