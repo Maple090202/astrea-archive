@@ -14,7 +14,7 @@
 - 静态网站：`index.html`、`styles.css`、`app.js`、`archive.css`、`archive.js`、`redesign.css`、`motion.js`
 - 剧情阅读器：`reader.html`、`reader.js`、`reader.css`、`reader/index.html`
 - 剧情摘录数据：`reinhard-excerpts.json`
-- 引文及档案辅助：`public-excerpts.js`、`archive-tools.js`、`original-archive.html`
+- 引文及档案辅助：`public-excerpts.js`、`original-archive.html`（收藏、时间线和摘录卡统一由 `reader.html` 工作台管理）
 - 分类索引：`catalog.html`、`catalog-data.json`、`catalog.js`
 - 质量检查：`.github/workflows/quality-check.yml`、`scripts/check-site.mjs`
 
@@ -111,3 +111,13 @@
 - 资料页删除重复社区索引与重复来源链接；剧情页缩短重复的篇章说明并回链至详细档案。
 - 删除未被引用的通用 Wiki Reader 页面；独立的原文阅览、章节考据和本地 TXT 阅读功能继续保留。
 - 最近提交：`2cc3595a7107bea86281454d13326849f52c9d1a`。质量检查与 Pages 部署待对应提交完成后确认。
+
+
+## 2026-12-20 第二轮去重
+
+- 关系页删除重复的六张家族关系摘要卡；交互关系图谱保留导航作用，家谱负责亲属结构，家族时间线负责事件顺序，关系深描负责具体互动与文本分析。
+- 卢安娜沉睡的完整解释集中在关系深描条目；家谱部分仅保留身份资料，并提供回链，避免同一段因果说明重复出现。
+- 原文阅览页专注于版本目录、章节索引和原文定位；收藏、时间线与摘录卡统一由章节考据工作台提供。
+- 删除不再被页面引用的 `archive-tools.js`，并移除家族摘要卡的闲置 CSS。
+- 新增家族时间线锚点并同步分类索引，后续 CI 将检查具体档案条目的目标锚点。
+- 本轮代码提交：`265010db9999d45549a2445cb5bdff813fce1213`、`33fd1577d9ff45a464e6e0ef45fa6fdd94fd3fdf`、`30662bfcc3f2cc10dc6981281cd1946cd64e069c`、`c29bebc26f03b8db4627fd5f838040f21cc908b1`、`a2a32e3115295e333ec9b5896f340d1b40543ef3`、`2cce30cab5cf1dd0192395921697435694ef99d4`、`e4c5686ef5f9544b1dc290d060847ec5a69d9d2b`。
