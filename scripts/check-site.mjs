@@ -90,7 +90,7 @@ assert.ok(!relationshipsHtml.includes('<article><img class="relation-portrait"')
 
 const storyHtml = pageContents.get("story.html");
 const appearanceKinds = [...storyHtml.matchAll(/class="appearance-entry" data-appearance-kind="([^"]+)"/g)].map((m) => m[1]);
-assert.equal(appearanceKinds.length, 8, "作品出场索引应有八条已分类记录");
+assert.equal(appearanceKinds.length, 10, "作品出场索引应有十条已分类记录");
 for (const kind of appearanceKinds) {
   assert.ok(["anime", "web-direct", "family", "mention"].includes(kind), "作品出场索引存在未知分类：" + kind);
 }
