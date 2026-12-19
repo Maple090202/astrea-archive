@@ -86,7 +86,7 @@ assert.ok(pageContents.get("index.html").includes('href="catalog.html"'), "档�
 const relationshipsHtml = pageContents.get("relationships.html");
 const groupedPeople = [...relationshipsHtml.matchAll(/<div class="relation-person"><img class="relation-portrait"/g)];
 assert.equal(groupedPeople.length, 6, "关系人物索引应有六组人物图片与人物资料组合");
-assert.ok(!relationshipsHtml.includes('<img class="relation-portrait"'), "关系人物图片不得脱离人物资料单独排列");
+assert.ok(!relationshipsHtml.includes('<article><img class="relation-portrait"'), "关系人物图片不得脱离人物资料单独排列");
 
 const storyHtml = pageContents.get("story.html");
 const appearanceKinds = [...storyHtml.matchAll(/class="appearance-entry" data-appearance-kind="([^"]+)"/g)].map((m) => m[1]);
