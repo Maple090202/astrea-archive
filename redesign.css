@@ -307,3 +307,50 @@ body{padding-left:var(--archive-sidebar-width)}
 .catalog-workflow li:before{content:"STEP 0" counter(catalog-step);font-size:.7rem;letter-spacing:.12em;color:var(--gold,#c8ad7d)}
 .catalog-workflow span{color:var(--muted,#aab1bd);line-height:1.65}.catalog-footnote{margin-top:16px}
 @media(max-width:760px){.catalog-page .catalog-rule-grid,.catalog-page .catalog-version-grid,.catalog-grid,.catalog-material-list,.catalog-workflow{grid-template-columns:1fr}.catalog-source-table div{grid-template-columns:1fr;gap:6px}.catalog-card{min-height:0}.catalog-controls{align-items:stretch}.catalog-controls input,.catalog-controls select{width:100%}}
+
+
+/* 2026-12 layout refinement: calmer navigation, more breathing room */
+.topbar{min-height:64px;height:64px;padding-inline:clamp(18px,4vw,64px);gap:20px}
+#mainNav{gap:clamp(12px,1.7vw,22px);flex-wrap:nowrap}
+#mainNav a{font-size:11px;letter-spacing:.02em}
+#mainNav a:nth-child(n+6){display:none}
+.brand{font-size:16px;letter-spacing:1.5px;white-space:nowrap}
+.archive-dashboard{padding:clamp(52px,6vw,78px) clamp(18px,5vw,64px)}
+.dashboard-heading{max-width:760px;margin:0 auto 30px}
+.dashboard-heading h2{line-height:1.55;letter-spacing:.08em}
+.archive-categories{gap:18px}
+.archive-categories .dashboard-card{padding:24px;min-height:150px;gap:12px}
+.archive-categories .dashboard-card strong{font-size:18px;line-height:1.55}
+.dashboard-lower{gap:18px;margin-top:28px}
+.section,.archive-subpage>.section{padding-block:clamp(58px,7vw,88px)}
+.section-head{margin-bottom:30px}
+.section-head h2{line-height:1.5;letter-spacing:.08em}
+.subpage-hero{padding-top:clamp(50px,6vw,78px);padding-bottom:40px}
+.subpage-hero p{max-width:720px;line-height:1.85}
+.archive-category-grid,.catalog-grid,.catalog-material-list{gap:18px}
+.archive-category-card,.catalog-card{padding:22px}
+.archive-category-card small,.catalog-card p,.catalog-material-list p{line-height:1.8}
+.notice{margin:22px auto;padding:12px 17px;line-height:1.75}
+.global-search-section{padding:clamp(42px,5vw,64px) clamp(18px,4vw,48px)}
+.global-search-heading{margin-bottom:22px}
+.global-search-heading p{display:none}
+@media(max-width:1050px){
+ .topbar{height:auto;min-height:64px;padding-block:12px}
+ #mainNav{gap:14px}
+ #mainNav a:nth-child(n+6){display:none}
+}
+@media(max-width:760px){
+ .topbar{padding:12px 18px}
+ .topbar nav{gap:12px;padding:14px 0}
+ #mainNav a:nth-child(n+6){display:none}
+ .archive-dashboard{padding:42px 18px}
+ .dashboard-heading{margin-bottom:22px}
+ .archive-categories{gap:12px}
+ .archive-categories .dashboard-card{padding:19px;min-height:0}
+ .dashboard-lower{gap:12px}
+ .section,.archive-subpage>.section{padding-block:46px}
+ .subpage-hero{padding:42px 20px 30px}
+ .archive-category-grid,.catalog-grid,.catalog-material-list{gap:12px}
+ .archive-category-card,.catalog-card{padding:18px}
+ .notice{margin:16px 14px;padding:11px 13px;font-size:11px}
+}
