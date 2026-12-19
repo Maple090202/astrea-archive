@@ -1,0 +1,321 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "ASTREA ARCHIVE",
+  "scope": "莱茵哈鲁特本人及其直接相关人物、剧情、家族、能力与视觉资料",
+  "classificationRule": "每条资料一个主归属；跨页面通过关联标签和链接复用，不重复维护副本。",
+  "categories": [
+    {
+      "id": "character",
+      "number": "01",
+      "name": "人物本体档案",
+      "group": "person",
+      "page": "character.html",
+      "includes": [
+        "基本身份",
+        "外貌特征",
+        "性格与行为",
+        "个人经历",
+        "个人立场"
+      ]
+    },
+    {
+      "id": "family",
+      "number": "02",
+      "name": "家族与血缘档案",
+      "group": "person",
+      "page": "relationships.html#family-relationship-map",
+      "includes": [
+        "阿斯特雷亚家谱",
+        "亲属身份",
+        "历代剑圣",
+        "家族称号与继承",
+        "影响莱茵哈鲁特的家族事件"
+      ]
+    },
+    {
+      "id": "relationships",
+      "number": "03",
+      "name": "人物关系档案",
+      "group": "person",
+      "page": "relationships.html",
+      "includes": [
+        "关系身份",
+        "初遇",
+        "共同事件",
+        "关系变化",
+        "关系证据"
+      ]
+    },
+    {
+      "id": "abilities",
+      "number": "04",
+      "name": "能力与战斗档案",
+      "group": "person",
+      "page": "character.html#abilities",
+      "includes": [
+        "剑圣称号",
+        "剑圣加护",
+        "其他加护",
+        "武器",
+        "剑术",
+        "战斗表现与限制"
+      ]
+    },
+    {
+      "id": "story",
+      "number": "05",
+      "name": "剧情与出场记录",
+      "group": "story",
+      "page": "story.html",
+      "includes": [
+        "本人登场",
+        "本人被提及",
+        "家族背景",
+        "关系事件",
+        "回忆",
+        "外传与特典"
+      ]
+    },
+    {
+      "id": "text-study",
+      "number": "06",
+      "name": "语录与文本细读",
+      "group": "story",
+      "page": "library.html#quote-vault",
+      "includes": [
+        "日文原文短引",
+        "译文对照",
+        "语境",
+        "叙述视角",
+        "伏笔与意象"
+      ]
+    },
+    {
+      "id": "visuals",
+      "number": "07",
+      "name": "视觉资料档案",
+      "group": "media",
+      "page": "visuals.html",
+      "includes": [
+        "官方立绘",
+        "出版物设定稿",
+        "动画截图",
+        "游戏图像",
+        "商品与宣传图",
+        "社区转载图"
+      ]
+    },
+    {
+      "id": "media-index",
+      "number": "08",
+      "name": "作品出场与跨媒介索引",
+      "group": "media",
+      "page": "story.html#appearances",
+      "includes": [
+        "WEB",
+        "文库",
+        "动画",
+        "漫画",
+        "短篇与外传",
+        "游戏",
+        "官方活动"
+      ]
+    },
+    {
+      "id": "official",
+      "number": "09",
+      "name": "官方资料与作者补充",
+      "group": "source",
+      "page": "library.html#official-profiles",
+      "includes": [
+        "官方角色页",
+        "出版信息",
+        "作者问答",
+        "作者原帖",
+        "官方公告"
+      ]
+    },
+    {
+      "id": "sources",
+      "number": "10",
+      "name": "资料来源与考据管理",
+      "group": "source",
+      "page": "library.html#source-method",
+      "includes": [
+        "原始出处",
+        "版本",
+        "卷章页码",
+        "发布日期",
+        "来源等级",
+        "核验状态"
+      ]
+    },
+    {
+      "id": "reading-room",
+      "number": "11",
+      "name": "原文阅览与私人阅读工具",
+      "group": "story",
+      "page": "reader.html",
+      "includes": [
+        "用户本地TXT导入",
+        "章节检索",
+        "阅读进度",
+        "书签",
+        "本地文本搜索"
+      ]
+    }
+  ],
+  "mediaVersions": [
+    "WEB版",
+    "文库版",
+    "TV动画",
+    "漫画",
+    "短篇/掌篇/外传/特典",
+    "游戏",
+    "作者问答/官方活动"
+  ],
+  "evidenceLevels": [
+    {
+      "id": "A",
+      "name": "官方一手来源",
+      "description": "原作正文、官方出版物、官方公告、作者本人原始问答"
+    },
+    {
+      "id": "B",
+      "name": "可追溯的官方内容转录",
+      "description": "有明确出处的官方内容转录、翻译或索引；尚未回到原始载体时注明"
+    },
+    {
+      "id": "C",
+      "name": "社区整理与研究解释",
+      "description": "Wiki汇总、社区考据、个人分析；仅作线索或研究观点"
+    },
+    {
+      "id": "D",
+      "name": "待核验或存在争议",
+      "description": "出处不完整、版本不明、推测性内容或暂时无法确认"
+    }
+  ],
+  "currentInventory": [
+    {
+      "id": "reinhard-profile",
+      "primary": "character",
+      "page": "character.html",
+      "status": "已有页面",
+      "note": "人物基本资料与身份档案。"
+    },
+    {
+      "id": "astrea-family",
+      "primary": "family",
+      "page": "relationships.html",
+      "status": "已有页面",
+      "note": "家族关系图谱与相关人物关系；个别关系仍需逐条补充原作定位。"
+    },
+    {
+      "id": "relationship-constellation",
+      "primary": "relationships",
+      "page": "relationships.html",
+      "status": "已有交互",
+      "note": "关系图谱含莱茵哈鲁特、海因克尔、卢安娜、威尔海姆、特蕾西亚、菲鲁特、菜月昴。"
+    },
+    {
+      "id": "ability-records",
+      "primary": "abilities",
+      "page": "character.html",
+      "status": "已有入口",
+      "note": "剑圣、加护、武器与战斗考据入口；部分细节待补出处。"
+    },
+    {
+      "id": "story-timeline",
+      "primary": "story",
+      "page": "story.html",
+      "status": "已有交互",
+      "note": "现有六个时间线节点，含类型筛选与关系回指；不是完整出场清单。"
+    },
+    {
+      "id": "quote-vault",
+      "primary": "text-study",
+      "page": "library.html",
+      "status": "已有入口",
+      "note": "语录、原文短引和作者问答专题分散在资料页。"
+    },
+    {
+      "id": "visual-library",
+      "primary": "visuals",
+      "page": "visuals.html",
+      "status": "已有页面",
+      "note": "区分官方立绘、动画素材、出版物设定稿、游戏及社区转载图。"
+    },
+    {
+      "id": "cross-media-index",
+      "primary": "media-index",
+      "page": "story.html",
+      "status": "部分建立",
+      "note": "已有作品出场入口，跨媒介完整性待补。"
+    },
+    {
+      "id": "official-sources",
+      "primary": "official",
+      "page": "library.html",
+      "status": "已有索引",
+      "note": "已登记官方角色页、出版信息、作者问答和社交媒体入口。"
+    },
+    {
+      "id": "source-method",
+      "primary": "sources",
+      "page": "library.html",
+      "status": "已有规范",
+      "note": "已有来源分级、版本隔离与回查原则。"
+    },
+    {
+      "id": "private-reader",
+      "primary": "reading-room",
+      "page": "reader.html",
+      "status": "已有工具",
+      "note": "用户自行导入文本并在当前设备浏览器处理；公开仓库不保存小说全文。"
+    }
+  ],
+  "suppliedMaterials": [
+    {
+      "id": "novel-txt",
+      "title": "Re：从零开始的异世界生活 - 长月达平.txt",
+      "primary": "story",
+      "secondary": [
+        "character",
+        "relationships",
+        "abilities",
+        "text-study",
+        "family"
+      ],
+      "usage": "私人原作文本定位与考据；不可将下载失败占位内容当作完整正文。"
+    },
+    {
+      "id": "otsuka-setting-pdf",
+      "title": "大塚的角色设定集（图源：Eminent）.pdf",
+      "primary": "visuals",
+      "secondary": [
+        "official"
+      ],
+      "usage": "出版物角色设定与造型对照；当前网站记录了封面与莱茵哈鲁特No.6设定页PDF第6页的定位。"
+    },
+    {
+      "id": "witch-resurrection-guidebook-pdf",
+      "title": "Witch's Re:surrection公式Guidebook.pdf",
+      "primary": "media-index",
+      "secondary": [
+        "visuals",
+        "official"
+      ],
+      "usage": "游戏衍生媒介资料；游戏专属信息不得自动并入WEB/文库正史。"
+    }
+  ],
+  "governance": {
+    "onePrimaryCategory": true,
+    "crossReferencesAllowed": true,
+    "fullNovelTextPublicHosting": false,
+    "scannedBookPublicHosting": false,
+    "gameCanonAutoMerge": false,
+    "externalSiteAutoHighlight": false,
+    "note": "外部原文网站受跨域限制，本站不能承诺替外站自动高亮。可控的本地页面可实现证据卡、定位和返回档案。"
+  }
+}
