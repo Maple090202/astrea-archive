@@ -10,7 +10,7 @@ const pages = [
 ];
 const requiredFiles = [
   ...pages, "styles.css", "redesign.css", "app.js", "reader.css",
-  "reader.js", "catalog.js", "catalog-data.json", "appearance-filters.js", "visual-filters.js", "visual-data.json", "scripts/check-site.mjs"
+  "reader.js", "catalog.js", "catalog-data.json", "appearance-filters.js", "visual-filters.js", "visual-data.json", "evidence-index.json", "scripts/check-site.mjs"
 ];
 for (const file of requiredFiles) {
   assert.ok(existsSync(file), `缺少必要文件：${file}`);
@@ -113,6 +113,20 @@ for (const item of visualData.records) {
 }
 
 
+
+
+const evidenceIndex = JSON.parse(readFileSync("evidence-index.json", "utf8"));
+assert.ok(evidenceIndex.records.length >= 8, "原作证据索引至少应有八条记录");
+const evidenceIds = evidenceIndex.records.map(item => item.id);
+assert.equal(new Set(evidenceIds).size, evidenceIds.length, "原作证据 ID 不得重复");
+for (const item of evidenceIndex.records) {
+  assert.ok(item.topic && item.medium && item.locator && item.url && item.evidenceType && item.claim && item.boundary, "原作证据记录字段不完整：" + item.id);
+  assert.ok(/^https:\/\//.test(item.url), "原作证据来源必须为 HTTPS：" + item.id);
+}
+const familyEvidence = pageContents.get("relationships.html");
+assert.ok(familyEvidence.includes('id="family-evidence-crosscheck"'), "人物关系页缺少家族证据校勘卡");
+const characterEvidence = pageContents.get("character.html");
+assert.ok(characterEvidence.includes('id="childhood-strength-record"'), "人物能力页缺少幼年力量作者问答记录");
 
 const catalog = JSON.parse(readFileSync("catalog-data.json", "utf8"));
 assert.equal(catalog.categories.length, 11, "内容分类应为 11 类");
