@@ -6,6 +6,7 @@
  const input=document.getElementById("globalArchiveSearch"),cat=document.getElementById("globalSearchCategory"),src=document.getElementById("globalSearchSource"),results=document.getElementById("globalSearchResults"),count=document.getElementById("globalSearchCount");
  if(!input||!results)return;
  const entries=[];
+ const seenEntries=new Set();
  const escapeHtml=t=>t.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  const collect=(doc)=>{
   doc.querySelectorAll("main .section").forEach(section=>{
@@ -15,6 +16,10 @@
     const heading=el.querySelector("h2,h3,h4,b,strong,label");
     const title=(heading?.textContent||sectionNames[sid]||"档案条目").trim();
     const [source,sourceLabel]=infer(el,txt);
+    // The current page is indexed once directly and again through fetch(); collapse exact duplicates.
+    const fingerprint=[sid,title,txt].join("\\u241f");
+    if(seenEntries.has(fingerprint))return;
+    seenEntries.add(fingerprint);
     entries.push({section:sid,category:sectionNames[sid]||sid,title,text:txt,source,sourceLabel,url:(pageFor[sid]||"index.html")+"#"+sid});
    });
   });
