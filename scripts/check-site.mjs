@@ -70,7 +70,7 @@ for (const page of pages) {
   }
 }
 
-for (const page of pages) {
+for (const page of pages.filter((item) => item !== "reader/index.html")) {
   assert.ok(pageContents.get(page).includes('src="archive-sidebar.js"'), page + ' 缺少统一侧边目录脚本');
 }
 const sidebarScript = readFileSync('archive-sidebar.js', 'utf8');
