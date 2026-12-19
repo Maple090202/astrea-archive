@@ -295,3 +295,15 @@ body{padding-left:var(--archive-sidebar-width)}
 .constellation-story-link:hover{color:#fff0c9}
 @media(max-width:760px){.relationship-constellation{padding:17px 13px}.constellation-layout{grid-template-columns:1fr}.constellation-stage{min-height:390px}.constellation-node{min-width:86px;min-height:56px;padding:6px}.constellation-node b{font-size:11px}.constellation-node span,.constellation-node small{font-size:9px}.node-reinhard{min-width:112px;min-height:70px}.constellation-detail{min-height:260px;padding:19px}.constellation-lines{inset:0}}
 @media(max-width:390px){.constellation-stage{min-height:350px}.constellation-node{min-width:76px}.node-reinhard{min-width:100px}.constellation-node b{font-size:10px}}
+
+
+/* Filterable story chronology and cross-links */
+.chronology-filterbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:20px 0 18px;padding:13px;background:#101d30;border:1px solid var(--aa-line)}
+.chronology-filterbar button{padding:8px 13px;border:1px solid #bda36b66;background:#14243a;color:#d9d3c7;font:inherit;font-size:12px;cursor:pointer}
+.chronology-filterbar button:hover,.chronology-filterbar button.is-active{background:#d8bd80;color:#101a2b;border-color:#d8bd80}
+.chronology-filter-count{margin-left:auto;color:#9eacbd;font-size:11px}
+.timeline .time-item[hidden]{display:none}
+.timeline-crosslinks{margin:10px 0 0 28px;padding-left:12px;border-left:1px solid #d8bd8066}
+.timeline-crosslink{font-size:11px;color:#d8bd80;text-decoration:none;border-bottom:1px solid #d8bd8050;padding-bottom:2px}
+.timeline-crosslink:hover{color:#fff0c9}
+@media(max-width:520px){.chronology-filterbar{gap:6px}.chronology-filterbar button{padding:8px 10px;font-size:11px}.chronology-filter-count{width:100%;margin:4px 0 0}}
