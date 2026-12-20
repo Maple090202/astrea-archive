@@ -29,6 +29,17 @@ for (const script of [
 
 const pageContents = new Map();
 const pageIds = new Map();
+const pageMetadata = new Map();
+for (const page of ["character.html", "relationships.html", "library.html"]) {
+  const html = readFileSync(page, "utf8");
+  const title = html.match(/<title>([\\s\\S]*?)<\\/title>/)?.[1]?.trim();
+  const description = html.match(/<meta\\s+name="description"\\s+content="([^"]*)"/)?.[1]?.trim();
+  assert.ok(title, page + " 缺少页面专属 title");
+  assert.ok(description, page + " 缺少 meta description");
+  pageMetadata.set(page, { title, description });
+}
+assert.equal(new Set([...pageMetadata.values()].map((item) => item.title)).size, 3, "人物、关系、资料考据页面的 title 必须彼此区分");
+assert.equal(new Set([...pageMetadata.values()].map((item) => item.description)).size, 3, "人物、关系、资料考据页面的 description 必须彼此区分");
 for (const page of pages) {
   const html = readFileSync(page, "utf8");
   pageContents.set(page, html);
