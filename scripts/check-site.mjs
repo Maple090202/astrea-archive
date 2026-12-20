@@ -32,8 +32,8 @@ const pageIds = new Map();
 const pageMetadata = new Map();
 for (const page of ["character.html", "relationships.html", "library.html"]) {
   const html = readFileSync(page, "utf8");
-  const title = html.match(/<title>([\\s\\S]*?)<\\/title>/)?.[1]?.trim();
-  const description = html.match(/<meta\s+name="description"\\s+content="([^"]*)"/)?.[1]?.trim();
+  const title = html.match(/<title>([\s\S]*?)<\/title>/)?.[1]?.trim();
+  const description = html.match(/<meta\s+name="description"\s+content="([^"]*)"/)?.[1]?.trim();
   assert.ok(title, page + " 缺少页面专属 title");
   assert.ok(description, page + " 缺少 meta description");
   pageMetadata.set(page, { title, description });
