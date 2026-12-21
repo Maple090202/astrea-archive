@@ -299,3 +299,6 @@
 - `SOURCES.md` 增加原始 URL、发布者、发布日期、搜集日期、语言、类型、可信度和核验边界。
 - 用户上传的《Witch's Re:surrection》Guidebook 已有既往24页核验摘要，但当前运行环境未提供可重新读取的文件字节；本轮未从记忆摘要扩写新游戏内容。EX4《最優紀行》及WEB／文库对应仍待取得可直接对照的原文材料。
 - 最新提交后的质量检查、Pages 工作流和实际网站可访问性尚待核验。
+
+- 本轮内容提交链：证据索引 `3fea3f0011522782e3cb4bfa08c4a024e6f2412b`；来源登记 `7c5bab7b63354f97915f63fe720c84c9da5baeaa`；人物档案卡片 `45f7731e9582ed74221466f80b4b61a497b3a292`；管理文档随后更新。审阅时发现人物卡片最初指向不存在的证据锚点，已在 `f9a8ce4d2d719084e03feacf916d656e9b7de4bb` 修正为已核实存在的 `library.html#source-method`。
+- 修正后的提交触发质量检查 run `50742056266`，当前 job `Validate static site` 为 queued；尚无本轮最新 HEAD 的最终 CI 结果，也未发现对应 Pages 部署结果。此前 HEAD `4ec2af01...` 的质量检查 run `50694054189` 为 success，仅代表此前版本。
