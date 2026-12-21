@@ -161,4 +161,38 @@ for (const item of catalog.records) {
   }
 }
 
+
+const globalSearch = readFileSync("global-search.js", "utf8");
+for (const token of [
+  "globalArchiveSearch", "globalSearchCategory", "globalSearchSource",
+  "seenEntries", "escapeHtml", "encodeURIComponent(targetId)",
+  "Promise.all(pages.map", "words.every"
+]) {
+  assert.ok(globalSearch.includes(token), "全站搜索缺少关键行为：" + token);
+}
+assert.ok(globalSearch.includes("fetch(page)"), "全站搜索必须从分区页面加载索引内容");
+assert.ok(globalSearch.includes("response.ok"), "全站搜索必须处理分区页面加载失败");
+assert.ok(globalSearch.includes("x.source===s"), "全站搜索来源筛选未参与结果过滤");
+assert.ok(globalSearch.includes("x.section===c"), "全站搜索分类筛选未参与结果过滤");
+
+const constellation = readFileSync("relationship-constellation.js", "utf8");
+for (const token of [
+  "constellationKind", "constellationName", "constellationDescription",
+  "constellationEvidence", "constellationVersion", "constellationSources",
+  "aria-pressed", "data-filter", "record.sources"
+]) {
+  assert.ok(constellation.includes(token), "人物关系图谱缺少交互／证据字段：" + token);
+}
+
+const readerHtml = pageContents.get("reader.html");
+for (const id of [
+  "chapterSearch", "arcFilter", "sortOrder", "chapterNav", "chapterContent",
+  "bookmarkCurrent", "manageFavorites", "exportBookmarks", "importBookmarks",
+  "publicReinhardExcerpts"
+]) {
+  assert.ok(readerHtml.includes('id="' + id + '"'), "原文阅览工具缺少控件：" + id);
+}
+assert.ok(readerHtml.includes('src="public-excerpts.js"'), "原文阅览工具没有加载公开摘录脚本");
+assert.ok(readerHtml.includes('src="reader.js"'), "原文阅览工具没有加载阅读器脚本");
+
 console.log("检查通过：全站十个 HTML 页面、内部链接与锚点、本地资源、JavaScript 语法、分类登记表及具体档案条目均正常。");
