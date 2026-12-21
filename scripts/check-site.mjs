@@ -116,11 +116,16 @@ for (const match of visualCards) {
 assert.equal((visualsHtml.match(/class="visual-source-link"/g) || []).length, 7, "每张视觉素材卡都必须提供来源页入口");
 assert.ok(visualsHtml.includes('src="archive-filters.js"'), "视觉资料页没有加载共享筛选脚本");
 const visualData = JSON.parse(readFileSync("visual-data.json", "utf8"));
+const visualTypeIds = visualData.types.map(item => item.id);
+assert.equal(new Set(visualTypeIds).size, visualTypeIds.length, "视觉素材类型 ID 不得重复");
 assert.equal(visualData.records.length, 7, "视觉来源登记应与七张素材卡一致");
 const visualIds = visualData.records.map(item => item.id);
 assert.equal(new Set(visualIds).size, visualIds.length, "视觉素材 ID 不得重复");
 for (const item of visualData.records) {
   assert.ok(item.name && item.type && item.publisher && item.assetUrl && item.sourceUrl && item.status && item.media, "视觉素材缺少来源字段：" + item.id);
+  assert.ok(visualTypeIds.includes(item.type), "视觉素材引用了未登记的类型：" + item.id);
+  assert.ok(/^https:\/\//.test(item.assetUrl) && /^https:\/\//.test(item.sourceUrl), "视觉素材原图与出处必须使用 HTTPS：" + item.id);
+  assert.ok(item.note && item.note.trim().length > 0, "视觉素材缺少核验备注：" + item.id);
 }
 
 
@@ -133,6 +138,7 @@ assert.equal(new Set(evidenceIds).size, evidenceIds.length, "原作证据 ID 不
 for (const item of evidenceIndex.records) {
   assert.ok(item.topic && item.medium && item.locator && item.url && item.evidenceType && item.claim && item.boundary, "原作证据记录字段不完整：" + item.id);
   assert.ok(/^https:\/\//.test(item.url), "原作证据来源必须为 HTTPS：" + item.id);
+  assert.ok(["A", "B", "C", "D"].includes(item.confidence), "原作证据缺少有效的来源等级：" + item.id);
 }
 const familyEvidence = pageContents.get("relationships.html");
 assert.ok(familyEvidence.includes('id="family-evidence-crosscheck"'), "人物关系页缺少家族证据校勘卡");
