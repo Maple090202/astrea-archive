@@ -343,3 +343,12 @@
 - 对最终 HEAD 查询 push 类型 Actions 未返回匹配运行记录；combined status 未返回状态项。因此最新 HEAD 的 CI/Pages 结果不能标为成功或失败，状态为尚无可验证结果。
 - 对 Pages 首页的网页访问请求失败；容器侧 HTTPS 请求因 DNS 临时解析失败而未建立连接。该错误属于当前执行环境网络限制，不能据此判定站点宕机。
 - 本轮无法执行本地 npm/node 检查或真实浏览器/手机测试；已完成仓库内容与锚点静态复核。后续应在网络可用时重新检查 Actions、Pages 与真实设备。
+
+## 2026-12-22 22:12（Asia/Tokyo） 功能验收轮：最新主分支与质量门禁复核
+
+- 本轮重新读取 main 上的 PROJECT_STATUS.md、ROADMAP.md、CHANGELOG.md、SOURCES.md、TODO.md 与 README.md，并复核现有功能检查脚本；未重复开发已有搜索、关系图谱、阅读器与导航功能。
+- 当前 main 最近提交为 849091298054ca8ab8856b52e9aa216cd455bcef（以本轮 GitHub 提交搜索结果为准）。
+- 该 HEAD 的 push 工作流查询返回 ASTREA ARCHIVE quality checks，状态 completed、结论 success。此次工具返回未提供 Pages 部署运行记录，因此 Pages 最新部署状态仍未确认。
+- 已检查 scripts/check-site.mjs 的现有覆盖：十个 HTML 页面、重复 ID、内部链接与锚点、本地资源、脚本语法、视觉来源字段、证据等级、分类条目、搜索筛选、关系图谱和阅读器控件接线。该脚本属于静态回归检查，不等于真实浏览器端到端测试。
+- 本轮未获得可用的本地仓库工作副本或浏览器设备；未宣称已完成真实 HTTP、真机触控或远程 CDN 逐项验收。Pages URL 的实际响应仍需独立核验。
+- 管理文档已同步记录本轮核验边界；后续优先确认 Pages 部署与线上访问，再处理全站外链／图片 CDN、移动端实机验收及 JSON Schema/语义重复检查。
