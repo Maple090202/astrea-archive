@@ -305,3 +305,11 @@
 - 新增 A 级动画官方证据 `reinhard-official-anime-character-profile-2026-12-23`；evidence-index.json 从32条增至33条。
 - character.html 新增 `#anime-official-profile-reinhard`，SOURCES.md 记录原始出处与媒介边界。未标明的页面发布日期保持未注明，不用访问日期替代。
 - 本条为动画官方人物简介，不作为 WEB／文库正文、家谱逐代关系或战力数值排名的证据。
+
+
+## 2026-12-23｜夜间功能验收：发布结果与自动化状态纠偏
+
+- 复核 main HEAD `b3b7491f4b23f7b78ddb607529c5e802dc1bc5ce` 对应 Actions：质量检查 run `51268625617` 成功；Pages build/deployment run `51268623399` 的构建与部署 jobs 均成功。
+- 发现 README 所述每日 source monitor 与当前 main 文件树不一致：当前只有 `quality-check.yml` 与 `scripts/check-site.mjs`。修正 README，明确来源巡检并未在当前仓库中启用，并将恢复巡检列入 TODO。
+- 补充第47卷官方书目数据：ISBN 9784046608680、328页、946日元（含税）、2026-12-25预定发行；仅记录出版元数据，不把官方简介台词当作卷内正文。
+- Pages 首页、人物页与阅读器页的独立 HTTP 请求受当前环境 DNS 临时解析失败影响；未将其误报为站点故障或成功访问。
