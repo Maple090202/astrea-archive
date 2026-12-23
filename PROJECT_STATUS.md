@@ -1,6 +1,6 @@
 # ASTREA ARCHIVE｜项目状态
 
-> 最近核验：2026-12-19（Asia/Tokyo）  
+> 最近核验：2026-12-24（Asia/Tokyo）  
 > 网站：https://maple090202.github.io/astrea-archive/  
 > 仓库：https://github.com/Maple090202/astrea-archive  
 > 默认分支：`main`
@@ -399,3 +399,13 @@
 - 最新线上访问尝试：网页访问工具无法打开 Pages URL；容器对首页、character.html、reader.html 的请求均因 DNS 临时解析失败而未建立连接。此为当前执行环境的 DNS 阻塞，不能据此判定网站宕机，也不能宣称 HTTP 验收通过。
 - 第47卷出版社商品页与原作官方书目页已交叉核验：作者长月达平、插画大塚真一郎、ISBN 9784046608680、328页、含税定价946日元、预定2026-12-25发行。该书目信息已加入 SOURCES.md；卷内正文尚未发行／取得，不提前补写剧情。
 - 本轮更新 README、SOURCES.md、TODO.md 与本状态记录；具体提交以本轮最终 main HEAD 为准。
+
+
+## 2026-12-24｜早间巡检：第47卷发行前最后一次官方书目复核
+
+- 本轮开始时 main HEAD 为 `442ba4bf1c3fbd28fa71f65424985355151d2cd8`，仓库公开可读；最近提交为 2026-12-23 的“Log Dec 23 release and automation verification”。仓库为原生 HTML/CSS/JavaScript 静态站，未发现需要重建架构的理由。
+- 完整读取五份管理文档并核对用户上传的《ASTREA_ARCHIVE_后续工作清单.docx》。当前 TODO 有127项未勾选、154项已勾选；ROADMAP 有71项未勾选。第一阶段仍有全站语义重复、library.html 结论边界、视觉出处与锚点复核事项，不能宣称第一阶段完成。
+- main HEAD `442ba4bf1c3fbd28fa71f65424985355151d2cd8` 对应质量检查 run 51340075847：completed/success；GitHub Pages build and deployment run 51340074762：completed/success。该结论只针对该 HEAD。
+- 原作官方书籍目录、官方发行公告及 KADOKAWA 商品页均仍显示第47卷预定2026-12-25发行；本轮为2026-12-24，故卷内正文尚未取得，继续保留发行后核验任务。官方简介中的莱茵哈鲁特相关台词仍不得当作正文引文。
+- 当前网页访问工具无法打开 Pages URL；不能据此判定站点宕机。真实浏览器、手机实机与本地工作副本测试仍未完成。
+- 本轮未修改角色内容或页面架构；完成的是官方出版信息交叉复核及管理文档同步，避免过期状态误导下一轮。
