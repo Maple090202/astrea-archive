@@ -445,3 +445,16 @@
 - [x] 复核TV动画官方角色页的莱茵哈鲁特条目，登记近卫骑士团、骑士中的骑士、阿斯特雷亚家出身、历代最强剑圣的官方简介措辞，以及保护菲鲁特并成为其骑士参加王选的资料。
 - [x] 新增证据 ID `reinhard-official-anime-character-profile-2026-12-23`，并在人物页增加官方动画简介卡；明确不替代 WEB／文库正文，也不据此补写家族逐代谱系或战力数值排名。
 - [ ] 第47卷预定2026-12-25发行；出版后复核书目页状态，并取得合法可核验正文后再定位简介中莱茵哈鲁特相关台词。未取得正文不得补写说话者与场景。
+
+
+## 2026-12-23 22:06｜功能验收：最新 CI／Pages 与自动化文档核对
+
+- [x] 核对 main 最新 HEAD：`b3b7491f4b23f7b78ddb607529c5e802dc1bc5ce`。
+- [x] 核对该 HEAD 的 ASTREA ARCHIVE quality checks：run `51268625617`，job `Validate static site` 与全部步骤 completed/success。
+- [x] 核对该 HEAD 的 GitHub Pages build and deployment：run `51268623399`，build、report-build-status、deploy 三个 job 均 completed/success。
+- [x] 复核仓库目录：当前可见的 `.github/workflows` 仅包含 `quality-check.yml`，`scripts` 仅包含 `check-site.mjs`；README 原先声称每日 source monitor 已启用，与当前文件树不符，已更正为真实状态。
+- [x] 补齐第47卷出版社书目数据：ISBN 9784046608680、328页、定价946日元、作者长月达平／插画大塚真一郎；发行日仍为2026-12-25预定。
+- [ ] Pages 的 GitHub Actions 部署成功不等于浏览器 HTTP 响应成功；当前容器访问 Pages 首页、人物页、阅读器页均因 DNS 临时解析失败，待网络可用后复测。
+- [ ] 恢复或重新设计独立来源巡检脚本与定时工作流；在文件与运行记录真实存在前，不在 README 宣称自动巡检启用。
+- [ ] 真正的浏览器端搜索／回指／阅读器与手机触控测试仍需浏览器或真机环境。
+- [ ] 2026-12-25第47卷发行后，取得合法可核验正文再定位简介中的莱茵哈鲁特台词；发行前不推断说话者、对象与剧情。
