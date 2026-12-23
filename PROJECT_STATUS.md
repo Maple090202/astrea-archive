@@ -388,3 +388,14 @@
 - 最终复读：evidence-index.json 共33条，ID无重复；新增证据记录存在且 confidence=A；人物页新锚点存在；页面 ID 无重复；SOURCES.md 已登记来源；TODO.md 保留第47卷出版后核验事项。
 - 前置 HEAD `8cce123baf55de4979e703ea037a7103c278a988` 的质量检查 run 51202504552 为 completed/success。对本轮最新提交链的 push 工作流查询尚未返回匹配 run；不得把前置 HEAD 成功当作新提交成功。
 - Pages 部署记录仍未取得；网站首页本轮网页访问请求不可用。未完成真实浏览器和手机端验收。
+
+
+## 2026-12-23 22:06｜功能验收轮：最新发布状态与自动化核对
+
+- 当前 main HEAD：`b3b7491f4b23f7b78ddb607529c5e802dc1bc5ce`（提交信息：Record final Dec 23 research verification）。
+- 对应质量检查 run `51268625617`：completed/success；job `Validate static site` 的 JavaScript syntax 与 HTML structure/local references 两个步骤均成功。
+- 对应 Pages build and deployment run `51268623399`：completed/success；Build with Jekyll、Upload artifact、Deploy to GitHub Pages 均成功。
+- 本轮复核仓库树发现当前 `.github/workflows` 仅有 `quality-check.yml`，`scripts` 仅有 `check-site.mjs`。README 曾描述的每日 source monitor 工作流与脚本当前并不存在于 main 文件树，已修正 README，避免把历史计划或旧版本状态当成当前能力。
+- 最新线上访问尝试：网页访问工具无法打开 Pages URL；容器对首页、character.html、reader.html 的请求均因 DNS 临时解析失败而未建立连接。此为当前执行环境的 DNS 阻塞，不能据此判定网站宕机，也不能宣称 HTTP 验收通过。
+- 第47卷出版社商品页与原作官方书目页已交叉核验：作者长月达平、插画大塚真一郎、ISBN 9784046608680、328页、含税定价946日元、预定2026-12-25发行。该书目信息已加入 SOURCES.md；卷内正文尚未发行／取得，不提前补写剧情。
+- 本轮更新 README、SOURCES.md、TODO.md 与本状态记录；具体提交以本轮最终 main HEAD 为准。
