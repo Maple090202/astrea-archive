@@ -117,10 +117,9 @@ astrea-archive/
 - [资料来源登记](SOURCES.md)
 - [待办事项](TODO.md)
 
-## 自动维护与来源巡检
+## 自动化维护状态
 
-- GitHub Actions 每日自动巡检 `SOURCES.md` 及结构化资料中登记的来源链接。
-- 巡检报告以 Actions Artifact 保存，不会因为第三方网站限流、robots 限制或临时网络错误而擅自删除来源。
-- 可在 GitHub 仓库的 **Actions → ASTREA ARCHIVE source monitor → Run workflow** 手动触发。
-- 巡检仅检查链接可达性，不代表页面内容已核验，也不会自动把 Wiki 或社区推断写成事实。
+- 当前仓库可见的 GitHub Actions 工作流为 `.github/workflows/quality-check.yml`，在推送到 `main` 或发起 Pull Request 时运行静态质量检查。
+- 当前 main 文件树中未发现独立的来源巡检工作流或 `scripts/source-audit.mjs`；因此本 README 不再声称每日自动巡检已经启用。
+- 外部来源与图片 CDN 的逐项可达性检查仍属于待完成维护任务。访问受限、robots 限制、限流和临时网络错误不得直接判为来源失效。
 - AI 辅助研究与自动生成更新需要单独配置 API 密钥；密钥必须存放在 GitHub Actions Secrets，不得写入公开源码。自动发布范围应限于来源明确、证据充分、结构检查通过的低风险条目；其余内容进入审核队列。
