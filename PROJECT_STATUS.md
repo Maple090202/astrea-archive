@@ -441,3 +441,15 @@
 - 官方卷册简介仍出现莱茵哈鲁特相关台词，但目前可访问的官方书目与商品页面仍是简介／书目资料，不足以确认说话者、对象、正文页码和 WEB 对应。未新增正文证据。
 - 最新线上 Pages 首页、人物页和阅读器页经网页访问工具仍不可访问；这是工具侧访问失败，不构成 HTTP 状态码或站点故障证明。真实浏览器、手机实机及本地工作副本回归仍未完成。
 - 本轮未改网站运行代码；完成的是最新 HEAD 与 Actions/Pages 绑定核验、发行日边界复核及管理文档状态同步。
+
+
+## 2026-12-25｜第47卷发行日复核与仓库巡检
+
+- **main 最新 HEAD（巡检开始时）：** `44574840f89db764cb825ff1fc39c2e04ba0446c`，提交信息为“Record Dec 24 functional verification: SOURCES.md”，提交时间 2026-12-24T13:13:15Z。
+- **仓库结构与治理文档：** 已读取 README、PROJECT_STATUS、ROADMAP、CHANGELOG、SOURCES、TODO；项目仍为原生 HTML/CSS/JS 静态站点，当前文件树说明只有 `.github/workflows/quality-check.yml` 和 `scripts/check-site.mjs`，没有独立 source-audit workflow。ROADMAP/TODO 中仍有全站语义去重、来源锚点、跨媒介对应、外链巡检、浏览器与真机验收等未完成事项。
+- **Actions：** 对 HEAD `44574840f89db764cb825ff1fc39c2e04ba0446c` 查询 push 触发运行，质量检查 run `51592319613`（run #533）为 completed/success。该结果仅证明该提交通过现有质量工作流，不等同于真实浏览器验收。
+- **Pages：** 本次按该 HEAD 的提交运行查询未返回 Pages build/deployment 记录；故不沿用旧 HEAD 的部署成功结果，也不宣称本轮 Pages 已部署。
+- **网站 HTTP：** 本轮未取得 Pages 首页的独立 HTTP 状态码；在线可访问性仍未验证。
+- **第47卷官方复核：** 2026-12-25原作官方书籍目录已显示「発売」。KADOKAWA纸本与电子版商品页分别为 https://www.kadokawa.co.jp/product/322608000994/ 与 https://www.kadokawa.co.jp/product/322608000995/；ISBN 9784046608680、作者长月达平、插画大塚真一郎、328页、946日元（含税）再次一致。
+- **正文核验边界：** 当前检索到的官方页面仍提供出版元数据与卷册简介，未取得可逐页核验的正文。因此简介中的莱茵哈鲁特台词不新增为正文证据；说话者、对象、场景、卷页与 WEB 对应仍待合法可核验正文。
+- **本轮改动：** SOURCES.md 追加发行日复核及纸本／电子版区分；CHANGELOG.md 追加本轮记录；PROJECT_STATUS.md 更新当前核验状态。TODO 中的正文定位与跨版本对应继续保留未完成。
