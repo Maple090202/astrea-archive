@@ -491,3 +491,15 @@
 - 官方简介中的莱茵哈鲁特台词仍只登记为宣传简介线索。说话者、对象、正文页码、场景及 WEB 对应章节均未取得直接证据；未新增正文证据，也未将简介台词写入 evidence-index.json。
 - 本轮实际改动：SOURCES.md 新增发行日与试读入口核验记录；TODO.md 保留正文与 WEB 对照未完成项；PROJECT_STATUS.md 与 CHANGELOG.md 同步本轮核验边界。
 - Pages 部署记录未能通过本轮按提交查询的 push 运行结果确认；线上 Pages 首页访问亦未取得有效 HTTP 响应。两项均标为未验证，不以质量检查成功代替部署或线上可访问性证明。
+
+
+## 2026-12-25 22:47｜夜间功能验收：第47卷发行日与最终部署复核
+
+- 本轮开始时 main HEAD：`51cd14037788cd500c9bb893e05cece29314a95b`（2026-12-25T06:13:47Z），仓库权限接口确认当前连接具备 push 权限；已复读 README、PROJECT_STATUS、ROADMAP、CHANGELOG、SOURCES、TODO 与现有质量检查脚本。
+- HEAD 对应质量检查 run `51737777462`：completed/success；Validate static site 的 JavaScript syntax、HTML structure/local references 两个检查步骤均成功。
+- 同一 HEAD 对应 GitHub Pages build and deployment run `51737776897`：completed/success。此前四个连续中间提交的工作流被取消，最终 HEAD 的质量检查和部署均成功，不将中间提交取消误判为最终失败。
+- 本轮公开资料复核：原作官方书籍目录仍将第47卷列为2026-12-25発売；KADOKAWA 纸本与电子版商品页分别可访问，纸本 ISBN 9784046608680、328页、作者长月达平、插画大塚真一郎、含税定价946日元。官方发行公告日期为2026-12-11。
+- 第47卷简介含莱茵哈鲁特相关台词，但 BOOK☆WALKER 样章正文本轮仍无法读取；未新增正文引文、页码、说话者/对象判断或 WEB 对照。SOURCES.md 已保存发行日与试读入口的证据边界。
+- 对 Pages 首页、character.html、reader.html 的网页访问请求本轮仍返回工具不可访问，未取得 HTTP 状态码；Actions 部署成功不等于浏览器 HTTP 回归成功，也不据此判定站点宕机。
+- 当前 quality-check.yml 与 scripts/check-site.mjs 已有静态断言覆盖页面元数据、HTML ID、内部锚点、本地资源、共享导航、搜索筛选、关系图谱、阅读器控件、视觉来源、证据索引及分类数据。尚缺本地仓库工作副本执行、真实浏览器/手机实测、外链/CDN逐项巡检与 JSON Schema 全量校验。
+- 本轮管理记录更新不改动网站运行代码；第47卷正文与 WEB 对照、EX4《最優紀行》原文、移动端真机验收仍为未完成事项。
