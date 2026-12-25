@@ -503,3 +503,15 @@
 - 对 Pages 首页、character.html、reader.html 的网页访问请求本轮仍返回工具不可访问，未取得 HTTP 状态码；Actions 部署成功不等于浏览器 HTTP 回归成功，也不据此判定站点宕机。
 - 当前 quality-check.yml 与 scripts/check-site.mjs 已有静态断言覆盖页面元数据、HTML ID、内部锚点、本地资源、共享导航、搜索筛选、关系图谱、阅读器控件、视觉来源、证据索引及分类数据。尚缺本地仓库工作副本执行、真实浏览器/手机实测、外链/CDN逐项巡检与 JSON Schema 全量校验。
 - 本轮管理记录更新不改动网站运行代码；第47卷正文与 WEB 对照、EX4《最優紀行》原文、移动端真机验收仍为未完成事项。
+
+## 2026-12-26 早间巡检｜第47卷样章入口与短編集14候选来源
+
+- **巡检开始时 main HEAD：** 0ab86265f454b928127030aa5f24473a030ac769，提交时间2026-12-25T13:48:50Z。最近提交列表已核对，工作区未通过本次连接直接挂载；以 GitHub 远端 main 文件与树为准。
+- **仓库结构：** 递归 Git tree 返回43项且未截断；根目录为原生 HTML/CSS/JS 与 JSON 数据；.github/workflows/ 仅有 quality-check.yml，scripts/ 仅有 check-site.mjs。README 与实际结构一致，未发现独立来源巡检 workflow。
+- **管理文档：** 已读取 PROJECT_STATUS.md、ROADMAP.md、CHANGELOG.md、SOURCES.md、TODO.md 与 README；第一阶段系统性语义重复/锚点复核、外链/CDN巡检、JSON Schema、浏览器及手机验收仍未完成。第47卷正文、EX4《最優紀行》原文也仍待核验。
+- **质量检查：** 当前 HEAD 对应 run 51794889569，completed/success。Pages build and deployment 对应 run 51794887637，completed/success。中间提交的 cancelled 运行不代表最终 HEAD 失败。
+- **网站访问：** 本轮尝试打开 Pages 首页与 character.html，网页工具均返回不可访问，未取得 HTTP 状态码；不据此判断站点宕机。
+- **第47卷试读入口：** 由 KADOKAWA 商品页第780行的「試し読みをする」链接取得 BOOK☆WALKER URL https://bookwalker.jp/de02cfd2aa-1639-4600-b2f9-eb585199df36/；目标仍无法由本轮网页工具读取。仅确认合法入口存在，正文与台词定位未完成。
+- **新增候选来源：** 原作官方书籍目录列有《短編集14》（2026-07-24），简介标注全编WEB未刊载。未取得目录/正文，暂列待排查来源，不推断其含有莱茵哈鲁特相关内容。
+- **本轮改动：** 更新 SOURCES.md、TODO.md、PROJECT_STATUS.md、CHANGELOG.md，记录样章入口和短編集14候选来源；不修改网站运行代码或证据索引，避免把宣传材料/未读正文误记为原作事实。
+- **本轮限制：** GitHub API 文件读取与提交可用；未获得本地仓库工作副本，不能在本环境执行 node scripts/check-site.mjs；浏览器及手机真机环境不可用。下一轮继续第一阶段内容审计，并在可读取正文时推进第47卷核验。
