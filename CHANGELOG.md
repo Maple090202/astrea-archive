@@ -396,3 +396,11 @@
 - 重新检索原作官方书籍目录、官方发行公告及 KADOKAWA 纸本／电子版商品页；确认第47卷发行日状态及书目数据。BOOK☆WALKER 样章正文仍不可读取，因此不新增未经核验的卷内台词和 WEB 映射。
 - 尝试访问 Pages 首页、人物页和阅读器页，网页工具仍无法访问目标 URL，未取得 HTTP 状态码；保留线上浏览器验收待办。
 - 更新 PROJECT_STATUS.md 与 TODO.md，明确记录最终 HEAD 的 CI/部署结果及仍未完成的真实 HTTP、手机实机、外链/CDN与 JSON Schema 检查。
+
+## 2026-12-26｜第47卷试读入口与短編集14候选来源复核
+
+- 重新检查 main 最新提交、43项递归文件树、五份项目管理文档、README 与现有 quality-check workflow。
+- 确认 HEAD 0ab86265f454b928127030aa5f24473a030ac769 对应质量检查 run 51794889569 与 Pages build and deployment run 51794887637 均 completed/success。
+- 从 KADOKAWA 第47卷商品页直接取得 BOOK☆WALKER 样章 URL；目标页面仍无法由网页工具读取，因此仅记录合法入口，不新增正文台词或页码。
+- 发现官方目录列出《短編集14》（2026-07-24，简介称全编WEB未刊载），登记为待检查候选来源；未取得目录/正文，不将其关联为莱茵哈鲁特已确认登场。
+- 更新 SOURCES.md、TODO.md、PROJECT_STATUS.md。未改运行代码与 evidence-index.json；Pages首页与人物页网页工具访问失败，未取得HTTP状态码；手机真机及本地质量脚本仍待适当环境。
