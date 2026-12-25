@@ -365,6 +365,72 @@
       "claim": "TV动画官方角色页将莱茵哈鲁特列为近卫骑士团所属成员，称其年轻时即被评价为「騎士の中の騎士」；说明他出身于历代产生「剣聖」的名门阿斯特雷亚家，被称为历代最强的「剣聖」，并记载他保护菲鲁特、作为菲鲁特的骑士共同参加王选。",
       "boundary": "这是TV动画官方角色简介支持的身份与宣传性评价，不替代WEB／文库正文，也不提供骑士团具体职务、家族逐代谱系、剑圣加护机制或保护菲鲁特的完整事件经过。将「历代最强」保留为官方简介措辞，不据此自行建立数值排名。",
       "confidence": "A"
+    },
+    {
+      "id": "reinhard-ball-riding-blessing-arc9-14",
+      "topic": "玉乗りの加護：改变球体／星体轨道",
+      "medium": "WEB原作",
+      "locator": "第九章第14节《最強》",
+      "url": "https://ncode.syosetu.com/n2267be/709/",
+      "evidenceType": "战斗现场与角色明确命名",
+      "claim": "莱茵哈鲁特在星体坠落攻击中称自己使用了「玉乗りの加護」，随后通过脚下动作改变星体轨道，使星光反向逼近施术者。",
+      "boundary": "这是该场景中对特定球状／星体攻击的操控表现；不可扩张成对任意物体、任意质量或所有投射物都能控制。",
+      "confidence": "A"
+    },
+    {
+      "id": "reinhard-fire-avoidance-blessing-arc9-14",
+      "topic": "火避けの加护：火焰攻击的防护",
+      "medium": "WEB原作",
+      "locator": "第九章第14节《最強》",
+      "url": "https://ncode.syosetu.com/n2267be/709/",
+      "evidenceType": "叙述者对战斗结果的明确说明",
+      "claim": "阿尔德巴兰的战斗分析明确指出，火焰攻击会被「火避けの加護」无效化。",
+      "boundary": "该段只明确谈到火焰攻击；后续无氧空间仍使莱茵哈鲁特陷入呼吸危机，说明不能把火避け解释成对燃烧造成的一切环境后果都免疫。",
+      "confidence": "A"
+    },
+    {
+      "id": "reinhard-sand-play-blessing-arc9-14",
+      "topic": "砂遊びの加护：地形变化的防护",
+      "medium": "WEB原作",
+      "locator": "第九章第14节《最強》",
+      "url": "https://ncode.syosetu.com/n2267be/709/",
+      "evidenceType": "叙述者对战斗结果的明确说明",
+      "claim": "阿尔德巴兰的分析明确指出，地形变化会被「砂遊びの加護」无效化。",
+      "boundary": "证据明确支持的是该场景所讨论的地形变化；不可推导为免疫所有土属性攻击、所有地形或任何环境改变。",
+      "confidence": "A"
+    },
+    {
+      "id": "reinhard-reincarnation-blessing-arc9-14",
+      "topic": "再臨の加护：再次承受攻击时的应对",
+      "medium": "WEB原作",
+      "locator": "第九章第14节《最強》",
+      "url": "https://ncode.syosetu.com/n2267be/709/",
+      "evidenceType": "战斗现场与角色明确命名",
+      "claim": "在承受雷轨炮攻击并被击飞后，莱茵哈鲁特明确说出「再臨の加護」，随即调整身体姿势与受击方式，避免致命伤。",
+      "boundary": "该场景展示的是他对再次到来的攻击作出应对，并非证明完全不受伤；正文同时写到其手臂流血及受到伤害。",
+      "confidence": "A"
+    },
+    {
+      "id": "reinhard-arrow-hit-blessing-arc9-14",
+      "topic": "矢当ての加护：以龙剑反击",
+      "medium": "WEB原作",
+      "locator": "第九章第14节《最強》",
+      "url": "https://ncode.syosetu.com/n2267be/709/",
+      "evidenceType": "战斗现场与角色明确命名",
+      "claim": "莱茵哈鲁特在双臂受伤、龙剑落地后，以脚将龙剑挑起并踢出，命中阿尔德巴兰一方；随后明确称此为「矢当ての加護」。",
+      "boundary": "该场景证明了以踢出的龙剑完成命中；不应仅凭名称将能力扩张为任何攻击必然命中、无视距离或无视防御。",
+      "confidence": "A"
+    },
+    {
+      "id": "reinhard-wind-protection-blessing-arc9-18",
+      "topic": "風除けの加护：高速移动中的风压防护",
+      "medium": "WEB原作",
+      "locator": "第九章第18节《百倍厄介》",
+      "url": "https://ncode.syosetu.com/n2267be/713/",
+      "evidenceType": "叙述者对移动场景的直接说明",
+      "claim": "菲鲁特让莱茵哈鲁特紧急运送龙车并高速移动；叙述者明确提到「風除けの加護」在发挥作用，但这种紧急移动仍是令人不愿再次体验的经历。",
+      "boundary": "正文支持高速移动中风除け加护发挥作用；不支持将其解释为完全无视所有风压、加速度或乘坐者承受的全部物理风险。",
+      "confidence": "A"
     }
   ]
 }
