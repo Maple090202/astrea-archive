@@ -387,3 +387,12 @@
 - 明确将简介中的莱茵哈鲁特台词维持为宣传文字线索，不作为已核验正文台词。
 - 更新 SOURCES.md、TODO.md 与 PROJECT_STATUS.md；没有修改网站运行代码或 evidence-index.json，避免把未读正文误记为新证据。
 - 本轮开始时 HEAD 的质量检查 run 51711766306 为 completed/success；本轮新提交的 CI 与 Pages 状态须以新 HEAD 对应记录为准。
+
+
+## 2026-12-25 22:47｜夜间功能验收：最终 HEAD CI／Pages 状态确认
+
+- 核验 main HEAD `51cd14037788cd500c9bb893e05cece29314a95b` 对应质量检查 run `51737777462`，结果 completed/success；JavaScript 语法与 HTML 结构／本地引用检查步骤均成功。
+- 核验同一 HEAD 的 GitHub Pages build and deployment run `51737776897`，结果 completed/success。连续提交的中间版本运行被取消，最终 HEAD 的两项工作流成功。
+- 重新检索原作官方书籍目录、官方发行公告及 KADOKAWA 纸本／电子版商品页；确认第47卷发行日状态及书目数据。BOOK☆WALKER 样章正文仍不可读取，因此不新增未经核验的卷内台词和 WEB 映射。
+- 尝试访问 Pages 首页、人物页和阅读器页，网页工具仍无法访问目标 URL，未取得 HTTP 状态码；保留线上浏览器验收待办。
+- 更新 PROJECT_STATUS.md 与 TODO.md，明确记录最终 HEAD 的 CI/部署结果及仍未完成的真实 HTTP、手机实机、外链/CDN与 JSON Schema 检查。
