@@ -1,6 +1,6 @@
 # ASTREA ARCHIVE｜项目状态
 
-> 最近核验：2026-12-24（Asia/Tokyo）  
+> 最近核验：2026-12-25（Asia/Tokyo）  
 > 网站：https://maple090202.github.io/astrea-archive/  
 > 仓库：https://github.com/Maple090202/astrea-archive  
 > 默认分支：`main`
@@ -479,3 +479,15 @@
 - [x] 结合第五章后续远距离通讯中断，标注效果范围限制，不外推为无限距离或群体广播。
 - [x] 人物能力页新增莱茵哈鲁特本人传心使用专题卡。
 - [x] evidence-index.json 新增一条 A 级原作证据。
+
+
+## 2026-12-25｜第47卷发行日后续核验
+
+- 本轮开始时 main HEAD：`e296b0317a13e846e22db7cba8ca6dad3a83d8d7`（提交信息：Add Reinhard telepathy use and range evidence，2026-12-25T02:45:57Z）。
+- 已重新读取五份项目管理文档及 README；现有仓库仍为原生 HTML/CSS/JS 静态站点。最近 HEAD 的上一轮实际内容改动是第五章第52节莱茵哈鲁特本人传心加护的可视距离、朋友对象、战术传达与远距离中断证据；evidence-index.json 当前记录数为42。
+- 当前 HEAD 的 push 触发质量检查 run `51711766306`（run #558）为 completed/success。该工作流验证不等于浏览器端到端验收。
+- 本轮重新检索原作官方书籍目录与 KADOKAWA 商品页，确认第47卷已进入官方发行日状态；纸本 ISBN 9784046608680、作者长月达平、插画大塚真一郎、328页及946日元（含税）信息一致。
+- KADOKAWA 商品页列出 BOOK☆WALKER 试读入口，但目标样章页面在本轮网页访问工具中不可读取。故仅确认合法试读入口存在，不声称已阅读正文。
+- 官方简介中的莱茵哈鲁特台词仍只登记为宣传简介线索。说话者、对象、正文页码、场景及 WEB 对应章节均未取得直接证据；未新增正文证据，也未将简介台词写入 evidence-index.json。
+- 本轮实际改动：SOURCES.md 新增发行日与试读入口核验记录；TODO.md 保留正文与 WEB 对照未完成项；PROJECT_STATUS.md 与 CHANGELOG.md 同步本轮核验边界。
+- Pages 部署记录未能通过本轮按提交查询的 push 运行结果确认；线上 Pages 首页访问亦未取得有效 HTTP 响应。两项均标为未验证，不以质量检查成功代替部署或线上可访问性证明。
