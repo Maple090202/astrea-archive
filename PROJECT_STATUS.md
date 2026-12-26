@@ -535,3 +535,15 @@
 - 复核后将内容细目与初出载体信息正确归属到杉并区立图书馆目录，而非NDL页面；NDL用于书目与内容摘要交叉确认。
 - 发现NDL记录页数322p、KADOKAWA商品页328页。暂未取得实体版权页说明，保留两个目录字段的原样差异，不作擅自调和。
 - 此项为本轮资料登记的来源归属纠错，已同步 SOURCES.md、TODO.md 与 CHANGELOG.md。
+
+## 2026-12-26 22:13｜夜间功能验收与第47卷试读复核
+
+- **开始时 main HEAD：** c21e8b9be4f8d6b23abb94dc95d0224abac26b5f，提交信息 Correct Short Stories 14 catalogue source attribution，提交时间2026-12-26T06:08:11Z。以远端 main 为准；连接未提供本地工作区视图。
+- **仓库结构：** 项目仍为原生 HTML/CSS/JavaScript 与 JSON 静态站点；当前工作流为 .github/workflows/quality-check.yml，检查脚本为 scripts/check-site.mjs；未发现独立来源巡检工作流。
+- **管理文档：** 本轮重新读取 PROJECT_STATUS.md、ROADMAP.md、CHANGELOG.md、SOURCES.md、TODO.md 与 README。未完成项包括外链/CDN巡检、通用 JSON Schema、语义重复审计、浏览器及手机实机验收、关系证据逐章回指，以及第47卷和短編集14正文核验。
+- **最新 HEAD 质量检查：** run 51907144090，ASTREA ARCHIVE quality checks，completed/success；Validate static site job completed/success，对应本轮开始时 HEAD。
+- **Pages 部署：** 本轮连接返回的该 HEAD push workflow runs 仅包含质量检查；未取得可与该 SHA 对应的 Pages build/deployment run，因此不宣称 Pages 部署成功。
+- **线上网站：** 本轮再次尝试打开 Pages 首页、character.html、reader.html，网页访问工具均返回不可访问且未提供 HTTP 状态码；不据此判定网站宕机。
+- **第47卷新增核验：** BOOK☆WALKER 商品页 https://bookwalker.jp/de02cfd2aa-1639-4600-b2f9-eb585199df36/ 本轮可实际打开，商品页和宣传简介可读取；点击「試し読み」后 ?sample=1 路由仍不可访问。简介中的莱茵哈鲁特句子不是正文定位证据。
+- **本轮实际修改：** 更新 SOURCES.md、TODO.md、PROJECT_STATUS.md 与 CHANGELOG.md，区分商品页可访问和试读正文不可访问，并记录最新 HEAD 的 CI 成功。未修改网站运行代码或 evidence-index.json。
+- **下一步：** 取得最新 HEAD 的 Pages 部署记录；继续补充可重复的 JSON／关联检查；取得合法样章正文后再核对第47卷相关句子。
