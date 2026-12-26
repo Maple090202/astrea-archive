@@ -140,6 +140,18 @@ for (const item of evidenceIndex.records) {
   assert.ok(/^https:\/\//.test(item.url), "原作证据来源必须为 HTTPS：" + item.id);
   assert.ok(["A", "B", "C", "D"].includes(item.confidence), "原作证据缺少有效的来源等级：" + item.id);
 }
+const requiredArc9Blessings = [
+  "reinhard-cloud-blessing-arc9-14",
+  "reinhard-water-avoidance-blessing-arc9-14",
+  "reinhard-fire-play-blessing-arc9-14",
+  "reinhard-water-play-blessing-arc9-14",
+  "reinhard-thundercloud-blessing-arc9-14",
+  "reinhard-nightmare-blessing-arc9-14"
+];
+for (const id of requiredArc9Blessings) {
+  assert.ok(evidenceIds.includes(id), "第九章加护证据缺少必要记录：" + id);
+}
+assert.equal(evidenceIndex.updated, "2026-12-27", "证据索引更新日期未同步本轮内容");
 const familyEvidence = pageContents.get("relationships.html");
 assert.ok(familyEvidence.includes('id="family-evidence-crosscheck"'), "人物关系页缺少家族证据校勘卡");
 const characterEvidence = pageContents.get("character.html");
