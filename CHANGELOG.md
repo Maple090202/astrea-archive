@@ -427,3 +427,8 @@
 - main HEAD c21e8b9be4f8d6b23abb94dc95d0224abac26b5f 对应质量检查 run 51907144090：completed/success。
 - 本轮未取得可对应此 HEAD 的 Pages 部署 run；线上 Pages 首页、人物页与阅读器页也未取得 HTTP 状态码，保留为未验证。
 - 更新 SOURCES.md、TODO.md、PROJECT_STATUS.md；未修改运行代码及证据索引。
+
+### 2026-12-26｜最终提交运行状态补记
+
+- 三个中间文档提交的质量检查 runs `51952902205`、`51952906530`、`51952911524` 因并发策略取消；最终提交 `36800f91bf9ebf0d29564c4362f7213d28156ccf` 的质量检查 run `51952916095` 检查时仍为 in_progress。
+- 最终 SHA 对应的 Pages 部署结果本轮未能取得，未宣称部署成功。
