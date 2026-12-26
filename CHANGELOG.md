@@ -419,3 +419,11 @@
 - 将六篇内容细目、页码与初出载体的来源正确标为杉并区立图书馆目录；NDL页面仅作为书目摘要交叉来源。
 - 并列记录NDL 322p与KADOKAWA 328页的目录差异，留待实体版权页核对，不擅自统一。
 - 同步修正 SOURCES.md、TODO.md 与 PROJECT_STATUS.md。
+
+## 2026-12-26｜第47卷 BOOK☆WALKER 商品页实际访问复核
+
+- 本轮实际打开 BOOK☆WALKER 第47卷商品页，确认作品页可读取，作者、插画、价格及宣传简介可见：https://bookwalker.jp/de02cfd2aa-1639-4600-b2f9-eb585199df36/。
+- 点击页面「試し読み」后，试读目标 ?sample=1 仍不可访问。明确区分商品页可访问与样章正文可访问，不将宣传简介中的莱茵哈鲁特句子记作正文证据。
+- main HEAD c21e8b9be4f8d6b23abb94dc95d0224abac26b5f 对应质量检查 run 51907144090：completed/success。
+- 本轮未取得可对应此 HEAD 的 Pages 部署 run；线上 Pages 首页、人物页与阅读器页也未取得 HTTP 状态码，保留为未验证。
+- 更新 SOURCES.md、TODO.md、PROJECT_STATUS.md；未修改运行代码及证据索引。
