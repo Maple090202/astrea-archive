@@ -558,3 +558,10 @@
 
 - 后续复查确认 run `51952916095`（对应前一提交 `36800f91bf9ebf0d29564c4362f7213d28156ccf`）最终 completed/success，job `Validate static site` 成功。
 - 当前 main HEAD 已推进至 `abe208b201fd2a0091f03917b455e060a866a91d`。本轮对该最终 HEAD 查询 push workflow runs 暂未返回记录；因此前述成功只适用于 `36800f91`，不能转记为 `abe208b` 的 CI 结果。Pages 对应部署亦未取得。
+
+## 2026-12-26｜当前 main HEAD 最终状态
+
+- 当前 main HEAD：`310386f29eb91582bdc90274714be821f1b01c38`。
+- 对应质量检查 run `51953049579` 已创建，job `Validate static site` 检查时为 queued；尚未得到最终结论。
+- 此前 run `51952916095` 的 success 仅对应 `36800f91bf9ebf0d29564c4362f7213d28156ccf`，不代表当前 HEAD 的检查已完成。
+- 当前 HEAD 的 Pages 部署记录尚未取得；线上 Pages 页面也未获得 HTTP 响应证据。
