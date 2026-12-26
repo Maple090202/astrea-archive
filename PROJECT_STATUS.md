@@ -565,3 +565,14 @@
 - 对应质量检查 run `51953049579` 已创建，job `Validate static site` 检查时为 queued；尚未得到最终结论。
 - 此前 run `51952916095` 的 success 仅对应 `36800f91bf9ebf0d29564c4362f7213d28156ccf`，不代表当前 HEAD 的检查已完成。
 - 当前 HEAD 的 Pages 部署记录尚未取得；线上 Pages 页面也未获得 HTTP 响应证据。
+
+
+## 2026-12-27｜维护续接与自动化目标校正
+
+- 复核当前 main HEAD：`954bc2313ea1289203f2bf92d8c9f76ad328f5e7`。
+- 该 HEAD 的 ASTREA ARCHIVE quality checks run `51953101940`：completed/success。
+- 该 HEAD 的 GitHub Pages build and deployment run `51953100743`：completed/success；此前连续提交产生的中间运行被取消，不影响最终 HEAD 的成功部署结论。
+- 当前 evidence-index.json 为42条记录，已核对唯一 ID 无重复；传心加护本人使用场景及其可视距离边界已纳入人物档案与证据索引。
+- 已将三项定期维护任务重新划分为：档案整理、原作考据、功能验收。任务指令现在以莱茵哈鲁特专属档案馆为中心，优先推进可验证的实际改动；重点明确了原作证据边界、关系图文合卡、移动端侧栏拖动、全站功能回归、CI 与 Pages 对应 SHA 验证。
+- 侧边目录代码层面的 Pointer Events 修复此前已提交；真实手机触控仍未完成设备端验收。不得把静态 CI 通过写成真机验收通过。
+- 线上 Pages HTTP/浏览器独立访问仍待可用环境验证；GitHub Pages 部署成功仅证明部署工作流完成。
