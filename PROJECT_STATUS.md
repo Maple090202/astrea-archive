@@ -612,3 +612,14 @@
 
 - 首次提交 `2f3cc59a517e208b195030e827f812c84628016e` 的质量检查失败，日志明确指向 `scripts/check-site.mjs:92`：新增断言漏写右括号，属于本轮检查代码语法错误，不是侧栏运行脚本错误。
 - 已修正两条断言的括号与错误消息参数位置，并重新提交；前一失败 run 保留记录，不将其覆盖为成功。
+
+
+## 2026-12-29｜短編集10官方书目与关系档案入口补充
+
+- 本轮开始时 main HEAD：`502a684477e5f18c1b49fb11e1ae6737de18cd93`（2026-12-28T13:07:59Z）。仓库为公开仓库，默认分支 main；当前连接具备 push 权限。
+- 检查递归树确认现有原生 HTML/CSS/JS 架构及 `catalog-data.json`、`evidence-index.json`、`visual-data.json` 均存在；继续沿用现有页面分工，不重建架构。
+- 重新阅读 PROJECT_STATUS、TODO、ROADMAP、SOURCES、CHANGELOG 及三份 JSON；既有第一阶段页面职责与主要去重工作已有多轮落地，当前高价值待办转向逐条证据回指、短篇/特典正文核验、外链与移动端实测。
+- 新核验原作官方短編集10书目：〈フランダース騒乱〉官方简介明确以菲鲁特和莱茵哈鲁特为主人公，并注明全篇WEB未刊载。新增 evidence ID `short-story-10-felt-reinhard-official-blurb`，同步 SOURCES.md 与 TODO.md。
+- 该来源仅支持书目简介和媒介归属，不支持具体剧情、对白、关系变化或页码；未将其内容混入WEB正篇时间线，也未重复创建关系卡。
+- 本轮未修改 HTML、catalog-data.json 或 visual-data.json；关系页现有六张带图人物卡已在前次检查确认信息同组，塞西尔斯与哈利贝尔无图记录及真机验收仍待处理。
+- 本轮最终提交后的质量检查与 Pages 部署须以最终 SHA 对应 Actions 为准；真实手机浏览器及独立线上 HTTP 验收仍未完成。
