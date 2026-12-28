@@ -89,8 +89,8 @@ for (const href of ['index.html#top','catalog.html','character.html','relationsh
   assert.ok(sidebarScript.includes(JSON.stringify(href)), '侧边目录缺少入口：' + href);
 }
 assert.ok(sidebarScript.includes('setPointerCapture'), '侧边目录拖动需要指针捕获');
-assert.ok(sidebarScript.includes('pointercancel', 'pointercancel 必须单独处理取消手势');
-assert.ok(sidebarScript.includes('lostpointercapture', '失去指针捕获必须安全取消手势');
+assert.ok(sidebarScript.includes('pointercancel'), 'pointercancel 必须单独处理取消手势');
+assert.ok(sidebarScript.includes('lostpointercapture'), '失去指针捕获必须安全取消手势');
 assert.ok(sidebarScript.includes('const cancel=e=>'), '取消手势必须走回滚分支');
 assert.ok(sidebarScript.includes('place(state.left,state.top)'), '取消拖动必须恢复起始位置');
 assert.ok(sidebarScript.includes('if(state||'), '必须忽略第二个并发指针，避免多点触控抢占拖动');
