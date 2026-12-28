@@ -22,10 +22,12 @@ function enableDrag(b){
  const save=()=>{const r=b.getBoundingClientRect();try{localStorage.setItem(KEY,JSON.stringify({x:Math.round(r.left),y:Math.round(r.top)}));}catch(_){}};
  try{const p=JSON.parse(localStorage.getItem(KEY)||"null");if(p&&Number.isFinite(p.x)&&Number.isFinite(p.y))requestAnimationFrame(()=>place(p.x,p.y));}catch(_){}
  let state=null,moved=false,suppress=false;
- b.addEventListener("pointerdown",e=>{if(e.pointerType==="mouse"&&e.button!==0)return;const r=b.getBoundingClientRect();state={id:e.pointerId,x:e.clientX,y:e.clientY,left:r.left,top:r.top};moved=false;try{b.setPointerCapture(e.pointerId);}catch(_){}});
+ b.addEventListener("pointerdown",e=>{if(state|| (e.pointerType==="mouse"&&e.button!==0))return;const r=b.getBoundingClientRect();state={id:e.pointerId,x:e.clientX,y:e.clientY,left:r.left,top:r.top};moved=false;try{b.setPointerCapture(e.pointerId);}catch(_){}});
  b.addEventListener("pointermove",e=>{if(!state||e.pointerId!==state.id)return;const dx=e.clientX-state.x,dy=e.clientY-state.y;if(!moved&&Math.hypot(dx,dy)<5)return;moved=true;e.preventDefault();place(state.left+dx,state.top+dy);},{passive:false});
- const finish=e=>{if(!state||(e.pointerId!==undefined&&e.pointerId!==state.id))return;if(moved){save();suppress=true;b.dataset.justDragged="1";requestAnimationFrame(()=>{suppress=false;delete b.dataset.justDragged;});}state=null;};
- b.addEventListener("pointerup",finish);b.addEventListener("pointercancel",finish);b.addEventListener("lostpointercapture",finish);
+ const suppressNextClick=()=>{suppress=true;b.dataset.justDragged="1";requestAnimationFrame(()=>{suppress=false;delete b.dataset.justDragged;});};
+ const finish=e=>{if(!state||(e.pointerId!==undefined&&e.pointerId!==state.id))return;if(moved){save();suppressNextClick();}state=null;};
+ const cancel=e=>{if(!state||(e.pointerId!==undefined&&e.pointerId!==state.id))return;if(moved){place(state.left,state.top);suppressNextClick();}state=null;};
+ b.addEventListener("pointerup",finish);b.addEventListener("pointercancel",cancel);b.addEventListener("lostpointercapture",cancel);
  b.addEventListener("click",e=>{if(!suppress&&b.dataset.justDragged!=="1")return;e.preventDefault();e.stopImmediatePropagation();},true);
  window.addEventListener("resize",()=>{const r=b.getBoundingClientRect();if(b.style.left||b.style.top){place(r.left,r.top);save();}});
  b.addEventListener("keydown",e=>{if(!e.altKey||!["ArrowUp","ArrowDown","ArrowLeft","ArrowRight"].includes(e.key))return;e.preventDefault();const r=b.getBoundingClientRect(),step=e.shiftKey?24:8;place(r.left+(e.key==="ArrowLeft"?-step:e.key==="ArrowRight"?step:0),r.top+(e.key==="ArrowUp"?-step:e.key==="ArrowDown"?step:0));save();});
