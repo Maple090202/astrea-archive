@@ -157,7 +157,9 @@ const requiredArc9Blessings = [
 for (const id of requiredArc9Blessings) {
   assert.ok(evidenceIds.includes(id), "第九章加护证据缺少必要记录：" + id);
 }
-assert.match(evidenceIndex.updated, /^\\d{4}-\\d{2}-\\d{2}$/, "证据索引 updated 必须使用 YYYY-MM-DD 日期");\nconst evidenceUpdatedAt = new Date(evidenceIndex.updated + "T00:00:00Z");\nassert.ok(Number.isFinite(evidenceUpdatedAt.getTime()) && evidenceUpdatedAt.toISOString().slice(0, 10) === evidenceIndex.updated, "证据索引 updated 必须是有效日历日期");
+assert.match(evidenceIndex.updated, /^\d{4}-\d{2}-\d{2}$/, "证据索引 updated 必须使用 YYYY-MM-DD 日期");
+const evidenceUpdatedAt = new Date(evidenceIndex.updated + "T00:00:00Z");
+assert.ok(Number.isFinite(evidenceUpdatedAt.getTime()) && evidenceUpdatedAt.toISOString().slice(0, 10) === evidenceIndex.updated, "证据索引 updated 必须是有效日历日期");
 const familyEvidence = pageContents.get("relationships.html");
 assert.ok(familyEvidence.includes('id="family-evidence-crosscheck"'), "人物关系页缺少家族证据校勘卡");
 const characterEvidence = pageContents.get("character.html");
