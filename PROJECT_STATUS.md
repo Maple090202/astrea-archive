@@ -638,3 +638,12 @@
 
 - 代码修复提交 `b786e97552a0be141ec0ead63ebdb48b4366eabb` 的 `ASTREA ARCHIVE quality checks` run `52528657563` 已 completed/success；`Check JavaScript syntax` 与 `Check HTML structure and local references` 均成功。此结果对应代码修复 SHA，不等同于随后管理文档提交的最终 HEAD。
 - 最终管理文档 HEAD 当前为 `4936bb0a9bdd267096490ccc4977c13615071481`；该 SHA 的 Actions 仍需单独确认。当前连接未返回该 SHA 的 Pages build/deployment 运行记录；线上首页、关系页和阅读器页网页访问工具均不可访问且未给出 HTTP 状态码。
+
+
+## 2026-12-30｜短編集10跨档案回链
+
+- 在既有菲鲁特关系卡内加入《短編集10》〈フランダース騒乱〉官方书目入口，保留图片、人物身份、关系说明与来源链接同卡呈现；未新增重复关系卡。
+- 在 story.html「作品出场索引」新增独立文库短編集记录，明确官方简介只确认菲鲁特与莱茵哈鲁特为共同主人公，且全篇 WEB 未刊载；不将其写入 WEB 事件时间线。
+- 官方来源：https://www.re-zero.com/books/re%EF%BC%9A%E3%82%BC%E3%83%AD%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B%E7%95%8C%E7%94%9F%E6%B4%BB%E3%80%80%E7%9F%AD%E7%B7%A8%E9%9B%8610/（官方新闻日期 2024-03-13；书目发行日 2024-03-25）。证据仍仅限官方书目简介，正文页码与具体互动待合法正文核验。
+- 本轮基线 main HEAD：681d087d14b6555cebb23d19c5ef80b118baf37d；该 SHA 的质量检查 run 52528774406 已 completed/success。
+- 变更后检查：待本次提交对应 Actions 结果；手机真机与线上浏览器验收不在本轮可验证范围。
