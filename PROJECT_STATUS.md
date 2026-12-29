@@ -632,3 +632,9 @@
 - 已将脆弱的固定日期相等断言改为 `YYYY-MM-DD` 格式与真实日历日期校验，避免每次新增证据后必须同步修改检查脚本常量。修复提交：`309252c7cb16348684240ac6dada7bf417f5464c`，随后修正补丁中误写的转义换行，最终代码提交：`b786e97552a0be141ec0ead63ebdb48b4366eabb`。
 - 关系页复核：六张带图人物卡将图像、姓名、关系身份、剧情入口和来源说明放在同一视觉单元；塞西尔斯与哈利贝尔为独立无图文字关系条目，不存在脱离人物信息的独立图库。暂不补来源不明图片。
 - 最新修复 SHA 的 Actions 尚待完成；当前工作流文件仅定义 `ASTREA ARCHIVE quality checks`，本次查询未取得该 SHA 的 Pages 部署运行。真机移动端与独立线上 HTTP/浏览器验收仍未完成。
+
+
+## 2026-12-29｜修复提交 CI 结果确认
+
+- 代码修复提交 `b786e97552a0be141ec0ead63ebdb48b4366eabb` 的 `ASTREA ARCHIVE quality checks` run `52528657563` 已 completed/success；`Check JavaScript syntax` 与 `Check HTML structure and local references` 均成功。此结果对应代码修复 SHA，不等同于随后管理文档提交的最终 HEAD。
+- 最终管理文档 HEAD 当前为 `4936bb0a9bdd267096490ccc4977c13615071481`；该 SHA 的 Actions 仍需单独确认。当前连接未返回该 SHA 的 Pages build/deployment 运行记录；线上首页、关系页和阅读器页网页访问工具均不可访问且未给出 HTTP 状态码。
