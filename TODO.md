@@ -639,3 +639,9 @@
 - [ ] 取得最新 SHA 对应 Pages 部署记录，并执行线上 HTTP/浏览器回归；不可用时保留未验证状态。
 - [ ] 在真实手机浏览器验证侧栏拖动、pointercancel/lostpointercapture、页面滚动、横竖屏与窗口边界。
 - [ ] 对全站外部链接、图片 CDN、JSON Schema 与跨文件关系目标执行完整巡检。
+
+
+## 2026-12-29｜修复提交 CI 结果
+
+- [x] 确认代码修复 SHA `b786e97552a0be141ec0ead63ebdb48b4366eabb` 的 Actions run `52528657563` completed/success，两个验证步骤均成功。
+- [ ] 确认本轮最终管理文档 HEAD 自身的 Actions 结果；不沿用代码修复 SHA 的 CI 成功状态。
