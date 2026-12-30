@@ -645,3 +645,11 @@
 
 - [x] 确认代码修复 SHA `b786e97552a0be141ec0ead63ebdb48b4366eabb` 的 Actions run `52528657563` completed/success，两个验证步骤均成功。
 - [ ] 确认本轮最终管理文档 HEAD 自身的 Actions 结果；不沿用代码修复 SHA 的 CI 成功状态。
+
+
+## 2026-12-30｜作品出场索引 CI 断言
+
+- [x] 根据 Actions run `52639950355` 日志定位索引条目数断言过期：实际 15 条，脚本仍期待 14 条。
+- [x] 将 `scripts/check-site.mjs` 断言同步为 15；修复提交 `c2416ecbf59fe1b192adc27de7383e4aa6f5d14e`。
+- [ ] 核验修复提交及最终管理文档 HEAD 对应的 Actions 结果。
+- [ ] 核验最终 HEAD 对应 Pages 部署；真实 HTTP、手机真机交互仍独立待测。
