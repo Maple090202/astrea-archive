@@ -116,8 +116,23 @@ assert.ok(storyHtml.includes('src="archive-filters.js"'), "剧情页没有加载
 const visualsHtml = pageContents.get("visuals.html");
 const visualCards = [...visualsHtml.matchAll(/<figure class="visual-card[^"]*" data-visual-kind="([^"]+)">/g)];
 assert.equal(visualCards.length, 7, "视觉资料页应有七张带来源分类的人物素材卡");
-for (const match of visualCards) {
-  assert.ok(["official-character-art", "anime-character-art", "anime-scene", "community-repost"].includes(match[1]), "视觉资料存在未知素材分类：" + match[1]);
+const visualCardKinds = visualCards.map((match) => match[1]);
+for (const kind of visualCardKinds) {
+  assert.ok(visualTypeIds.includes(kind), "视觉资料页使用了未登记的素材分类：" + kind);
+}
+const visualDataKindCounts = new Map();
+for (const item of visualData.records) {
+  visualDataKindCounts.set(item.type, (visualDataKindCounts.get(item.type) || 0) + 1);
+}
+const visualPageKindCounts = new Map();
+for (const kind of visualCardKinds) {
+  visualPageKindCounts.set(kind, (visualPageKindCounts.get(kind) || 0) + 1);
+}
+for (const [kind, count] of visualDataKindCounts) {
+  assert.equal(visualPageKindCounts.get(kind) || 0, count, "视觉资料页与 visual-data.json 的素材数量不一致：" + kind);
+}
+for (const [kind, count] of visualPageKindCounts) {
+  assert.equal(visualDataKindCounts.get(kind) || 0, count, "视觉资料页存在未登记的数据素材：" + kind);
 }
 assert.equal((visualsHtml.match(/class="visual-source-link"/g) || []).length, 7, "每张视觉素材卡都必须提供来源页入口");
 assert.ok(visualsHtml.includes('src="archive-filters.js"'), "视觉资料页没有加载共享筛选脚本");
