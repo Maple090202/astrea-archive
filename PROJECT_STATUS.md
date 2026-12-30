@@ -659,8 +659,8 @@
 
 ## 2026-12-31｜视觉分类注册表与页面交叉校验
 
-- 本轮基线 main HEAD：\`0baab094bf543cbdb45f2dad34d6dd6942b904e5\`。复核仓库结构及管理文档、三份结构化数据；既有七条视觉记录与七张视觉卡片数量相符，类型注册表已预留出版物设定页和游戏素材类别。
+- 本轮基线 main HEAD：`0baab094bf543cbdb45f2dad34d6dd6942b904e5`。复核仓库结构及管理文档、三份结构化数据；既有七条视觉记录与七张视觉卡片数量相符，类型注册表已预留出版物设定页和游戏素材类别。
 - 发现质量检查脚本仍将页面允许类型硬编码为四种，未以 visual-data.json 的类型注册表为准；这会使未来按既有架构增加已登记的出版物／游戏素材时产生不必要的测试阻塞。
 - 已调整 scripts/check-site.mjs：页面卡片类型改为对照 visual-data.json 的类型注册表；新增逐类型卡片数与记录数双向一致检查。未新增图像、未改变现有素材归类，也未托管扫描件。
-- 本轮官方资料复核：动画官网 CHARACTER 页仍明确记载莱茵哈鲁特隶属近卫骑士团、出身阿斯特雷亚家、作为菲鲁特骑士参加王选；该内容已由 evidence ID \`reinhard-official-anime-character-profile-2026-12-23\` 收录，本轮不重复建立证据条目。
+- 本轮官方资料复核：动画官网 CHARACTER 页仍明确记载莱茵哈鲁特隶属近卫骑士团、出身阿斯特雷亚家、作为菲鲁特骑士参加王选；该内容已由 evidence ID `reinhard-official-anime-character-profile-2026-12-23` 收录，本轮不重复建立证据条目。
 - 基线 HEAD 的 quality-check 与 Pages 部署均为 completed/success；本轮新提交后的 Actions／Pages 状态须另行核对。未取得独立 Pages HTTP 响应及真实手机浏览器环境，线上浏览与真机交互仍不作通过声明。
