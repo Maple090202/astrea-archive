@@ -647,3 +647,11 @@
 - 官方来源：https://www.re-zero.com/books/re%EF%BC%9A%E3%82%BC%E3%83%AD%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B%E7%95%8C%E7%94%9F%E6%B4%BB%E3%80%80%E7%9F%AD%E7%B7%A8%E9%9B%8610/（官方新闻日期 2024-03-13；书目发行日 2024-03-25）。证据仍仅限官方书目简介，正文页码与具体互动待合法正文核验。
 - 本轮基线 main HEAD：681d087d14b6555cebb23d19c5ef80b118baf37d；该 SHA 的质量检查 run 52528774406 已 completed/success。
 - 变更后检查：待本次提交对应 Actions 结果；手机真机与线上浏览器验收不在本轮可验证范围。
+
+
+## 2026-12-30｜作品出场索引数量断言修复
+
+- 本轮开始时 main HEAD `ddc461e1f2ba73ab628536f012ebe52d390f1eae`；其质量检查 run `52639950355` 失败。
+- Actions 日志明确显示 `story.html` 实际包含 15 条已分类 `appearance-entry`，而 `scripts/check-site.mjs` 仍断言为 14 条。该断言落后于 2026-12-30 短編集10跨档案回链新增记录。
+- 已将检查期望数量更新为 15，提交 `c2416ecbf59fe1b192adc27de7383e4aa6f5d14e`。此为最小测试修复，未改剧情内容或页面结构。
+- 修复提交对应 Actions、后续文档提交的 Actions/Pages 尚待核验；未将失败基线标记为成功。线上 HTTP 与手机真机仍未验证。
