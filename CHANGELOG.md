@@ -506,6 +506,6 @@
 
 ## 2026-12-31｜视觉分类注册表校验
 
-- 更新 \`scripts/check-site.mjs\`：视觉卡片允许类型改由 \`visual-data.json\` 的类型注册表驱动；增加页面卡片与结构化记录逐类型双向计数校验。
+- 更新 `scripts/check-site.mjs`：视觉卡片允许类型改由 `visual-data.json` 的类型注册表驱动；增加页面卡片与结构化记录逐类型双向计数校验。
 - 当前七张卡片与七条数据仍按既有分类匹配；不改动视觉素材及版权状态。
 - 同步 TODO 与 PROJECT_STATUS；提交后的 CI 和 Pages 部署结果待核验。
