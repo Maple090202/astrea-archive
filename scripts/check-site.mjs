@@ -189,6 +189,10 @@ for (const item of catalog.categories) {
   assert.ok(existsSync(page), "分类 " + item.id + " 指向的页面不存在：" + page);
 }
 assert.equal(catalog.currentInventory.length, 11, "当前库存登记应与 11 类分类一一对应");
+const appearanceCatalogRecord = catalog.records.find(item => item.id === "appearance-index");
+assert.ok(appearanceCatalogRecord, "分类目录缺少作品出场索引记录");
+assert.ok(appearanceCatalogRecord.status.includes(appearanceKinds.length + "条"), "分类目录中的作品出场数量必须与 story.html 实际记录数一致");
+
 assert.ok(Array.isArray(catalog.records) && catalog.records.length > 0, "必须登记具体档案条目");
 const recordIds = catalog.records.map((item) => item.id);
 assert.equal(new Set(recordIds).size, recordIds.length, "具体档案条目 ID 不得重复");
