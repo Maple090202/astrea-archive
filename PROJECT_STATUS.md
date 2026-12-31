@@ -673,3 +673,10 @@
 - 已将 `visual-data.json` 解析及类型 ID 初始化移到视觉卡片检查之前，并移除后置重复声明。修复提交 `77d2d4dd47bf60a5c8a9c1a63aca6ba95abc9f31`。
 - 本次仅修复检查脚本的初始化顺序，未改变七条视觉资料、图片或页面卡片。新 SHA 的 Actions 与 Pages 尚待核验；未声称修复已通过 CI。
 - 真实线上 HTTP／浏览器及手机触控仍未验证。
+
+
+## 2027-01-01｜作品出场索引与分类目录数量一致性修复
+
+- 本轮 main 初始 HEAD：`bcfb3180a231ed37a43bd3debbbbde31ba162946`。核对八份指定管理／数据文件；目录登记显示作品出场索引仍写“14条”，而 `story.html` 与质量检查实际为15条。
+- 已将 `catalog-data.json` 的 `appearance-index.status` 修正为15条，并在 `scripts/check-site.mjs` 增加跨文件断言：目录登记数量必须与剧情页实际 `appearance-entry` 数量一致，避免再次出现页面、目录与测试各自漂移。
+- 本轮没有新增剧情或证据条目，也没有删除独立信息；SOURCES 与 evidence-index 无需重复登记。
