@@ -509,3 +509,12 @@
 - 更新 `scripts/check-site.mjs`：视觉卡片允许类型改由 `visual-data.json` 的类型注册表驱动；增加页面卡片与结构化记录逐类型双向计数校验。
 - 当前七张卡片与七条数据仍按既有分类匹配；不改动视觉素材及版权状态。
 - 同步 TODO 与 PROJECT_STATUS；提交后的 CI 和 Pages 部署结果待核验。
+
+
+## 2026-12-31｜视觉注册表检查初始化顺序修复
+
+- 复核 main HEAD `fae574eb715385e1ad6ce16be89a145eb8093967` 及其 Actions：质量检查 run `52864356871` 失败，Pages run `52864354412` 成功；失败发生于 HTML／本地引用检查步骤。
+- 检查 `scripts/check-site.mjs` 发现视觉页按 `visual-data.json` 类型注册表校验卡片时，先访问 `visualData.records`，却在后面才声明并解析 `visualData`，存在 `ReferenceError` 的时序错误。
+- 已将 `visual-data.json` 解析及类型 ID 初始化移到视觉卡片检查之前，并移除后置重复声明。修复提交 `77d2d4dd47bf60a5c8a9c1a63aca6ba95abc9f31`。
+- 本次仅修复检查脚本的初始化顺序，未改变七条视觉资料、图片或页面卡片。新 SHA 的 Actions 与 Pages 尚待核验；未声称修复已通过 CI。
+- 真实线上 HTTP／浏览器及手机触控仍未验证。
