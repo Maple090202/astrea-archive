@@ -113,6 +113,8 @@ for (const kind of appearanceKinds) {
 }
 assert.ok(storyHtml.includes('src="archive-filters.js"'), "剧情页没有加载共享筛选脚本");
 
+const visualData = JSON.parse(readFileSync("visual-data.json", "utf8"));
+const visualTypeIds = visualData.types.map(item => item.id);
 const visualsHtml = pageContents.get("visuals.html");
 const visualCards = [...visualsHtml.matchAll(/<figure class="visual-card[^"]*" data-visual-kind="([^"]+)">/g)];
 assert.equal(visualCards.length, 7, "视觉资料页应有七张带来源分类的人物素材卡");
@@ -136,8 +138,6 @@ for (const [kind, count] of visualPageKindCounts) {
 }
 assert.equal((visualsHtml.match(/class="visual-source-link"/g) || []).length, 7, "每张视觉素材卡都必须提供来源页入口");
 assert.ok(visualsHtml.includes('src="archive-filters.js"'), "视觉资料页没有加载共享筛选脚本");
-const visualData = JSON.parse(readFileSync("visual-data.json", "utf8"));
-const visualTypeIds = visualData.types.map(item => item.id);
 assert.equal(new Set(visualTypeIds).size, visualTypeIds.length, "视觉素材类型 ID 不得重复");
 assert.equal(visualData.records.length, 7, "视觉来源登记应与七张素材卡一致");
 const visualIds = visualData.records.map(item => item.id);
