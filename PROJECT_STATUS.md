@@ -680,3 +680,12 @@
 - 本轮 main 初始 HEAD：`bcfb3180a231ed37a43bd3debbbbde31ba162946`。核对八份指定管理／数据文件；目录登记显示作品出场索引仍写“14条”，而 `story.html` 与质量检查实际为15条。
 - 已将 `catalog-data.json` 的 `appearance-index.status` 修正为15条，并在 `scripts/check-site.mjs` 增加跨文件断言：目录登记数量必须与剧情页实际 `appearance-entry` 数量一致，避免再次出现页面、目录与测试各自漂移。
 - 本轮没有新增剧情或证据条目，也没有删除独立信息；SOURCES 与 evidence-index 无需重复登记。
+
+
+## 2027-01-01｜第11轮功能验收基线复核
+
+- 重新读取 main 最新 HEAD：`30111935989af603270fc838850e3bdbf0afada2`（提交时间 2026-12-31 23:43:20 UTC；提交说明 `docs: record cross-file appearance index consistency`）。最近两条父子提交 `42f126f2c38965391b673f6c0049514910f4e592`、`f6bfdd856a3136ec00189b1d8c2483e4330902fe` 具有相同提交说明，需注意连续文档提交可能触发中间运行取消。
+- 逐项读取 PROJECT_STATUS、TODO、ROADMAP、CHANGELOG、SOURCES，以及 `scripts/check-site.mjs`、`archive-sidebar.js`、`relationships.html` 和三份 JSON。当前已有出场索引跨文件数量校验；视觉资料逐类型页面/数据双向计数校验；未发现本轮需要再次修改已完成断言的证据。
+- 当前官方动画 CHARACTER 页面仍明确记载莱茵哈鲁特的近卫骑士团身份、阿斯特雷亚家出身、历代最强剑圣评价，以及其作为菲鲁特骑士参加王选；该页面为动画官方人物简介，不替代 WEB／文库正文。原作官方书籍目录仍列第47卷于2026-12-25发行，简介中的莱茵哈鲁特台词仍仅属商品简介，不提升为正文页码证据。
+- 官方动画新闻页目前可见2026-11-14第五季制作决定公告；这是动画制作消息，不构成莱茵哈鲁特新人物设定，本轮不重复建立人物证据记录。
+- 真实移动端 Pointer Events、窄屏溢出、浏览器交互与 Pages 独立 HTTP 响应尚未取得可复核结果；本轮不将静态代码审阅写成真机通过。Actions 最新 SHA 与 Pages 部署运行状态需另行按该 SHA 查询。
