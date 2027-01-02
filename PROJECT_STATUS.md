@@ -698,3 +698,13 @@
 - 新增证据 `anime-breaktime-s4-80-golden-lion-sword-saint`，新增 story.html 迷你动画出场卡，并将作品出场索引、分类目录与 CI 数量断言从15同步为16。
 - 本条只采用官方简介可确认的信息；没有将迷你动画与正篇同编号集数、WEB或文库正文合并，也没有新增未经核验的视觉素材。
 - 基线 HEAD 的 quality-check run `53143166705` 已 completed/success。变更后 Actions 查询接口对新 SHA 返回 404，尚未取得新提交对应的运行记录；Pages 部署与线上 HTTP、真实手机浏览器验收仍未确认。
+
+
+## 2027-01-02｜第11轮自动化验收复核
+
+- 最新 main HEAD：`f660112b9f3d6bbb5c38f38daceacf8be9113b16`（2027-01-01 23:44:32 UTC），提交说明为记录第四季迷你动画第80话索引。
+- 已重新读取 PROJECT_STATUS、TODO、ROADMAP、CHANGELOG、SOURCES、archive-sidebar.js、relationships.html、scripts/check-site.mjs 及三份结构化 JSON。近期连续提交已将第80话记录、证据索引、分类目录与16条出场计数同步；未发现应重复修改的固定断言。
+- 对该 HEAD 查询 push 事件工作流，质量检查 run `53218144937`（run number 659）为 completed/success。工作流只执行 JS 语法检查及 `node scripts/check-site.mjs`；这是静态质量门禁通过，不代表浏览器交互或手机真机通过。
+- 该 SHA 的 Pages 专用部署运行未能从提交工作流查询中取得；不据此宣称 Pages 部署成功。网页访问工具对首页与 relationships.html 返回不可访问，未取得 HTTP 状态码。
+- 官方动画新闻页于2027-01-01发布新年视觉及贺年卡活动公告；该消息为作品官方活动／视觉动态，未确认其视觉素材含莱茵哈鲁特，因此不将其误记为人物新设定或人物视觉条目。
+- 本轮没有修改网站运行代码；侧栏 Pointer Events 与关系卡片仍需真实浏览器验收。手机端、搜索／筛选、阅读器、关系图谱双向跳转和外部资源全量检查均未宣称通过。
